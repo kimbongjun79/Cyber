@@ -1,0 +1,5 @@
+view=fp,pose=normal,name=RA_FP_normal
+view=fp,pose=forward,name=RA_FP_forward
+view=fp,pose=ready,name=RA_FP_ready
+view=fp,pose=finish,name=RA_FP_finish
+view=fp,pose=forward_exact,name=RA_FP_candidate_forward_exact

@@ -1,0 +1,107 @@
+Factory_Map player smoke 2026-11-17 23:51:51, right arm Arm_Right (avatar CyberArm_v08bAvatar, controller CyberArm_v08b_Viewmodel)
+[2.000] [throw_block] ---- throw_block
+[2.000] [throw_block] teleport (0.00, 0.05, 3.90) yaw 0
+[2.306] [throw_block] LMB down
+[2.481] [throw_block] Q during hit 1 (Attack3 f4): arm Katana_Attack3@f4.5 blocks=True
+[2.554] [throw_block] PASS Q refused during hit 1 (Attack3 f4) knives 3->3 left False pending False arm Katana_Attack3@f6.7 (expect Katana_Attack3)
+[2.598] [throw_block] hit test resolved (scheduled t=2.572), arm Katana_Attack3@f8.0
+[2.836] [throw_block] Q during hit 2 (Attack3 f15): arm Katana_Attack3@f15.2 blocks=True
+[2.897] [throw_block] PASS Q refused during hit 2 (Attack3 f15) knives 3->3 left False pending False arm Katana_Attack3@f17.0 (expect Katana_Attack3)
+[2.942] [throw_block] hit test resolved (scheduled t=2.940), arm Katana_Attack3@f18.3
+[3.298] [throw_block] Q during hit 3 (Attack3 f29): arm Katana_Attack3@f29.0 blocks=True
+[3.346] [throw_block] hit test resolved (scheduled t=3.327), arm Katana_Attack3@f30.5
+[3.371] [throw_block] PASS Q refused during hit 3 (Attack3 f29) knives 3->3 left False pending False arm Katana_Attack3@f31.2 (expect Katana_Attack3)
+[3.727] [throw_block] Q during hit 3 return (Attack3 f40): arm Katana_Attack3@f41.9 blocks=True
+[3.803] [throw_block] PASS Q refused during hit 3 return (Attack3 f40) knives 3->3 left False pending False arm Katana_Attack3@f44.2 (expect Katana_Attack3)
+[4.476] [throw_block] PASS no delayed throw after combo knives 3
+[4.696] [throw_block] LMB down
+[4.958] [throw_block] hit test resolved (scheduled t=4.952), arm Katana_Attack3@f7.5
+[5.119] [throw_block] Q during Recover_After1: arm Katana_Recover_After1@f2.1 blocks=True
+[5.184] [throw_block] PASS Q refused during Recover_After1 knives 3->3 left False pending False arm Katana_Recover_After1@f4.0 (expect Katana_Recover_After1)
+[6.208] [throw_block] LMB down
+[6.488] [throw_block] hit test resolved (scheduled t=6.473), arm Katana_Attack3@f7.7
+[6.846] [throw_block] hit test resolved (scheduled t=6.841), arm Katana_Attack3@f18.4
+[7.016] [throw_block] Q during Recover_After2: arm Katana_Recover_After2@f3.3 blocks=True
+[7.086] [throw_block] PASS Q refused during Recover_After2 knives 3->3 left False pending False arm Katana_Recover_After2@f5.4 (expect Katana_Recover_After2)
+[7.922] [throw_block] PASS no delayed throw after recovers knives 3
+[8.133] [throw_block] teleport (0.00, 0.05, 3.90) yaw 0
+[8.623] [throw_block] Q during Dash_In Katana_Dash_In@f2.5
+[8.693] [throw_block] PASS Q refused during Dash_In Katana_Dash_In@f6.3
+[8.740] [throw_block] dash: 0.164 s (frame-sampled), 8.321 m
+[8.875] [throw_block] Q during Dash_Loop Katana_Dash_Loop@f3.5
+[8.942] [throw_block] PASS Q refused during Dash_Loop Katana_Dash_Loop@f5.5
+[9.214] [throw_block] Q during Dash_Out: arm Katana_Dash_Out@f2.7 blocks=True
+[9.268] [throw_block] PASS Q refused during Dash_Out knives 3->3 left False pending False arm Katana_Dash_Out@f5.6 (expect Katana_Dash_Out)
+[9.881] [throw_block] PASS no delayed throw after dash knives 3
+[10.092] [throw_block] teleport (0.00, 0.05, 3.90) yaw 0
+[10.707] [throw_block] LMB down
+[10.897] [throw_block] Q during GuardSlam: arm Katana_GuardSlam@f4.8 blocks=True
+[10.968] [throw_block] PASS Q refused during GuardSlam knives 3->3 left False pending False arm Katana_GuardSlam@f6.9 (expect Katana_GuardSlam)
+[11.032] [throw_block] hit test resolved (scheduled t=11.003), arm Katana_GuardSlam@f8.9
+[11.869] [throw_block] PASS no delayed throw after slam knives 3
+[12.300] [throw_block] Q during Sheathe: arm Katana_Sheathe@f5.0 blocks=True
+[12.374] [throw_block] PASS Q refused during Sheathe knives 3->3 left False pending False arm Katana_Sheathe@f7.2 (expect Katana_Sheathe)
+[13.406] [throw_block] Q during Draw: arm Katana_Draw@f5.9 blocks=True
+[13.516] [throw_block] PASS Q refused during Draw knives 3->3 left False pending False arm Katana_Draw@f9.2 (expect Katana_Draw)
+[14.446] [throw_block] PASS no delayed throw after draw/sheathe, katana back in hand knives 3
+[14.820] [throw_allowed] ---- throw_allowed
+[14.899] [throw_allowed] Q during idle (rest pose): arm Katana_Attack3@f45.0
+[15.001] [throw_allowed] PASS Q throws during idle (rest pose) knives 3->2 left True arm Katana_ThrowLower@f2.5
+[15.164] [throw_allowed] release #1: left take t=0.266 s (f7.97), 0.266 s after Q; projectile visual vs hand slot: pos 0.000 mm, rot 0.000 deg; hand dagger hidden True; hand moved since previous frame 308.731 mm / 34.390 deg
+[15.164] [throw_allowed] PASS release at events.json 0.23 s (within one frame) t=0.266
+[15.164] [throw_allowed] PASS no pop: projectile starts on the hand dagger pose 
+[16.140] [throw_policy] ---- throw_policy
+[16.140] [throw_policy] teleport (0.00, 0.05, 3.90) yaw 0
+[16.668] [throw_policy] PASS right arm plays Katana_ThrowLower during an idle throw Katana_ThrowLower@f2.9
+[16.690] [throw_policy] LMB during throw Katana_ThrowLower@f3.6
+[16.785] [throw_policy] release #2: left take t=0.239 s (f7.16), 0.239 s after Q; projectile visual vs hand slot: pos 0.000 mm, rot 0.000 deg; hand dagger hidden True; hand moved since previous frame 144.913 mm / 16.847 deg
+[16.785] [throw_policy] PASS release at events.json 0.23 s (within one frame) t=0.239
+[16.785] [throw_policy] PASS no pop: projectile starts on the hand dagger pose 
+[16.856] [throw_policy] PASS right arm still lowered (attack ignored) Katana_ThrowLower@f8.6
+[16.856] [throw_policy] capture 10_throw_right_arm_lowered.png arm Katana_ThrowLower@f8.6 screen 1920x1080
+[17.581] [throw_policy] PASS attack pressed during the throw not executed afterwards Katana_Attack3@f45.0
+[17.921] [throw_policy] teleport (0.00, 0.05, 3.90) yaw 0
+[18.498] [throw_policy] PASS dash moves the player during the throw, right arm stays lowered dashing True arm Katana_ThrowLower@f4.6
+[18.498] [throw_policy] PASS right arm not replaced by the dash take Katana_ThrowLower@f4.6
+[18.581] [throw_policy] release #3: left take t=0.253 s (f7.59), 2.035 s after Q; projectile visual vs hand slot: pos 0.000 mm, rot 0.000 deg; hand dagger hidden True; hand moved since previous frame 1560.887 mm / 16.564 deg
+[18.581] [throw_policy] PASS release at events.json 0.23 s (within one frame) t=0.253
+[18.581] [throw_policy] PASS no pop: projectile starts on the hand dagger pose 
+[18.649] [throw_policy] dash: 0.182 s (frame-sampled), 7.247 m
+[19.717] [throw_from_guard] ---- throw_from_guard
+[19.717] [throw_from_guard] teleport (0.00, 0.05, 3.90) yaw 0
+[20.329] [throw_from_guard] PASS in GuardHold Katana_GuardHold@f5.5
+[20.497] [throw_from_guard] PASS Q from the guard throws and drops the guard knives 2 guarding False
+[20.546] [throw_from_guard] PASS right arm plays Katana_ThrowLower_FromGuard Katana_ThrowLower_FromGuard@f3.7
+[20.546] [throw_from_guard] PASS front hit during the throw is not blocked hp 3 -> 2
+[20.546] [throw_from_guard] capture 11_throw_from_guard.png arm Katana_ThrowLower_FromGuard@f3.7 screen 1920x1080
+[20.953] [throw_from_guard] release #4: left take t=0.561 s (f16.83), 0.561 s after Q; projectile visual vs hand slot: pos 0.000 mm, rot 0.000 deg; hand dagger hidden True; hand moved since previous frame 480.836 mm / 36.034 deg
+[20.953] [throw_from_guard] PASS release at events.json 0.23 s (within one frame) t=0.561
+[20.953] [throw_from_guard] PASS no pop: projectile starts on the hand dagger pose 
+[21.358] [throw_from_guard] PASS guard re-entered after the throw (RMB held) Katana_GuardEnter@f6.9
+[21.868] [throw_from_guard] PASS GuardHold again Katana_GuardHold@f9.5
+[22.612] [release_captures] ---- release_captures
+[22.612] [release_captures] teleport (0.00, 0.05, 3.90) yaw 0
+[23.252] [release_captures] PASS dagger in the hand slot after the grab t=0.124 parent Dagger_HandSlot
+[23.252] [release_captures] capture 07_dagger_grip.png arm Katana_ThrowLower@f2.5 screen 1920x1080
+[23.607] [release_captures] release #5: left take t=0.478 s (f14.35), 0.478 s after Q; projectile visual vs hand slot: pos 0.000 mm, rot 0.000 deg; hand dagger hidden True; hand moved since previous frame 335.735 mm / 41.149 deg
+[23.607] [release_captures] PASS release at events.json 0.23 s (within one frame) t=0.478
+[23.607] [release_captures] PASS no pop: projectile starts on the hand dagger pose 
+[23.781] [release_captures] teleport (0.00, 0.05, 3.90) yaw 0
+[24.503] [release_captures] before release t=0.204
+[24.503] [release_captures] capture 08_dagger_before_release.png arm Katana_ThrowLower@f5.5 screen 1920x1080
+[24.530] [release_captures] release #6: left take t=0.231 s (f6.92), 0.231 s after Q; projectile visual vs hand slot: pos 0.000 mm, rot 0.000 deg; hand dagger hidden True; hand moved since previous frame 175.815 mm / 18.609 deg
+[24.530] [release_captures] PASS release at events.json 0.23 s (within one frame) t=0.231
+[24.530] [release_captures] PASS no pop: projectile starts on the hand dagger pose 
+[25.116] [release_captures] teleport (0.00, 0.05, 3.90) yaw 0
+[25.909] [release_captures] release #7: left take t=0.291 s (f8.73), 0.291 s after Q; projectile visual vs hand slot: pos 0.000 mm, rot 0.000 deg; hand dagger hidden True; hand moved since previous frame 137.190 mm / 28.391 deg
+[25.909] [release_captures] PASS release at events.json 0.23 s (within one frame) t=0.291
+[25.909] [release_captures] PASS no pop: projectile starts on the hand dagger pose 
+[25.909] [release_captures] after release t=0.291, projectiles in flight 3, hand dagger visible False
+[25.909] [release_captures] capture 09_dagger_after_release.png arm Katana_ThrowLower@f8.4 screen 1920x1080
+[26.715] [release_captures] PASS left arm hidden after the take 
+[27.337] [kill_knife] ---- kill_knife
+[27.337] [kill_knife] teleport (2.77, 0.05, 61.74) yaw 20.00001
+[28.015] [kill_knife] release #8: left take t=0.249 s (f7.46), 2.397 s after Q; projectile visual vs hand slot: pos 0.000 mm, rot 0.000 deg; hand dagger hidden True; hand moved since previous frame 183.577 mm / 23.838 deg
+[28.015] [kill_knife] PASS release at events.json 0.23 s (within one frame) t=0.249
+[28.015] [kill_knife] PASS no pop: projectile starts on the hand dagger pose 
+[28.645] [kill_knife] PASS B2 killed by knife at 9 m hp 0

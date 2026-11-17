@@ -1,0 +1,54 @@
+{
+ "fps": 30,
+ "take_names": {
+  "Katana_Attack3": "Combo3_Attack3",
+  "Katana_Recover_After1": "Combo3_Recover_After1",
+  "Katana_Recover_After2": "Combo3_Recover_After2",
+  "Katana_Dash": "Katana_Dash",
+  "Katana_GuardEnter": "Katana_GuardEnter",
+  "Katana_GuardHold": "Katana_GuardHold",
+  "Katana_GuardHit": "Katana_GuardHit",
+  "Katana_GuardHitHeavy": "Katana_GuardHitHeavy",
+  "Katana_GuardHitLeft": "Katana_GuardHitLeft",
+  "Katana_GuardExit": "Katana_GuardExit",
+  "Katana_GuardSlam": "Katana_GuardSlam",
+  "Katana_JumpStart": "Katana_JumpStart",
+  "Katana_JumpAir": "Katana_JumpAir",
+  "Katana_JumpLand": "Katana_JumpLand",
+  "Katana_Draw": "Katana_Draw",
+  "Katana_Sheathe": "Katana_Sheathe"
+ },
+ "sword_parent": [
+  {
+   "take": "Katana_Draw",
+   "frame": 0,
+   "katana_parent": "Katana_HandSlot",
+   "from": "Katana_ScabbardSlot",
+   "note": "the take starts with the katana already in the hand (moves6: hand influence 1 from f0; scabbard only before f0)"
+  },
+  {
+   "take": "Katana_Sheathe",
+   "frame": 19,
+   "katana_parent": "Katana_ScabbardSlot",
+   "from": "Katana_HandSlot",
+   "note": "moves6: Child Of hand 1 -> 0 between f18 and f19; from f19 the katana stays in the scabbard"
+  }
+ ],
+ "reparent_rule": "Set Katana_Cyber_v01.parent = <slot> with localPosition = 0, localRotation = identity, localScale = 1 (both slots are placed at the katana origin; worldPositionStays = false)",
+ "loops": {
+  "Katana_Dash": [
+   10,
+   22
+  ],
+  "Katana_GuardHold": [
+   0,
+   30
+  ],
+  "Katana_JumpAir": [
+   0,
+   20
+  ]
+ },
+ "loop_note": "inclusive frame ranges of the take to loop (moves6 v05 events.json)",
+ "source_events": "Anim/Katana/moves6/anim_v05/unity_export/events.json"
+}

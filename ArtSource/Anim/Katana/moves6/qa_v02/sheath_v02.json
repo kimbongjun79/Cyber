@@ -1,0 +1,1977 @@
+{
+"ref": {
+"centerline_len_m": 0.69390496054317,
+"centerline_start_mouth_local": [
+4.745238561777121e-05,
+0.00837455888501197,
+0.00018090775278580863
+],
+"centerline_end_mouth_local": [
+-2.8385523958531967e-05,
+0.6982591233499522,
+0.002994776959875295
+],
+"proxy_bbox_mouth_local": [
+[
+0.7012320103339803,
+0.06426969725931098,
+-0.9374983072027925
+],
+[
+1.2205381491842566,
+0.3763895509174672,
+-0.3700679693899518
+]
+]
+},
+"actions": {
+"Katana_Draw": [
+{
+"t": -1.0,
+"blade_in_sc": 9407,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 0,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 0.0,
+"M6_ChildOf_Scabbard": 1.0
+}
+},
+{
+"t": -0.75,
+"blade_in_sc": 9407,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 0,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 0.0,
+"M6_ChildOf_Scabbard": 1.0
+}
+},
+{
+"t": -0.5,
+"blade_in_sc": 9407,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 0,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 0.0,
+"M6_ChildOf_Scabbard": 1.0
+}
+},
+{
+"t": -0.25,
+"blade_in_sc": 9407,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 0,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 0.0,
+"M6_ChildOf_Scabbard": 1.0
+}
+},
+{
+"t": 0.0,
+"blade_in_sc": 9407,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 0,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 0.25,
+"blade_in_sc": 9407,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 0,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 0.5,
+"blade_in_sc": 9407,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 0,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 0.75,
+"blade_in_sc": 9228,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 0,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 1.0,
+"blade_in_sc": 9021,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 0,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 1.25,
+"blade_in_sc": 8778,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 0,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 1.5,
+"blade_in_sc": 8499,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 0,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 1.75,
+"blade_in_sc": 8087,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 0,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 2.0,
+"blade_in_sc": 7596,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 0,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 2.25,
+"blade_in_sc": 7143,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 0,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 2.5,
+"blade_in_sc": 6674,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 0,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 2.75,
+"blade_in_sc": 6223,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 0,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 3.0,
+"blade_in_sc": 5811,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 0,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 3.25,
+"blade_in_sc": 5395,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 0,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 3.5,
+"blade_in_sc": 5036,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 0,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 3.75,
+"blade_in_sc": 4716,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 0,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 4.0,
+"blade_in_sc": 4413,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 0,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 4.25,
+"blade_in_sc": 4140,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 0,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 4.5,
+"blade_in_sc": 3821,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 0,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 4.75,
+"blade_in_sc": 3504,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 0,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 5.0,
+"blade_in_sc": 3184,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 0,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 5.25,
+"blade_in_sc": 2850,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 0,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 5.5,
+"blade_in_sc": 2544,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 0,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 5.75,
+"blade_in_sc": 2212,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 0,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 6.0,
+"blade_in_sc": 1909,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 0,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 6.25,
+"blade_in_sc": 1644,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 0,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 6.5,
+"blade_in_sc": 1403,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 0,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 6.75,
+"blade_in_sc": 1172,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 0,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 7.0,
+"blade_in_sc": 971,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 0,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 7.25,
+"blade_in_sc": 821,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 0,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 7.5,
+"blade_in_sc": 703,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 0,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 7.75,
+"blade_in_sc": 641,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 0,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 8.0,
+"blade_in_sc": 614,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 0,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 8.25,
+"blade_in_sc": 0,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 0,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 8.5,
+"blade_in_sc": 0,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 308,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 8.75,
+"blade_in_sc": 0,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 9407,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 9.0,
+"blade_in_sc": 0,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 9407,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 9.25,
+"blade_in_sc": 0,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 9407,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 9.5,
+"blade_in_sc": 0,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 9407,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 9.75,
+"blade_in_sc": 0,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 9407,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 10.0,
+"blade_in_sc": 0,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 9407,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 10.25,
+"blade_in_sc": 0,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 9407,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 10.5,
+"blade_in_sc": 0,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 9407,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 10.75,
+"blade_in_sc": 0,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 9407,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 11.0,
+"blade_in_sc": 0,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 9407,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 11.25,
+"blade_in_sc": 0,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 9407,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 11.5,
+"blade_in_sc": 0,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 9407,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 11.75,
+"blade_in_sc": 0,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 9407,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 12.0,
+"blade_in_sc": 0,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 9407,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 12.25,
+"blade_in_sc": 0,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 9407,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 12.5,
+"blade_in_sc": 0,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 9407,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 12.75,
+"blade_in_sc": 0,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 9407,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 13.0,
+"blade_in_sc": 0,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 9407,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 13.25,
+"blade_in_sc": 0,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 9407,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 13.5,
+"blade_in_sc": 0,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 9407,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 13.75,
+"blade_in_sc": 0,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 9407,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 14.0,
+"blade_in_sc": 0,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 9407,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 14.25,
+"blade_in_sc": 0,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 9407,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 14.5,
+"blade_in_sc": 0,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 9407,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 14.75,
+"blade_in_sc": 0,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 9407,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 15.0,
+"blade_in_sc": 0,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 9407,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 15.25,
+"blade_in_sc": 0,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 9407,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 15.5,
+"blade_in_sc": 0,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 9407,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 15.75,
+"blade_in_sc": 0,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 9407,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 16.0,
+"blade_in_sc": 0,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 9407,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 16.25,
+"blade_in_sc": 0,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 9407,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 16.5,
+"blade_in_sc": 0,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 9407,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 16.75,
+"blade_in_sc": 0,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 9407,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 17.0,
+"blade_in_sc": 0,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 9407,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 17.25,
+"blade_in_sc": 0,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 9407,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 17.5,
+"blade_in_sc": 0,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 9407,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 17.75,
+"blade_in_sc": 0,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 9407,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 18.0,
+"blade_in_sc": 0,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 9407,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 18.25,
+"blade_in_sc": 0,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 9407,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 18.5,
+"blade_in_sc": 0,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 9407,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 18.75,
+"blade_in_sc": 0,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 9407,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 19.0,
+"blade_in_sc": 0,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 9407,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 19.25,
+"blade_in_sc": 0,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 9407,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 19.5,
+"blade_in_sc": 0,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 9407,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 19.75,
+"blade_in_sc": 0,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 9407,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 20.0,
+"blade_in_sc": 0,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 9407,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+}
+],
+"Katana_Sheathe": [
+{
+"t": 0.0,
+"blade_in_sc": 0,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 9407,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 0.25,
+"blade_in_sc": 0,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 9407,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 0.5,
+"blade_in_sc": 0,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 9407,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 0.75,
+"blade_in_sc": 0,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 9407,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 1.0,
+"blade_in_sc": 0,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 9406,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 1.25,
+"blade_in_sc": 0,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 8973,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 1.5,
+"blade_in_sc": 0,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 8875,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 1.75,
+"blade_in_sc": 0,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 8872,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 2.0,
+"blade_in_sc": 0,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 8924,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 2.25,
+"blade_in_sc": 0,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 9103,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 2.5,
+"blade_in_sc": 0,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 9291,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 2.75,
+"blade_in_sc": 0,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 9198,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 3.0,
+"blade_in_sc": 0,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 9083,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 3.25,
+"blade_in_sc": 0,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 9056,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 3.5,
+"blade_in_sc": 0,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 9052,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 3.75,
+"blade_in_sc": 0,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 9053,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 4.0,
+"blade_in_sc": 0,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 9057,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 4.25,
+"blade_in_sc": 0,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 9078,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 4.5,
+"blade_in_sc": 0,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 9099,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 4.75,
+"blade_in_sc": 0,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 9110,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 5.0,
+"blade_in_sc": 0,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 9134,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 5.25,
+"blade_in_sc": 0,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 9139,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 5.5,
+"blade_in_sc": 0,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 9130,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 5.75,
+"blade_in_sc": 0,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 9115,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 6.0,
+"blade_in_sc": 0,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 9072,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 6.25,
+"blade_in_sc": 0,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 8992,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 6.5,
+"blade_in_sc": 0,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 8821,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 6.75,
+"blade_in_sc": 0,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 8602,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 7.0,
+"blade_in_sc": 0,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 8279,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 7.25,
+"blade_in_sc": 0,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 7909,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 7.5,
+"blade_in_sc": 0,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 7576,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 7.75,
+"blade_in_sc": 0,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 7285,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 8.0,
+"blade_in_sc": 0,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 7001,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 8.25,
+"blade_in_sc": 0,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 6899,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 8.5,
+"blade_in_sc": 0,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 6865,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 8.75,
+"blade_in_sc": 0,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 6894,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 9.0,
+"blade_in_sc": 0,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 6953,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 9.25,
+"blade_in_sc": 0,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 7017,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 9.5,
+"blade_in_sc": 0,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 7088,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 9.75,
+"blade_in_sc": 0,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 7146,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 10.0,
+"blade_in_sc": 0,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 7162,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 10.25,
+"blade_in_sc": 0,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 7155,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 10.5,
+"blade_in_sc": 0,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 7127,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 10.75,
+"blade_in_sc": 0,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 7091,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 11.0,
+"blade_in_sc": 0,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 7036,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 11.25,
+"blade_in_sc": 0,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 6972,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 11.5,
+"blade_in_sc": 0,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 6723,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 11.75,
+"blade_in_sc": 0,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 6092,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 12.0,
+"blade_in_sc": 0,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 2993,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 12.25,
+"blade_in_sc": 0,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 0,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 12.5,
+"blade_in_sc": 0,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 0,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 12.75,
+"blade_in_sc": 0,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 0,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 13.0,
+"blade_in_sc": 614,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 0,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 13.25,
+"blade_in_sc": 652,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 0,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 13.5,
+"blade_in_sc": 782,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 0,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 13.75,
+"blade_in_sc": 971,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 0,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 14.0,
+"blade_in_sc": 1242,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 0,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 14.25,
+"blade_in_sc": 1562,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 0,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 14.5,
+"blade_in_sc": 1909,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 0,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 14.75,
+"blade_in_sc": 2318,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 0,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 15.0,
+"blade_in_sc": 2754,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 0,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 15.25,
+"blade_in_sc": 3184,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 0,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 15.5,
+"blade_in_sc": 3609,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 0,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 15.75,
+"blade_in_sc": 4035,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 0,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 16.0,
+"blade_in_sc": 4413,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 0,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 16.25,
+"blade_in_sc": 4818,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 0,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 16.5,
+"blade_in_sc": 5278,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 0,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 16.75,
+"blade_in_sc": 5811,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 0,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 17.0,
+"blade_in_sc": 6363,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 0,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 17.25,
+"blade_in_sc": 7008,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 0,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 17.5,
+"blade_in_sc": 7596,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 0,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 17.75,
+"blade_in_sc": 8251,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 0,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 18.0,
+"blade_in_sc": 8698,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 0,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 18.25,
+"blade_in_sc": 9021,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 0,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 18.5,
+"blade_in_sc": 9380,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 0,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 18.75,
+"blade_in_sc": 9407,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 0,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 1.0,
+"M6_ChildOf_Scabbard": 0.0
+}
+},
+{
+"t": 19.0,
+"blade_in_sc": 9407,
+"blade_in_sc_onscreen": 0,
+"blade_out_sc_onscreen": 0,
+"scabbard_axis_onscreen": 0,
+"mouth_onscreen": false,
+"infl": {
+"M6_ChildOf_Hand": 0.0,
+"M6_ChildOf_Scabbard": 1.0
+}
+}
+]
+}
+}

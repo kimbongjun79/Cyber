@@ -1,0 +1,179 @@
+{
+ "poses": [
+  {
+   "id": "P10",
+   "ref_frame": 476,
+   "scene_frame": 0,
+   "src_frame": 476,
+   "label": "2타 끝 (우, 칼날 전방) - v06으로 되돌림",
+   "phase": "2타 끝",
+   "tip": [
+    85.4,
+    45.3,
+    "read"
+   ],
+   "guard": [
+    89.6,
+    62.7,
+    "read"
+   ],
+   "hand": [
+    92,
+    68,
+    "read"
+   ],
+   "look": "wide",
+   "flatN": [
+    0.31,
+    -0.05,
+    -0.95,
+    1.0
+   ],
+   "depth": "away",
+   "note": "유지 f474–478. 칼날은 거의 수직으로 서 보이고(전방으로 크게 단축) 옆면이 보이며 볼록한 쪽(날)이 오른쪽. 손 바로 아래의 어두운 띠(흰 줄 2개)가 오른 소매로 보임 → 오른 아래팔이 칼날과 거의 한 줄로 전방을 향함(확신 중). 화면 아래 가운데에서 올라오는 팔은 왼팔(v01은 이것을 오른팔로 봤다). 날(볼록한 쪽)이 화면 오른쪽. [v03] 칼날은 서 있는 것이 아니라 오른쪽·전방(전방에서 오른쪽 약 33°, 위 약 10°)으로 뻗어 화면에서 크게 단축돼 보인다. 옆면은 아래(손바닥 쪽)를 향하고 날이 오른쪽.",
+   "edge_scr": [
+    23,
+    2.0
+   ],
+   "dir": [
+    0.538,
+    0.823,
+    0.182
+   ],
+   "dir_w": 1.5,
+   "blade_3d": {
+    "frames": "f474–f478 (유지), 반복 f536–f539, 반속 f632–f640",
+    "crops": [
+     "slashgrip/ref_crops/P10_f474-478_repeat_f536-539_crop_x730-910_y215-375_3x.png",
+     "slashgrip/ref_crops/P10_f476_blade_width_5x.png",
+     "slashgrip/ref_crops/P10_halfspeed_f626-640_crop_x430-910_y150-512_1p5x.png"
+    ],
+    "visible_blade_px": {
+     "base": [
+      805,
+      311
+     ],
+     "top": [
+      775,
+      233
+     ],
+     "length": 83.6,
+     "screen_angle_deg": 111
+    },
+    "width_px": {
+     "y311": 25,
+     "y299": 24,
+     "y287": 21,
+     "y275": 18,
+     "y263": 14,
+     "y251": 11,
+     "y239": 10
+    },
+    "width_ratio_base_to_near_tip": 2.5,
+    "reading": "칼날 옆면(넓은 면)이 보이고 볼록한 쪽(날)이 오른쪽. 화면상 길이 84 px(화면 높이의 16 %)에 밑동 폭 25 px → 끝 쪽 10 px: 칼끝이 가드보다 훨씬 먼 곳에 있다(폭 비 2.5, 칼날 테이퍼 0.7 가정 시 깊이 비 약 1.7, 테이퍼 없으면 2.5).",
+    "direction_in_rig": "리그 카메라(세로 60°)에서 가드 (89.6,62.7)·깊이 0.48 m, 검끝 (85.4,45.3), 칼날 현 0.705 m로 풀면 검끝 깊이 = 가드의 2.2배, 방향 (0.538, 0.823, 0.182) = 전방에서 오른쪽 33°, 위 10.5°. 가드를 지나는 시선과 18°.",
+    "caveat": "레퍼런스 카메라 화각·검 길이·손 깊이는 모른다. 방향은 리그 조건으로 환산한 추정이다."
+   },
+   "v02_low_confidence_right_arm": {
+    "wrist": [
+     93,
+     75,
+     "low"
+    ],
+    "fore": [
+     92,
+     90,
+     "low"
+    ],
+    "note": "v02가 확신 낮음으로 적은 오른 손목·아래팔 점. v03 풀이에서는 목표로 쓰지 않는다: f476에서 오른 아래팔은 손 뒤에 가려 보이지 않고(시선 방향과 거의 나란함), 이 두 점은 화면 아래에서 올라오는 왼팔과 구분되지 않는다."
+   },
+   "comfort_w": 2.0,
+   "target_w": {
+    "tip": 2.5,
+    "hand": 0.5
+   },
+   "file_frame": 21,
+   "frame_v07": 21,
+   "frame_v08": 21,
+   "frame_v09": 21,
+   "frame_v10": 21,
+   "frame_v11": 21,
+   "ref_v1": "V1 f294"
+  },
+  {
+   "id": "R2a",
+   "scene_frame": 7,
+   "file_frame": null,
+   "ref_frame": null,
+   "label": "2타 후 복귀: 베기 기세로 우측에 남음 (유지)",
+   "phase": "복귀",
+   "tip": [
+    null,
+    null,
+    "off"
+   ],
+   "ref_v1": "V1 f301"
+  },
+  {
+   "id": "R2b",
+   "scene_frame": 8,
+   "file_frame": null,
+   "ref_frame": null,
+   "label": "2타 후 복귀: 칼날이 왼쪽으로 기움",
+   "phase": "복귀",
+   "tip": [
+    null,
+    null,
+    "off"
+   ],
+   "ref_v1": "V1 f302"
+  },
+  {
+   "id": "R2c",
+   "scene_frame": 9,
+   "file_frame": null,
+   "ref_frame": null,
+   "label": "2타 후 복귀: 칼날 좌상 45°, 대기로 들어옴",
+   "phase": "복귀",
+   "tip": [
+    null,
+    null,
+    "off"
+   ],
+   "ref_v1": "V1 f303"
+  },
+  {
+   "id": "P19",
+   "ref_frame": 500,
+   "scene_frame": 11,
+   "src_frame": 500,
+   "label": "대기 복귀 (v03 normal)",
+   "phase": "대기",
+   "tip": [
+    52.7,
+    15.2,
+    "read"
+   ],
+   "guard": [
+    65.0,
+    67.8,
+    "read"
+   ],
+   "hand": [
+    70,
+    83,
+    "read"
+   ],
+   "fixed": "normal",
+   "file_frame": 45,
+   "frame_v07": 45,
+   "frame_v08": 45,
+   "frame_v09": 45,
+   "frame_v10": 45,
+   "frame_v11": 45,
+   "ref_v1": "V1 f305"
+  }
+ ],
+ "action": "Combo3_Recover_After2",
+ "note": "v13 recovery action Combo3_Recover_After2: scene_frame = frame in that action (30 fps), file_frame = frame of the fixed start / end pose in Combo3_keyposes_v12.blend (null = solved here); ref_v1 = reference frame of C:/dev/Cyber/attack_katana"
+}

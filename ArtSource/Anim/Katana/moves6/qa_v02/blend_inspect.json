@@ -1,0 +1,3423 @@
+{
+ "file": "C:\\dev\\Cyber\\ArtSource\\Anim\\Katana\\moves6\\Moves6_anim_v02.blend",
+ "autoexec": false,
+ "scene": {
+  "name": "RArm_SwordRig",
+  "fps": 30,
+  "fps_base": 1.0,
+  "start": 0,
+  "end": 30,
+  "camera": "CAM_FP_Anim",
+  "res": [
+   1920,
+   1080
+  ]
+ },
+ "objects": {
+  "CAM_FP_Anim": {
+   "type": "CAMERA",
+   "parent": "FX_CamShake",
+   "parent_bone": "",
+   "hide_render": false,
+   "hide_viewport": false,
+   "hide_get": false,
+   "visible_get": true,
+   "collections": [
+    "C3_FX"
+   ],
+   "constraints": [],
+   "action": null,
+   "nla": [],
+   "drivers": 0,
+   "verts": null,
+   "modifiers": []
+  },
+  "CAM_FP_Fixed_VFOV60": {
+   "type": "CAMERA",
+   "parent": null,
+   "parent_bone": "",
+   "hide_render": false,
+   "hide_viewport": false,
+   "hide_get": false,
+   "visible_get": false,
+   "collections": [
+    "SG_Cameras_Lights"
+   ],
+   "constraints": [],
+   "action": null,
+   "nla": [],
+   "drivers": 0,
+   "verts": null,
+   "modifiers": []
+  },
+  "FX_Body": {
+   "type": "EMPTY",
+   "parent": "FX_BodyBase",
+   "parent_bone": "",
+   "hide_render": false,
+   "hide_viewport": false,
+   "hide_get": false,
+   "visible_get": true,
+   "collections": [
+    "C3_FX"
+   ],
+   "constraints": [],
+   "action": "Katana_GuardHold_BodyFX",
+   "nla": [],
+   "drivers": 0,
+   "verts": null,
+   "modifiers": []
+  },
+  "FX_BodyBase": {
+   "type": "EMPTY",
+   "parent": "FX_CamShake",
+   "parent_bone": "",
+   "hide_render": false,
+   "hide_viewport": false,
+   "hide_get": false,
+   "visible_get": true,
+   "collections": [
+    "C3_FX"
+   ],
+   "constraints": [],
+   "action": null,
+   "nla": [],
+   "drivers": 0,
+   "verts": null,
+   "modifiers": []
+  },
+  "FX_CamBase": {
+   "type": "EMPTY",
+   "parent": null,
+   "parent_bone": "",
+   "hide_render": false,
+   "hide_viewport": false,
+   "hide_get": false,
+   "visible_get": true,
+   "collections": [
+    "C3_FX"
+   ],
+   "constraints": [],
+   "action": null,
+   "nla": [],
+   "drivers": 0,
+   "verts": null,
+   "modifiers": []
+  },
+  "FX_CamShake": {
+   "type": "EMPTY",
+   "parent": "FX_CamBase",
+   "parent_bone": "",
+   "hide_render": false,
+   "hide_viewport": false,
+   "hide_get": false,
+   "visible_get": true,
+   "collections": [
+    "C3_FX"
+   ],
+   "constraints": [],
+   "action": "Katana_GuardHold_CamFX",
+   "nla": [],
+   "drivers": 0,
+   "verts": null,
+   "modifiers": []
+  },
+  "Katana_Cyber_v01": {
+   "type": "MESH",
+   "parent": null,
+   "parent_bone": "",
+   "hide_render": false,
+   "hide_viewport": false,
+   "hide_get": false,
+   "visible_get": true,
+   "collections": [
+    "Katana_Collection"
+   ],
+   "constraints": [
+    [
+     "CHILD_OF",
+     "M6_ChildOf_Hand",
+     "Katana_Socket.R",
+     "RArm_Rig",
+     1.0,
+     false
+    ],
+    [
+     "CHILD_OF",
+     "M6_ChildOf_Scabbard",
+     "",
+     "M6_ScabbardSocket",
+     0.0,
+     false
+    ]
+   ],
+   "action": null,
+   "nla": [],
+   "drivers": 0,
+   "verts": 12779,
+   "modifiers": []
+  },
+  "M6_ScabbardProxy": {
+   "type": "MESH",
+   "parent": "M6_ScabbardProxy_Mouth",
+   "parent_bone": "",
+   "hide_render": true,
+   "hide_viewport": true,
+   "hide_get": false,
+   "visible_get": false,
+   "collections": [
+    "Scene Collection"
+   ],
+   "constraints": [],
+   "action": null,
+   "nla": [],
+   "drivers": 0,
+   "verts": 32,
+   "modifiers": []
+  },
+  "M6_ScabbardProxy_Mouth": {
+   "type": "EMPTY",
+   "parent": "FX_Body",
+   "parent_bone": "",
+   "hide_render": false,
+   "hide_viewport": false,
+   "hide_get": false,
+   "visible_get": true,
+   "collections": [
+    "Scene Collection"
+   ],
+   "constraints": [],
+   "action": null,
+   "nla": [],
+   "drivers": 0,
+   "verts": null,
+   "modifiers": []
+  },
+  "M6_ScabbardSocket": {
+   "type": "EMPTY",
+   "parent": "M6_ScabbardProxy_Mouth",
+   "parent_bone": "",
+   "hide_render": false,
+   "hide_viewport": false,
+   "hide_get": false,
+   "visible_get": true,
+   "collections": [
+    "Scene Collection"
+   ],
+   "constraints": [],
+   "action": null,
+   "nla": [],
+   "drivers": 0,
+   "verts": null,
+   "modifiers": []
+  },
+  "QA_Grip_ButtAxial": {
+   "type": "CAMERA",
+   "parent": "RArm_Rig",
+   "parent_bone": "Katana_Socket.R",
+   "hide_render": false,
+   "hide_viewport": false,
+   "hide_get": false,
+   "visible_get": false,
+   "collections": [
+    "SG_QA_Cameras"
+   ],
+   "constraints": [],
+   "action": null,
+   "nla": [],
+   "drivers": 0,
+   "verts": null,
+   "modifiers": []
+  },
+  "QA_Grip_Dorsal": {
+   "type": "CAMERA",
+   "parent": "RArm_Rig",
+   "parent_bone": "Katana_Socket.R",
+   "hide_render": false,
+   "hide_viewport": false,
+   "hide_get": false,
+   "visible_get": false,
+   "collections": [
+    "SG_QA_Cameras"
+   ],
+   "constraints": [],
+   "action": null,
+   "nla": [],
+   "drivers": 0,
+   "verts": null,
+   "modifiers": []
+  },
+  "QA_Grip_EdgeSide": {
+   "type": "CAMERA",
+   "parent": "RArm_Rig",
+   "parent_bone": "Katana_Socket.R",
+   "hide_render": false,
+   "hide_viewport": false,
+   "hide_get": false,
+   "visible_get": false,
+   "collections": [
+    "SG_QA_Cameras"
+   ],
+   "constraints": [],
+   "action": null,
+   "nla": [],
+   "drivers": 0,
+   "verts": null,
+   "modifiers": []
+  },
+  "QA_Grip_GuardIndex": {
+   "type": "CAMERA",
+   "parent": "RArm_Rig",
+   "parent_bone": "Katana_Socket.R",
+   "hide_render": false,
+   "hide_viewport": false,
+   "hide_get": false,
+   "visible_get": false,
+   "collections": [
+    "SG_QA_Cameras"
+   ],
+   "constraints": [],
+   "action": null,
+   "nla": [],
+   "drivers": 0,
+   "verts": null,
+   "modifiers": []
+  },
+  "QA_Grip_PalmSide": {
+   "type": "CAMERA",
+   "parent": "RArm_Rig",
+   "parent_bone": "Katana_Socket.R",
+   "hide_render": false,
+   "hide_viewport": false,
+   "hide_get": false,
+   "visible_get": false,
+   "collections": [
+    "SG_QA_Cameras"
+   ],
+   "constraints": [],
+   "action": null,
+   "nla": [],
+   "drivers": 0,
+   "verts": null,
+   "modifiers": []
+  },
+  "QA_Grip_ThumbContact": {
+   "type": "CAMERA",
+   "parent": "RArm_Rig",
+   "parent_bone": "Katana_Socket.R",
+   "hide_render": false,
+   "hide_viewport": false,
+   "hide_get": false,
+   "visible_get": false,
+   "collections": [
+    "SG_QA_Cameras"
+   ],
+   "constraints": [],
+   "action": null,
+   "nla": [],
+   "drivers": 0,
+   "verts": null,
+   "modifiers": []
+  },
+  "QA_World_Front": {
+   "type": "CAMERA",
+   "parent": null,
+   "parent_bone": "",
+   "hide_render": false,
+   "hide_viewport": false,
+   "hide_get": false,
+   "visible_get": false,
+   "collections": [
+    "SG_Cameras_Lights"
+   ],
+   "constraints": [],
+   "action": null,
+   "nla": [],
+   "drivers": 0,
+   "verts": null,
+   "modifiers": []
+  },
+  "QA_World_SideRight": {
+   "type": "CAMERA",
+   "parent": null,
+   "parent_bone": "",
+   "hide_render": false,
+   "hide_viewport": false,
+   "hide_get": false,
+   "visible_get": false,
+   "collections": [
+    "SG_Cameras_Lights"
+   ],
+   "constraints": [],
+   "action": null,
+   "nla": [],
+   "drivers": 0,
+   "verts": null,
+   "modifiers": []
+  },
+  "QA_World_Top": {
+   "type": "CAMERA",
+   "parent": null,
+   "parent_bone": "",
+   "hide_render": false,
+   "hide_viewport": false,
+   "hide_get": false,
+   "visible_get": false,
+   "collections": [
+    "SG_Cameras_Lights"
+   ],
+   "constraints": [],
+   "action": null,
+   "nla": [],
+   "drivers": 0,
+   "verts": null,
+   "modifiers": []
+  },
+  "RArm_Mesh": {
+   "type": "MESH",
+   "parent": "RArm_Rig",
+   "parent_bone": "",
+   "hide_render": false,
+   "hide_viewport": false,
+   "hide_get": false,
+   "visible_get": true,
+   "collections": [
+    "RHand_Collection"
+   ],
+   "constraints": [],
+   "action": null,
+   "nla": [],
+   "drivers": 0,
+   "verts": 1193,
+   "modifiers": [
+    [
+     "ARMATURE",
+     "Armature"
+    ]
+   ]
+  },
+  "RArm_Rig": {
+   "type": "ARMATURE",
+   "parent": "FX_Body",
+   "parent_bone": "",
+   "hide_render": false,
+   "hide_viewport": false,
+   "hide_get": false,
+   "visible_get": true,
+   "collections": [
+    "RHand_Collection"
+   ],
+   "constraints": [
+    [
+     "ACTION",
+     "GRIP CLOSE  0=open  1=sword grasp",
+     "",
+     null,
+     1.0,
+     false
+    ],
+    [
+     "ACTION",
+     "SWORD POSE  0=normal  1=forward",
+     "",
+     null,
+     1.0,
+     false
+    ],
+    [
+     "ACTION",
+     "FWD SWITCH <.5 view >=.5 exact",
+     "",
+     null,
+     1.0,
+     false
+    ],
+    [
+     "ACTION",
+     "SWING CHECK 0=off .5=ready 1=end",
+     "",
+     null,
+     1.0,
+     false
+    ],
+    [
+     "ACTION",
+     "SLASH GRIP 0=approved 1=slash",
+     "",
+     null,
+     1.0,
+     false
+    ]
+   ],
+   "action": "Katana_GuardHold",
+   "nla": [],
+   "drivers": 50,
+   "verts": null,
+   "modifiers": [],
+   "bones": {
+    "Shoulder_Root.R": {
+     "parent": null,
+     "rotmode": "QUATERNION",
+     "cons": [],
+     "ik": {
+      "lock": [
+       false,
+       false,
+       false
+      ],
+      "use": [
+       false,
+       false,
+       false
+      ],
+      "lim": [
+       -3.1415927410125732,
+       3.1415927410125732,
+       -3.1415927410125732,
+       3.1415927410125732,
+       -3.1415927410125732,
+       3.1415927410125732
+      ]
+     }
+    },
+    "UpperArm.R": {
+     "parent": "Shoulder_Root.R",
+     "rotmode": "QUATERNION",
+     "cons": [],
+     "ik": {
+      "lock": [
+       false,
+       false,
+       false
+      ],
+      "use": [
+       false,
+       false,
+       false
+      ],
+      "lim": [
+       -3.1415927410125732,
+       3.1415927410125732,
+       -3.1415927410125732,
+       3.1415927410125732,
+       -3.1415927410125732,
+       3.1415927410125732
+      ]
+     }
+    },
+    "Forearm.R": {
+     "parent": "UpperArm.R",
+     "rotmode": "QUATERNION",
+     "cons": [
+      [
+       "IK",
+       "RA arm IK (target IK_Hand.R, pole IK_ElbowPole.R)",
+       "IK_Hand.R",
+       1.0,
+       false,
+       {
+        "owner_space": "WORLD",
+        "chain_count": 2,
+        "pole_subtarget": "IK_ElbowPole.R",
+        "pole_angle": -1.5707963705062866
+       }
+      ]
+     ],
+     "ik": {
+      "lock": [
+       false,
+       true,
+       true
+      ],
+      "use": [
+       true,
+       false,
+       false
+      ],
+      "lim": [
+       -0.9374266266822815,
+       1.2442349195480347,
+       -3.1415927410125732,
+       3.1415927410125732,
+       -3.1415927410125732,
+       3.1415927410125732
+      ]
+     }
+    },
+    "ForearmTwist_Mid.R": {
+     "parent": "Forearm.R",
+     "rotmode": "QUATERNION",
+     "cons": [
+      [
+       "TRANSFORM",
+       "RA forearm twist 50% of requested twist, clamped -80..+80",
+       "MCH_WristAim.R",
+       1.0,
+       false,
+       {
+        "owner_space": "LOCAL"
+       }
+      ]
+     ],
+     "ik": {
+      "lock": [
+       false,
+       false,
+       false
+      ],
+      "use": [
+       false,
+       false,
+       false
+      ],
+      "lim": [
+       -3.1415927410125732,
+       3.1415927410125732,
+       -3.1415927410125732,
+       3.1415927410125732,
+       -3.1415927410125732,
+       3.1415927410125732
+      ]
+     }
+    },
+    "ForearmTwist_Wrist.R": {
+     "parent": "Forearm.R",
+     "rotmode": "QUATERNION",
+     "cons": [
+      [
+       "TRANSFORM",
+       "RA forearm twist 100% of requested twist, clamped -80..+80",
+       "MCH_WristAim.R",
+       1.0,
+       false,
+       {
+        "owner_space": "LOCAL"
+       }
+      ]
+     ],
+     "ik": {
+      "lock": [
+       false,
+       false,
+       false
+      ],
+      "use": [
+       false,
+       false,
+       false
+      ],
+      "lim": [
+       -3.1415927410125732,
+       3.1415927410125732,
+       -3.1415927410125732,
+       3.1415927410125732,
+       -3.1415927410125732,
+       3.1415927410125732
+      ]
+     }
+    },
+    "Hand.R": {
+     "parent": "ForearmTwist_Wrist.R",
+     "rotmode": "QUATERNION",
+     "cons": [
+      [
+       "DAMPED_TRACK",
+       "RA hand swing = requested finger axis",
+       "MCH_WristAim.R",
+       1.0,
+       false,
+       {
+        "owner_space": "WORLD"
+       }
+      ],
+      [
+       "LIMIT_ROTATION",
+       "RA wrist swing limits (local XYZ: X flex, Z dev)",
+       null,
+       1.0,
+       false,
+       {
+        "min_x": -1.0471975803375244,
+        "max_x": 1.2217304706573486,
+        "min_y": 0.0,
+        "max_y": 0.0,
+        "min_z": -0.3490658402442932,
+        "max_z": 0.6108652353286743,
+        "use_limit_x": true,
+        "use_limit_y": false,
+        "use_limit_z": true,
+        "owner_space": "LOCAL"
+       }
+      ]
+     ],
+     "ik": {
+      "lock": [
+       false,
+       false,
+       false
+      ],
+      "use": [
+       false,
+       false,
+       false
+      ],
+      "lim": [
+       -3.1415927410125732,
+       3.1415927410125732,
+       -3.1415927410125732,
+       3.1415927410125732,
+       -3.1415927410125732,
+       3.1415927410125732
+      ]
+     }
+    },
+    "Index_1_MCP.R": {
+     "parent": "Hand.R",
+     "rotmode": "ZYX",
+     "cons": [
+      [
+       "ACTION",
+       "SG close (driven by GRIP CLOSE)",
+       "",
+       1.0,
+       false,
+       {
+        "owner_space": "LOCAL"
+       }
+      ],
+      [
+       "ACTION",
+       "SL slash (driven by SLASH GRIP)",
+       "",
+       1.0,
+       false,
+       {
+        "owner_space": "LOCAL"
+       }
+      ]
+     ],
+     "ik": {
+      "lock": [
+       false,
+       false,
+       false
+      ],
+      "use": [
+       false,
+       false,
+       false
+      ],
+      "lim": [
+       -3.1415927410125732,
+       3.1415927410125732,
+       -3.1415927410125732,
+       3.1415927410125732,
+       -3.1415927410125732,
+       3.1415927410125732
+      ]
+     }
+    },
+    "Index_2_PIP.R": {
+     "parent": "Index_1_MCP.R",
+     "rotmode": "XYZ",
+     "cons": [
+      [
+       "ACTION",
+       "SG close (driven by GRIP CLOSE)",
+       "",
+       1.0,
+       false,
+       {
+        "owner_space": "LOCAL"
+       }
+      ],
+      [
+       "ACTION",
+       "SL slash (driven by SLASH GRIP)",
+       "",
+       1.0,
+       false,
+       {
+        "owner_space": "LOCAL"
+       }
+      ]
+     ],
+     "ik": {
+      "lock": [
+       false,
+       false,
+       false
+      ],
+      "use": [
+       false,
+       false,
+       false
+      ],
+      "lim": [
+       -3.1415927410125732,
+       3.1415927410125732,
+       -3.1415927410125732,
+       3.1415927410125732,
+       -3.1415927410125732,
+       3.1415927410125732
+      ]
+     }
+    },
+    "Index_3_DIP.R": {
+     "parent": "Index_2_PIP.R",
+     "rotmode": "XYZ",
+     "cons": [
+      [
+       "ACTION",
+       "SG close (driven by GRIP CLOSE)",
+       "",
+       1.0,
+       false,
+       {
+        "owner_space": "LOCAL"
+       }
+      ],
+      [
+       "ACTION",
+       "SL slash (driven by SLASH GRIP)",
+       "",
+       1.0,
+       false,
+       {
+        "owner_space": "LOCAL"
+       }
+      ]
+     ],
+     "ik": {
+      "lock": [
+       false,
+       false,
+       false
+      ],
+      "use": [
+       false,
+       false,
+       false
+      ],
+      "lim": [
+       -3.1415927410125732,
+       3.1415927410125732,
+       -3.1415927410125732,
+       3.1415927410125732,
+       -3.1415927410125732,
+       3.1415927410125732
+      ]
+     }
+    },
+    "Middle_1_MCP.R": {
+     "parent": "Hand.R",
+     "rotmode": "ZYX",
+     "cons": [
+      [
+       "ACTION",
+       "SG close (driven by GRIP CLOSE)",
+       "",
+       1.0,
+       false,
+       {
+        "owner_space": "LOCAL"
+       }
+      ],
+      [
+       "ACTION",
+       "SL slash (driven by SLASH GRIP)",
+       "",
+       1.0,
+       false,
+       {
+        "owner_space": "LOCAL"
+       }
+      ]
+     ],
+     "ik": {
+      "lock": [
+       false,
+       false,
+       false
+      ],
+      "use": [
+       false,
+       false,
+       false
+      ],
+      "lim": [
+       -3.1415927410125732,
+       3.1415927410125732,
+       -3.1415927410125732,
+       3.1415927410125732,
+       -3.1415927410125732,
+       3.1415927410125732
+      ]
+     }
+    },
+    "Middle_2_PIP.R": {
+     "parent": "Middle_1_MCP.R",
+     "rotmode": "XYZ",
+     "cons": [
+      [
+       "ACTION",
+       "SG close (driven by GRIP CLOSE)",
+       "",
+       1.0,
+       false,
+       {
+        "owner_space": "LOCAL"
+       }
+      ],
+      [
+       "ACTION",
+       "SL slash (driven by SLASH GRIP)",
+       "",
+       1.0,
+       false,
+       {
+        "owner_space": "LOCAL"
+       }
+      ]
+     ],
+     "ik": {
+      "lock": [
+       false,
+       false,
+       false
+      ],
+      "use": [
+       false,
+       false,
+       false
+      ],
+      "lim": [
+       -3.1415927410125732,
+       3.1415927410125732,
+       -3.1415927410125732,
+       3.1415927410125732,
+       -3.1415927410125732,
+       3.1415927410125732
+      ]
+     }
+    },
+    "Middle_3_DIP.R": {
+     "parent": "Middle_2_PIP.R",
+     "rotmode": "XYZ",
+     "cons": [
+      [
+       "ACTION",
+       "SG close (driven by GRIP CLOSE)",
+       "",
+       1.0,
+       false,
+       {
+        "owner_space": "LOCAL"
+       }
+      ],
+      [
+       "ACTION",
+       "SL slash (driven by SLASH GRIP)",
+       "",
+       1.0,
+       false,
+       {
+        "owner_space": "LOCAL"
+       }
+      ]
+     ],
+     "ik": {
+      "lock": [
+       false,
+       false,
+       false
+      ],
+      "use": [
+       false,
+       false,
+       false
+      ],
+      "lim": [
+       -3.1415927410125732,
+       3.1415927410125732,
+       -3.1415927410125732,
+       3.1415927410125732,
+       -3.1415927410125732,
+       3.1415927410125732
+      ]
+     }
+    },
+    "Ring_1_MCP.R": {
+     "parent": "Hand.R",
+     "rotmode": "ZYX",
+     "cons": [
+      [
+       "ACTION",
+       "SG close (driven by GRIP CLOSE)",
+       "",
+       1.0,
+       false,
+       {
+        "owner_space": "LOCAL"
+       }
+      ],
+      [
+       "ACTION",
+       "SL slash (driven by SLASH GRIP)",
+       "",
+       1.0,
+       false,
+       {
+        "owner_space": "LOCAL"
+       }
+      ]
+     ],
+     "ik": {
+      "lock": [
+       false,
+       false,
+       false
+      ],
+      "use": [
+       false,
+       false,
+       false
+      ],
+      "lim": [
+       -3.1415927410125732,
+       3.1415927410125732,
+       -3.1415927410125732,
+       3.1415927410125732,
+       -3.1415927410125732,
+       3.1415927410125732
+      ]
+     }
+    },
+    "Ring_2_PIP.R": {
+     "parent": "Ring_1_MCP.R",
+     "rotmode": "XYZ",
+     "cons": [
+      [
+       "ACTION",
+       "SG close (driven by GRIP CLOSE)",
+       "",
+       1.0,
+       false,
+       {
+        "owner_space": "LOCAL"
+       }
+      ],
+      [
+       "ACTION",
+       "SL slash (driven by SLASH GRIP)",
+       "",
+       1.0,
+       false,
+       {
+        "owner_space": "LOCAL"
+       }
+      ]
+     ],
+     "ik": {
+      "lock": [
+       false,
+       false,
+       false
+      ],
+      "use": [
+       false,
+       false,
+       false
+      ],
+      "lim": [
+       -3.1415927410125732,
+       3.1415927410125732,
+       -3.1415927410125732,
+       3.1415927410125732,
+       -3.1415927410125732,
+       3.1415927410125732
+      ]
+     }
+    },
+    "Ring_3_DIP.R": {
+     "parent": "Ring_2_PIP.R",
+     "rotmode": "XYZ",
+     "cons": [
+      [
+       "ACTION",
+       "SG close (driven by GRIP CLOSE)",
+       "",
+       1.0,
+       false,
+       {
+        "owner_space": "LOCAL"
+       }
+      ],
+      [
+       "ACTION",
+       "SL slash (driven by SLASH GRIP)",
+       "",
+       1.0,
+       false,
+       {
+        "owner_space": "LOCAL"
+       }
+      ]
+     ],
+     "ik": {
+      "lock": [
+       false,
+       false,
+       false
+      ],
+      "use": [
+       false,
+       false,
+       false
+      ],
+      "lim": [
+       -3.1415927410125732,
+       3.1415927410125732,
+       -3.1415927410125732,
+       3.1415927410125732,
+       -3.1415927410125732,
+       3.1415927410125732
+      ]
+     }
+    },
+    "Pinky_1_MCP.R": {
+     "parent": "Hand.R",
+     "rotmode": "ZYX",
+     "cons": [
+      [
+       "ACTION",
+       "SG close (driven by GRIP CLOSE)",
+       "",
+       1.0,
+       false,
+       {
+        "owner_space": "LOCAL"
+       }
+      ],
+      [
+       "ACTION",
+       "SL slash (driven by SLASH GRIP)",
+       "",
+       1.0,
+       false,
+       {
+        "owner_space": "LOCAL"
+       }
+      ]
+     ],
+     "ik": {
+      "lock": [
+       false,
+       false,
+       false
+      ],
+      "use": [
+       false,
+       false,
+       false
+      ],
+      "lim": [
+       -3.1415927410125732,
+       3.1415927410125732,
+       -3.1415927410125732,
+       3.1415927410125732,
+       -3.1415927410125732,
+       3.1415927410125732
+      ]
+     }
+    },
+    "Pinky_2_PIP.R": {
+     "parent": "Pinky_1_MCP.R",
+     "rotmode": "XYZ",
+     "cons": [
+      [
+       "ACTION",
+       "SG close (driven by GRIP CLOSE)",
+       "",
+       1.0,
+       false,
+       {
+        "owner_space": "LOCAL"
+       }
+      ],
+      [
+       "ACTION",
+       "SL slash (driven by SLASH GRIP)",
+       "",
+       1.0,
+       false,
+       {
+        "owner_space": "LOCAL"
+       }
+      ]
+     ],
+     "ik": {
+      "lock": [
+       false,
+       false,
+       false
+      ],
+      "use": [
+       false,
+       false,
+       false
+      ],
+      "lim": [
+       -3.1415927410125732,
+       3.1415927410125732,
+       -3.1415927410125732,
+       3.1415927410125732,
+       -3.1415927410125732,
+       3.1415927410125732
+      ]
+     }
+    },
+    "Pinky_3_DIP.R": {
+     "parent": "Pinky_2_PIP.R",
+     "rotmode": "XYZ",
+     "cons": [
+      [
+       "ACTION",
+       "SG close (driven by GRIP CLOSE)",
+       "",
+       1.0,
+       false,
+       {
+        "owner_space": "LOCAL"
+       }
+      ],
+      [
+       "ACTION",
+       "SL slash (driven by SLASH GRIP)",
+       "",
+       1.0,
+       false,
+       {
+        "owner_space": "LOCAL"
+       }
+      ]
+     ],
+     "ik": {
+      "lock": [
+       false,
+       false,
+       false
+      ],
+      "use": [
+       false,
+       false,
+       false
+      ],
+      "lim": [
+       -3.1415927410125732,
+       3.1415927410125732,
+       -3.1415927410125732,
+       3.1415927410125732,
+       -3.1415927410125732,
+       3.1415927410125732
+      ]
+     }
+    },
+    "Thumb_1_CMC.R": {
+     "parent": "Hand.R",
+     "rotmode": "XYZ",
+     "cons": [
+      [
+       "ACTION",
+       "SG close (driven by GRIP CLOSE)",
+       "",
+       1.0,
+       false,
+       {
+        "owner_space": "LOCAL"
+       }
+      ],
+      [
+       "ACTION",
+       "SL slash (driven by SLASH GRIP)",
+       "",
+       1.0,
+       false,
+       {
+        "owner_space": "LOCAL"
+       }
+      ]
+     ],
+     "ik": {
+      "lock": [
+       false,
+       false,
+       false
+      ],
+      "use": [
+       false,
+       false,
+       false
+      ],
+      "lim": [
+       -3.1415927410125732,
+       3.1415927410125732,
+       -3.1415927410125732,
+       3.1415927410125732,
+       -3.1415927410125732,
+       3.1415927410125732
+      ]
+     }
+    },
+    "Thumb_2_MCP.R": {
+     "parent": "Thumb_1_CMC.R",
+     "rotmode": "XYZ",
+     "cons": [
+      [
+       "ACTION",
+       "SG close (driven by GRIP CLOSE)",
+       "",
+       1.0,
+       false,
+       {
+        "owner_space": "LOCAL"
+       }
+      ],
+      [
+       "ACTION",
+       "SL slash (driven by SLASH GRIP)",
+       "",
+       1.0,
+       false,
+       {
+        "owner_space": "LOCAL"
+       }
+      ]
+     ],
+     "ik": {
+      "lock": [
+       false,
+       false,
+       false
+      ],
+      "use": [
+       false,
+       false,
+       false
+      ],
+      "lim": [
+       -3.1415927410125732,
+       3.1415927410125732,
+       -3.1415927410125732,
+       3.1415927410125732,
+       -3.1415927410125732,
+       3.1415927410125732
+      ]
+     }
+    },
+    "Thumb_3_IP.R": {
+     "parent": "Thumb_2_MCP.R",
+     "rotmode": "XYZ",
+     "cons": [
+      [
+       "ACTION",
+       "SG close (driven by GRIP CLOSE)",
+       "",
+       1.0,
+       false,
+       {
+        "owner_space": "LOCAL"
+       }
+      ],
+      [
+       "ACTION",
+       "SL slash (driven by SLASH GRIP)",
+       "",
+       1.0,
+       false,
+       {
+        "owner_space": "LOCAL"
+       }
+      ]
+     ],
+     "ik": {
+      "lock": [
+       false,
+       false,
+       false
+      ],
+      "use": [
+       false,
+       false,
+       false
+      ],
+      "lim": [
+       -3.1415927410125732,
+       3.1415927410125732,
+       -3.1415927410125732,
+       3.1415927410125732,
+       -3.1415927410125732,
+       3.1415927410125732
+      ]
+     }
+    },
+    "Katana_Socket.R": {
+     "parent": "Hand.R",
+     "rotmode": "QUATERNION",
+     "cons": [
+      [
+       "ACTION",
+       "SL slash (driven by SLASH GRIP)",
+       "",
+       1.0,
+       false,
+       {
+        "owner_space": "LOCAL"
+       }
+      ]
+     ],
+     "ik": {
+      "lock": [
+       false,
+       false,
+       false
+      ],
+      "use": [
+       false,
+       false,
+       false
+      ],
+      "lim": [
+       -3.1415927410125732,
+       3.1415927410125732,
+       -3.1415927410125732,
+       3.1415927410125732,
+       -3.1415927410125732,
+       3.1415927410125732
+      ]
+     }
+    },
+    "MCH_WristAim.R": {
+     "parent": "Forearm.R",
+     "rotmode": "QUATERNION",
+     "cons": [
+      [
+       "COPY_ROTATION",
+       "RA requested hand orientation = IK_Hand.R",
+       "IK_Hand.R",
+       1.0,
+       false,
+       {
+        "owner_space": "WORLD"
+       }
+      ]
+     ],
+     "ik": {
+      "lock": [
+       false,
+       false,
+       false
+      ],
+      "use": [
+       false,
+       false,
+       false
+      ],
+      "lim": [
+       -3.1415927410125732,
+       3.1415927410125732,
+       -3.1415927410125732,
+       3.1415927410125732,
+       -3.1415927410125732,
+       3.1415927410125732
+      ]
+     }
+    },
+    "PRESET_Hand.R": {
+     "parent": "Shoulder_Root.R",
+     "rotmode": "QUATERNION",
+     "cons": [
+      [
+       "ACTION",
+       "RA preset SWORD POSE (view)",
+       "",
+       1.0,
+       false,
+       {
+        "owner_space": "LOCAL"
+       }
+      ],
+      [
+       "ACTION",
+       "RA preset SWORD POSE (exact)",
+       "",
+       0.0,
+       false,
+       {
+        "owner_space": "LOCAL"
+       }
+      ],
+      [
+       "ACTION",
+       "RA preset SWING CHECK",
+       "",
+       0.0,
+       false,
+       {
+        "owner_space": "LOCAL"
+       }
+      ]
+     ],
+     "ik": {
+      "lock": [
+       false,
+       false,
+       false
+      ],
+      "use": [
+       false,
+       false,
+       false
+      ],
+      "lim": [
+       -3.1415927410125732,
+       3.1415927410125732,
+       -3.1415927410125732,
+       3.1415927410125732,
+       -3.1415927410125732,
+       3.1415927410125732
+      ]
+     }
+    },
+    "IK_Hand.R": {
+     "parent": "PRESET_Hand.R",
+     "rotmode": "QUATERNION",
+     "cons": [],
+     "ik": {
+      "lock": [
+       false,
+       false,
+       false
+      ],
+      "use": [
+       false,
+       false,
+       false
+      ],
+      "lim": [
+       -3.1415927410125732,
+       3.1415927410125732,
+       -3.1415927410125732,
+       3.1415927410125732,
+       -3.1415927410125732,
+       3.1415927410125732
+      ]
+     }
+    },
+    "PRESET_ElbowPole.R": {
+     "parent": "Shoulder_Root.R",
+     "rotmode": "QUATERNION",
+     "cons": [
+      [
+       "ACTION",
+       "RA preset SWORD POSE (view)",
+       "",
+       1.0,
+       false,
+       {
+        "owner_space": "LOCAL"
+       }
+      ],
+      [
+       "ACTION",
+       "RA preset SWORD POSE (exact)",
+       "",
+       0.0,
+       false,
+       {
+        "owner_space": "LOCAL"
+       }
+      ],
+      [
+       "ACTION",
+       "RA preset SWING CHECK",
+       "",
+       0.0,
+       false,
+       {
+        "owner_space": "LOCAL"
+       }
+      ]
+     ],
+     "ik": {
+      "lock": [
+       false,
+       false,
+       false
+      ],
+      "use": [
+       false,
+       false,
+       false
+      ],
+      "lim": [
+       -3.1415927410125732,
+       3.1415927410125732,
+       -3.1415927410125732,
+       3.1415927410125732,
+       -3.1415927410125732,
+       3.1415927410125732
+      ]
+     }
+    },
+    "IK_ElbowPole.R": {
+     "parent": "PRESET_ElbowPole.R",
+     "rotmode": "QUATERNION",
+     "cons": [],
+     "ik": {
+      "lock": [
+       false,
+       false,
+       false
+      ],
+      "use": [
+       false,
+       false,
+       false
+      ],
+      "lim": [
+       -3.1415927410125732,
+       3.1415927410125732,
+       -3.1415927410125732,
+       3.1415927410125732,
+       -3.1415927410125732,
+       3.1415927410125732
+      ]
+     }
+    }
+   }
+  },
+  "SG_Fill": {
+   "type": "LIGHT",
+   "parent": null,
+   "parent_bone": "",
+   "hide_render": false,
+   "hide_viewport": false,
+   "hide_get": false,
+   "visible_get": false,
+   "collections": [
+    "SG_Cameras_Lights"
+   ],
+   "constraints": [],
+   "action": null,
+   "nla": [],
+   "drivers": 0,
+   "verts": null,
+   "modifiers": []
+  },
+  "SG_Floor_Reference": {
+   "type": "MESH",
+   "parent": null,
+   "parent_bone": "",
+   "hide_render": false,
+   "hide_viewport": false,
+   "hide_get": false,
+   "visible_get": false,
+   "collections": [
+    "SG_Cameras_Lights"
+   ],
+   "constraints": [],
+   "action": null,
+   "nla": [],
+   "drivers": 0,
+   "verts": 4,
+   "modifiers": []
+  },
+  "SG_Guide_CameraForward": {
+   "type": "MESH",
+   "parent": null,
+   "parent_bone": "",
+   "hide_render": false,
+   "hide_viewport": false,
+   "hide_get": false,
+   "visible_get": false,
+   "collections": [
+    "SG_Guides"
+   ],
+   "constraints": [],
+   "action": null,
+   "nla": [],
+   "drivers": 0,
+   "verts": 24,
+   "modifiers": []
+  },
+  "SG_Key": {
+   "type": "LIGHT",
+   "parent": null,
+   "parent_bone": "",
+   "hide_render": false,
+   "hide_viewport": false,
+   "hide_get": false,
+   "visible_get": false,
+   "collections": [
+    "SG_Cameras_Lights"
+   ],
+   "constraints": [],
+   "action": null,
+   "nla": [],
+   "drivers": 0,
+   "verts": null,
+   "modifiers": []
+  },
+  "SG_Rim": {
+   "type": "LIGHT",
+   "parent": null,
+   "parent_bone": "",
+   "hide_render": false,
+   "hide_viewport": false,
+   "hide_get": false,
+   "visible_get": false,
+   "collections": [
+    "SG_Cameras_Lights"
+   ],
+   "constraints": [],
+   "action": null,
+   "nla": [],
+   "drivers": 0,
+   "verts": null,
+   "modifiers": []
+  },
+  "WGT_IK_Hand": {
+   "type": "MESH",
+   "parent": null,
+   "parent_bone": "",
+   "hide_render": false,
+   "hide_viewport": false,
+   "hide_get": null,
+   "visible_get": null,
+   "collections": [
+    "RA_Widgets"
+   ],
+   "constraints": [],
+   "action": null,
+   "nla": [],
+   "drivers": 0,
+   "verts": 30,
+   "modifiers": []
+  },
+  "WGT_IK_Pole": {
+   "type": "MESH",
+   "parent": null,
+   "parent_bone": "",
+   "hide_render": false,
+   "hide_viewport": false,
+   "hide_get": null,
+   "visible_get": null,
+   "collections": [
+    "RA_Widgets"
+   ],
+   "constraints": [],
+   "action": null,
+   "nla": [],
+   "drivers": 0,
+   "verts": 6,
+   "modifiers": []
+  }
+ },
+ "actions": {
+  "Katana_Dash": {
+   "range": [
+    0.0,
+    30.0
+   ],
+   "use_cyclic": false,
+   "manual": true,
+   "n_fcurves": 12,
+   "key_frames": [
+    0.0,
+    2.0,
+    4.0,
+    6.0,
+    8.0,
+    10.0,
+    13.0,
+    16.0,
+    19.0,
+    22.0,
+    24.0,
+    26.0,
+    28.0,
+    30.0
+   ],
+   "markers": [
+    [
+     0,
+     "IDLE"
+    ],
+    [
+     2,
+     "Dn1"
+    ],
+    [
+     4,
+     "Dn2"
+    ],
+    [
+     6,
+     "Dn3"
+    ],
+    [
+     8,
+     "Dn4"
+    ],
+    [
+     10,
+     "Dhold"
+    ],
+    [
+     13,
+     "LOOP13"
+    ],
+    [
+     16,
+     "LOOP16"
+    ],
+    [
+     19,
+     "LOOP19"
+    ],
+    [
+     22,
+     "Dhold"
+    ],
+    [
+     24,
+     "Dx0"
+    ],
+    [
+     26,
+     "Dx1"
+    ],
+    [
+     28,
+     "Dx2"
+    ],
+    [
+     30,
+     "IDLE"
+    ],
+    [
+     10,
+     "loop_start"
+    ],
+    [
+     22,
+     "loop_end"
+    ]
+   ],
+   "slots": [
+    "OBRArm_Rig"
+   ],
+   "paths_sample": [
+    "[\"ARM_STRETCH",
+    "constraints[\"SLASH GRIP 0=approved 1=slash",
+    "pose.bones[\"IK_ElbowPole.R",
+    "pose.bones[\"IK_Hand.R"
+   ]
+  },
+  "Katana_Dash_BodyFX": {
+   "range": [
+    0.0,
+    30.0
+   ],
+   "use_cyclic": false,
+   "manual": true,
+   "n_fcurves": 1,
+   "key_frames": [
+    0.0,
+    10.0,
+    13.0,
+    16.0,
+    19.0,
+    22.0,
+    30.0
+   ],
+   "markers": [],
+   "slots": [
+    "OBFX_Body"
+   ],
+   "paths_sample": [
+    "rotation_euler[2]"
+   ]
+  },
+  "Katana_Dash_CamFX": {
+   "range": [
+    0.0,
+    30.0
+   ],
+   "use_cyclic": false,
+   "manual": true,
+   "n_fcurves": 3,
+   "key_frames": [
+    0.0,
+    1.0,
+    2.0,
+    3.0,
+    4.0,
+    5.0,
+    6.0,
+    7.0,
+    8.0,
+    9.0,
+    10.0,
+    13.0,
+    16.0,
+    19.0,
+    22.0,
+    26.0,
+    28.0,
+    30.0
+   ],
+   "markers": [],
+   "slots": [
+    "OBFX_CamShake"
+   ],
+   "paths_sample": [
+    "rotation_euler[0]",
+    "rotation_euler[1]",
+    "rotation_euler[2]"
+   ]
+  },
+  "Katana_Draw": {
+   "range": [
+    0.0,
+    20.0
+   ],
+   "use_cyclic": false,
+   "manual": true,
+   "n_fcurves": 12,
+   "key_frames": [
+    0.0,
+    4.0,
+    8.0,
+    9.0,
+    10.0,
+    11.0,
+    13.0,
+    18.0,
+    18.5,
+    19.0,
+    19.5,
+    19.8,
+    20.0
+   ],
+   "markers": [
+    [
+     0,
+     "Dw0"
+    ],
+    [
+     4,
+     "Dw1"
+    ],
+    [
+     8,
+     "Dw2"
+    ],
+    [
+     9,
+     "Dw2b"
+    ],
+    [
+     10,
+     "Dw3"
+    ],
+    [
+     11,
+     "Dw4"
+    ],
+    [
+     13,
+     "Dw5"
+    ],
+    [
+     18,
+     "IDLE"
+    ],
+    [
+     19,
+     "DW_O_l"
+    ],
+    [
+     20,
+     "DW_END"
+    ]
+   ],
+   "slots": [
+    "OBRArm_Rig"
+   ],
+   "paths_sample": [
+    "[\"ARM_STRETCH",
+    "constraints[\"SLASH GRIP 0=approved 1=slash",
+    "pose.bones[\"IK_ElbowPole.R",
+    "pose.bones[\"IK_Hand.R"
+   ]
+  },
+  "Katana_Draw_BodyFX": {
+   "range": [
+    0.0,
+    20.0
+   ],
+   "use_cyclic": false,
+   "manual": true,
+   "n_fcurves": 1,
+   "key_frames": [
+    0.0,
+    20.0
+   ],
+   "markers": [],
+   "slots": [
+    "OBFX_Body"
+   ],
+   "paths_sample": [
+    "rotation_euler[0]"
+   ]
+  },
+  "Katana_Draw_CamFX": {
+   "range": [
+    0.0,
+    20.0
+   ],
+   "use_cyclic": false,
+   "manual": true,
+   "n_fcurves": 3,
+   "key_frames": [
+    0.0,
+    1.0,
+    2.0,
+    3.0,
+    4.0,
+    5.0,
+    6.0,
+    7.0,
+    8.0,
+    9.0,
+    10.0,
+    11.0,
+    12.0,
+    13.0,
+    14.0,
+    15.0,
+    16.0,
+    17.0,
+    18.0,
+    19.0,
+    20.0
+   ],
+   "markers": [],
+   "slots": [
+    "OBFX_CamShake"
+   ],
+   "paths_sample": [
+    "rotation_euler[0]",
+    "rotation_euler[1]",
+    "rotation_euler[2]"
+   ]
+  },
+  "Katana_Draw_ScabbardProxy": {
+   "range": [
+    0.0,
+    13.0
+   ],
+   "use_cyclic": false,
+   "manual": true,
+   "n_fcurves": 7,
+   "key_frames": [
+    0.0,
+    0.25,
+    0.5,
+    0.75,
+    1.0,
+    1.25,
+    1.5,
+    1.75,
+    2.0,
+    2.25,
+    2.5,
+    2.75,
+    3.0,
+    3.25,
+    3.5,
+    3.75,
+    4.0,
+    4.25,
+    4.5,
+    4.75,
+    5.0,
+    5.25,
+    5.5,
+    5.75,
+    6.0,
+    6.25,
+    6.5,
+    6.75,
+    7.0,
+    7.25,
+    7.5,
+    7.75,
+    8.0,
+    13.0
+   ],
+   "markers": [],
+   "slots": [
+    "OBM6_ScabbardProxy_Mouth"
+   ],
+   "paths_sample": [
+    "location[0]",
+    "location[1]",
+    "location[2]",
+    "rotation_quaternion[0]",
+    "rotation_quaternion[1]",
+    "rotation_quaternion[2]",
+    "rotation_quaternion[3]"
+   ]
+  },
+  "Katana_Draw_SwordParent": {
+   "range": [
+    -1.0,
+    0.0
+   ],
+   "use_cyclic": false,
+   "manual": true,
+   "n_fcurves": 2,
+   "key_frames": [
+    -1.0,
+    0.0
+   ],
+   "markers": [],
+   "slots": [
+    "OBKatana_Cyber_v01"
+   ],
+   "paths_sample": [
+    "constraints[\"M6_ChildOf_Hand",
+    "constraints[\"M6_ChildOf_Scabbard"
+   ]
+  },
+  "Katana_GuardEnter": {
+   "range": [
+    0.0,
+    11.0
+   ],
+   "use_cyclic": false,
+   "manual": true,
+   "n_fcurves": 12,
+   "key_frames": [
+    0.0,
+    3.0,
+    3.5,
+    3.75,
+    4.0,
+    5.0,
+    6.25,
+    6.5,
+    6.75,
+    8.0,
+    8.5,
+    9.0,
+    9.6,
+    10.0,
+    11.0
+   ],
+   "markers": [
+    [
+     0,
+     "IDLE"
+    ],
+    [
+     3,
+     "Gin1"
+    ],
+    [
+     4,
+     "Gin1b"
+    ],
+    [
+     5,
+     "Gin2"
+    ],
+    [
+     8,
+     "GHOLD"
+    ],
+    [
+     9,
+     "GE_O_l"
+    ],
+    [
+     10,
+     "GE_U_l"
+    ],
+    [
+     11,
+     "GE_END"
+    ]
+   ],
+   "slots": [
+    "OBRArm_Rig"
+   ],
+   "paths_sample": [
+    "[\"ARM_STRETCH",
+    "constraints[\"SLASH GRIP 0=approved 1=slash",
+    "pose.bones[\"IK_ElbowPole.R",
+    "pose.bones[\"IK_Hand.R"
+   ]
+  },
+  "Katana_GuardEnter_BodyFX": {
+   "range": [
+    0.0,
+    11.0
+   ],
+   "use_cyclic": false,
+   "manual": true,
+   "n_fcurves": 1,
+   "key_frames": [
+    0.0,
+    5.0,
+    8.0,
+    9.0,
+    11.0
+   ],
+   "markers": [],
+   "slots": [
+    "OBFX_Body"
+   ],
+   "paths_sample": [
+    "rotation_euler[0]"
+   ]
+  },
+  "Katana_GuardEnter_CamFX": {
+   "range": [
+    0.0,
+    11.0
+   ],
+   "use_cyclic": false,
+   "manual": true,
+   "n_fcurves": 3,
+   "key_frames": [
+    0.0,
+    1.0,
+    2.0,
+    3.0,
+    4.0,
+    5.0,
+    6.0,
+    7.0,
+    8.0,
+    9.0,
+    10.0,
+    11.0
+   ],
+   "markers": [],
+   "slots": [
+    "OBFX_CamShake"
+   ],
+   "paths_sample": [
+    "rotation_euler[0]",
+    "rotation_euler[1]",
+    "rotation_euler[2]"
+   ]
+  },
+  "Katana_GuardExit": {
+   "range": [
+    0.0,
+    13.0
+   ],
+   "use_cyclic": false,
+   "manual": true,
+   "n_fcurves": 12,
+   "key_frames": [
+    0.0,
+    3.75,
+    5.0,
+    5.75,
+    6.0,
+    7.0,
+    8.0,
+    10.0,
+    10.5,
+    11.0,
+    11.7,
+    12.0,
+    13.0
+   ],
+   "markers": [
+    [
+     0,
+     "GHOLD"
+    ],
+    [
+     5,
+     "Gout1"
+    ],
+    [
+     6,
+     "Gout1b"
+    ],
+    [
+     7,
+     "Gout2"
+    ],
+    [
+     8,
+     "Gout3"
+    ],
+    [
+     10,
+     "IDLE"
+    ],
+    [
+     11,
+     "GX_O_l"
+    ],
+    [
+     12,
+     "GX_U_l"
+    ],
+    [
+     13,
+     "GX_END"
+    ]
+   ],
+   "slots": [
+    "OBRArm_Rig"
+   ],
+   "paths_sample": [
+    "[\"ARM_STRETCH",
+    "constraints[\"SLASH GRIP 0=approved 1=slash",
+    "pose.bones[\"IK_ElbowPole.R",
+    "pose.bones[\"IK_Hand.R"
+   ]
+  },
+  "Katana_GuardExit_BodyFX": {
+   "range": [
+    0.0,
+    13.0
+   ],
+   "use_cyclic": false,
+   "manual": true,
+   "n_fcurves": 1,
+   "key_frames": [
+    0.0,
+    13.0
+   ],
+   "markers": [],
+   "slots": [
+    "OBFX_Body"
+   ],
+   "paths_sample": [
+    "rotation_euler[0]"
+   ]
+  },
+  "Katana_GuardExit_CamFX": {
+   "range": [
+    0.0,
+    13.0
+   ],
+   "use_cyclic": false,
+   "manual": true,
+   "n_fcurves": 3,
+   "key_frames": [
+    0.0,
+    1.0,
+    2.0,
+    3.0,
+    4.0,
+    5.0,
+    6.0,
+    7.0,
+    8.0,
+    9.0,
+    10.0,
+    11.0,
+    12.0,
+    13.0
+   ],
+   "markers": [],
+   "slots": [
+    "OBFX_CamShake"
+   ],
+   "paths_sample": [
+    "rotation_euler[0]",
+    "rotation_euler[1]",
+    "rotation_euler[2]"
+   ]
+  },
+  "Katana_GuardHit": {
+   "range": [
+    0.0,
+    12.0
+   ],
+   "use_cyclic": false,
+   "manual": true,
+   "n_fcurves": 12,
+   "key_frames": [
+    0.0,
+    2.0,
+    5.0,
+    9.0,
+    12.0
+   ],
+   "markers": [
+    [
+     0,
+     "GHOLD"
+    ],
+    [
+     2,
+     "Hh1"
+    ],
+    [
+     5,
+     "Hh2"
+    ],
+    [
+     9,
+     "Hh3"
+    ],
+    [
+     12,
+     "GHOLD"
+    ]
+   ],
+   "slots": [
+    "OBRArm_Rig"
+   ],
+   "paths_sample": [
+    "[\"ARM_STRETCH",
+    "constraints[\"SLASH GRIP 0=approved 1=slash",
+    "pose.bones[\"IK_ElbowPole.R",
+    "pose.bones[\"IK_Hand.R"
+   ]
+  },
+  "Katana_GuardHit_BodyFX": {
+   "range": [
+    0.0,
+    12.0
+   ],
+   "use_cyclic": false,
+   "manual": true,
+   "n_fcurves": 2,
+   "key_frames": [
+    0.0,
+    2.0,
+    5.0,
+    9.0,
+    12.0
+   ],
+   "markers": [],
+   "slots": [
+    "OBFX_Body"
+   ],
+   "paths_sample": [
+    "location[1]",
+    "rotation_euler[0]"
+   ]
+  },
+  "Katana_GuardHit_CamFX": {
+   "range": [
+    0.0,
+    12.0
+   ],
+   "use_cyclic": false,
+   "manual": true,
+   "n_fcurves": 3,
+   "key_frames": [
+    0.0,
+    2.0,
+    3.0,
+    5.0,
+    8.0,
+    12.0
+   ],
+   "markers": [],
+   "slots": [
+    "OBFX_CamShake"
+   ],
+   "paths_sample": [
+    "rotation_euler[0]",
+    "rotation_euler[1]",
+    "rotation_euler[2]"
+   ]
+  },
+  "Katana_GuardHold": {
+   "range": [
+    0.0,
+    30.0
+   ],
+   "use_cyclic": false,
+   "manual": true,
+   "n_fcurves": 12,
+   "key_frames": [
+    0.0,
+    15.0,
+    30.0
+   ],
+   "markers": [
+    [
+     0,
+     "GHOLD"
+    ],
+    [
+     15,
+     "LOOP15"
+    ],
+    [
+     30,
+     "GHOLD"
+    ],
+    [
+     0,
+     "loop_start"
+    ],
+    [
+     30,
+     "loop_end"
+    ]
+   ],
+   "slots": [
+    "OBRArm_Rig"
+   ],
+   "paths_sample": [
+    "[\"ARM_STRETCH",
+    "constraints[\"SLASH GRIP 0=approved 1=slash",
+    "pose.bones[\"IK_ElbowPole.R",
+    "pose.bones[\"IK_Hand.R"
+   ]
+  },
+  "Katana_GuardHold_BodyFX": {
+   "range": [
+    0.0,
+    30.0
+   ],
+   "use_cyclic": false,
+   "manual": true,
+   "n_fcurves": 1,
+   "key_frames": [
+    0.0,
+    30.0
+   ],
+   "markers": [],
+   "slots": [
+    "OBFX_Body"
+   ],
+   "paths_sample": [
+    "rotation_euler[0]"
+   ]
+  },
+  "Katana_GuardHold_CamFX": {
+   "range": [
+    0.0,
+    30.0
+   ],
+   "use_cyclic": false,
+   "manual": true,
+   "n_fcurves": 3,
+   "key_frames": [
+    0.0,
+    30.0
+   ],
+   "markers": [],
+   "slots": [
+    "OBFX_CamShake"
+   ],
+   "paths_sample": [
+    "rotation_euler[0]",
+    "rotation_euler[1]",
+    "rotation_euler[2]"
+   ]
+  },
+  "Katana_GuardSlam": {
+   "range": [
+    0.0,
+    21.0
+   ],
+   "use_cyclic": false,
+   "manual": true,
+   "n_fcurves": 12,
+   "key_frames": [
+    0.0,
+    2.0,
+    4.0,
+    5.0,
+    6.0,
+    6.5,
+    8.0,
+    10.0,
+    10.4,
+    10.8,
+    11.6,
+    12.2,
+    15.0,
+    16.5,
+    16.75,
+    17.0,
+    17.25,
+    18.0,
+    21.0
+   ],
+   "markers": [
+    [
+     0,
+     "GHOLD"
+    ],
+    [
+     2,
+     "S0b"
+    ],
+    [
+     4,
+     "S1"
+    ],
+    [
+     5,
+     "SA"
+    ],
+    [
+     6,
+     "S2"
+    ],
+    [
+     8,
+     "S4"
+    ],
+    [
+     10,
+     "S5"
+    ],
+    [
+     15,
+     "S6"
+    ],
+    [
+     17,
+     "S7"
+    ],
+    [
+     18,
+     "S8"
+    ],
+    [
+     21,
+     "IDLE"
+    ]
+   ],
+   "slots": [
+    "OBRArm_Rig"
+   ],
+   "paths_sample": [
+    "[\"ARM_STRETCH",
+    "constraints[\"SLASH GRIP 0=approved 1=slash",
+    "pose.bones[\"IK_ElbowPole.R",
+    "pose.bones[\"IK_Hand.R"
+   ]
+  },
+  "Katana_GuardSlam_BodyFX": {
+   "range": [
+    0.0,
+    21.0
+   ],
+   "use_cyclic": false,
+   "manual": true,
+   "n_fcurves": 2,
+   "key_frames": [
+    0.0,
+    4.0,
+    7.0,
+    10.0,
+    12.0,
+    15.0,
+    21.0
+   ],
+   "markers": [],
+   "slots": [
+    "OBFX_Body"
+   ],
+   "paths_sample": [
+    "location[1]",
+    "rotation_euler[0]"
+   ]
+  },
+  "Katana_GuardSlam_CamFX": {
+   "range": [
+    0.0,
+    21.0
+   ],
+   "use_cyclic": false,
+   "manual": true,
+   "n_fcurves": 3,
+   "key_frames": [
+    0.0,
+    1.0,
+    2.0,
+    3.0,
+    4.0,
+    5.0,
+    6.0,
+    7.0,
+    8.0,
+    9.0,
+    10.0,
+    11.0,
+    12.0,
+    13.0,
+    14.0,
+    15.0,
+    16.0,
+    17.0,
+    18.0,
+    19.0,
+    20.0,
+    21.0
+   ],
+   "markers": [],
+   "slots": [
+    "OBFX_CamShake"
+   ],
+   "paths_sample": [
+    "rotation_euler[0]",
+    "rotation_euler[1]",
+    "rotation_euler[2]"
+   ]
+  },
+  "Katana_JumpAir": {
+   "range": [
+    0.0,
+    20.0
+   ],
+   "use_cyclic": false,
+   "manual": true,
+   "n_fcurves": 12,
+   "key_frames": [
+    0.0,
+    10.0,
+    20.0
+   ],
+   "markers": [
+    [
+     0,
+     "Jair"
+    ],
+    [
+     10,
+     "LOOP10"
+    ],
+    [
+     20,
+     "Jair"
+    ],
+    [
+     0,
+     "loop_start"
+    ],
+    [
+     20,
+     "loop_end"
+    ]
+   ],
+   "slots": [
+    "OBRArm_Rig"
+   ],
+   "paths_sample": [
+    "[\"ARM_STRETCH",
+    "constraints[\"SLASH GRIP 0=approved 1=slash",
+    "pose.bones[\"IK_ElbowPole.R",
+    "pose.bones[\"IK_Hand.R"
+   ]
+  },
+  "Katana_JumpAir_BodyFX": {
+   "range": [
+    0.0,
+    20.0
+   ],
+   "use_cyclic": false,
+   "manual": true,
+   "n_fcurves": 1,
+   "key_frames": [
+    0.0,
+    20.0
+   ],
+   "markers": [],
+   "slots": [
+    "OBFX_Body"
+   ],
+   "paths_sample": [
+    "rotation_euler[0]"
+   ]
+  },
+  "Katana_JumpAir_CamFX": {
+   "range": [
+    0.0,
+    20.0
+   ],
+   "use_cyclic": false,
+   "manual": true,
+   "n_fcurves": 3,
+   "key_frames": [
+    0.0,
+    20.0
+   ],
+   "markers": [],
+   "slots": [
+    "OBFX_CamShake"
+   ],
+   "paths_sample": [
+    "rotation_euler[0]",
+    "rotation_euler[1]",
+    "rotation_euler[2]"
+   ]
+  },
+  "Katana_JumpLand": {
+   "range": [
+    0.0,
+    9.0
+   ],
+   "use_cyclic": false,
+   "manual": true,
+   "n_fcurves": 12,
+   "key_frames": [
+    0.0,
+    2.0,
+    5.0,
+    9.0
+   ],
+   "markers": [
+    [
+     0,
+     "Jair"
+    ],
+    [
+     2,
+     "Jl1"
+    ],
+    [
+     5,
+     "Jl2"
+    ],
+    [
+     9,
+     "IDLE"
+    ]
+   ],
+   "slots": [
+    "OBRArm_Rig"
+   ],
+   "paths_sample": [
+    "[\"ARM_STRETCH",
+    "constraints[\"SLASH GRIP 0=approved 1=slash",
+    "pose.bones[\"IK_ElbowPole.R",
+    "pose.bones[\"IK_Hand.R"
+   ]
+  },
+  "Katana_JumpLand_BodyFX": {
+   "range": [
+    0.0,
+    9.0
+   ],
+   "use_cyclic": false,
+   "manual": true,
+   "n_fcurves": 1,
+   "key_frames": [
+    0.0,
+    3.0,
+    6.0,
+    9.0
+   ],
+   "markers": [],
+   "slots": [
+    "OBFX_Body"
+   ],
+   "paths_sample": [
+    "location[2]"
+   ]
+  },
+  "Katana_JumpLand_CamFX": {
+   "range": [
+    0.0,
+    9.0
+   ],
+   "use_cyclic": false,
+   "manual": true,
+   "n_fcurves": 4,
+   "key_frames": [
+    0.0,
+    2.0,
+    5.0,
+    9.0
+   ],
+   "markers": [],
+   "slots": [
+    "OBFX_CamShake"
+   ],
+   "paths_sample": [
+    "location[2]",
+    "rotation_euler[0]",
+    "rotation_euler[1]",
+    "rotation_euler[2]"
+   ]
+  },
+  "Katana_JumpStart": {
+   "range": [
+    0.0,
+    9.0
+   ],
+   "use_cyclic": false,
+   "manual": true,
+   "n_fcurves": 12,
+   "key_frames": [
+    0.0,
+    3.0,
+    6.0,
+    9.0
+   ],
+   "markers": [
+    [
+     0,
+     "IDLE"
+    ],
+    [
+     3,
+     "Jc"
+    ],
+    [
+     6,
+     "Jup"
+    ],
+    [
+     9,
+     "Jair"
+    ]
+   ],
+   "slots": [
+    "OBRArm_Rig"
+   ],
+   "paths_sample": [
+    "[\"ARM_STRETCH",
+    "constraints[\"SLASH GRIP 0=approved 1=slash",
+    "pose.bones[\"IK_ElbowPole.R",
+    "pose.bones[\"IK_Hand.R"
+   ]
+  },
+  "Katana_JumpStart_BodyFX": {
+   "range": [
+    0.0,
+    9.0
+   ],
+   "use_cyclic": false,
+   "manual": true,
+   "n_fcurves": 1,
+   "key_frames": [
+    0.0,
+    4.0,
+    7.0,
+    9.0
+   ],
+   "markers": [],
+   "slots": [
+    "OBFX_Body"
+   ],
+   "paths_sample": [
+    "location[2]"
+   ]
+  },
+  "Katana_JumpStart_CamFX": {
+   "range": [
+    0.0,
+    9.0
+   ],
+   "use_cyclic": false,
+   "manual": true,
+   "n_fcurves": 4,
+   "key_frames": [
+    0.0,
+    3.0,
+    6.0,
+    9.0
+   ],
+   "markers": [],
+   "slots": [
+    "OBFX_CamShake"
+   ],
+   "paths_sample": [
+    "location[2]",
+    "rotation_euler[0]",
+    "rotation_euler[1]",
+    "rotation_euler[2]"
+   ]
+  },
+  "Katana_Sheathe": {
+   "range": [
+    0.0,
+    19.0
+   ],
+   "use_cyclic": false,
+   "manual": true,
+   "n_fcurves": 12,
+   "key_frames": [
+    0.0,
+    1.0,
+    3.0,
+    6.0,
+    7.5,
+    7.75,
+    8.0,
+    11.0,
+    13.0,
+    16.0,
+    19.0
+   ],
+   "markers": [
+    [
+     0,
+     "IDLE"
+    ],
+    [
+     1,
+     "Sh1"
+    ],
+    [
+     3,
+     "Sh2"
+    ],
+    [
+     6,
+     "Sh3"
+    ],
+    [
+     8,
+     "Sh4"
+    ],
+    [
+     11,
+     "Sh5"
+    ],
+    [
+     13,
+     "Dw2"
+    ],
+    [
+     16,
+     "Dw1"
+    ],
+    [
+     19,
+     "Dw0"
+    ]
+   ],
+   "slots": [
+    "OBRArm_Rig"
+   ],
+   "paths_sample": [
+    "[\"ARM_STRETCH",
+    "constraints[\"SLASH GRIP 0=approved 1=slash",
+    "pose.bones[\"IK_ElbowPole.R",
+    "pose.bones[\"IK_Hand.R"
+   ]
+  },
+  "Katana_Sheathe_BodyFX": {
+   "range": [
+    0.0,
+    19.0
+   ],
+   "use_cyclic": false,
+   "manual": true,
+   "n_fcurves": 1,
+   "key_frames": [
+    0.0,
+    19.0
+   ],
+   "markers": [],
+   "slots": [
+    "OBFX_Body"
+   ],
+   "paths_sample": [
+    "rotation_euler[0]"
+   ]
+  },
+  "Katana_Sheathe_CamFX": {
+   "range": [
+    0.0,
+    19.0
+   ],
+   "use_cyclic": false,
+   "manual": true,
+   "n_fcurves": 3,
+   "key_frames": [
+    0.0,
+    1.0,
+    2.0,
+    3.0,
+    4.0,
+    5.0,
+    6.0,
+    7.0,
+    8.0,
+    9.0,
+    10.0,
+    11.0,
+    12.0,
+    13.0,
+    14.0,
+    15.0,
+    16.0,
+    17.0,
+    18.0,
+    19.0
+   ],
+   "markers": [],
+   "slots": [
+    "OBFX_CamShake"
+   ],
+   "paths_sample": [
+    "rotation_euler[0]",
+    "rotation_euler[1]",
+    "rotation_euler[2]"
+   ]
+  },
+  "Katana_Sheathe_ScabbardProxy": {
+   "range": [
+    0.0,
+    19.0
+   ],
+   "use_cyclic": false,
+   "manual": true,
+   "n_fcurves": 7,
+   "key_frames": [
+    0.0,
+    8.0,
+    13.0,
+    13.25,
+    13.5,
+    13.75,
+    14.0,
+    14.25,
+    14.5,
+    14.75,
+    15.0,
+    15.25,
+    15.5,
+    15.75,
+    16.0,
+    16.25,
+    16.5,
+    16.75,
+    17.0,
+    17.25,
+    17.5,
+    17.75,
+    18.0,
+    18.25,
+    18.5,
+    18.75,
+    19.0
+   ],
+   "markers": [],
+   "slots": [
+    "OBM6_ScabbardProxy_Mouth"
+   ],
+   "paths_sample": [
+    "location[0]",
+    "location[1]",
+    "location[2]",
+    "rotation_quaternion[0]",
+    "rotation_quaternion[1]",
+    "rotation_quaternion[2]",
+    "rotation_quaternion[3]"
+   ]
+  },
+  "Katana_Sheathe_SwordParent": {
+   "range": [
+    18.0,
+    19.0
+   ],
+   "use_cyclic": false,
+   "manual": true,
+   "n_fcurves": 2,
+   "key_frames": [
+    18.0,
+    19.0
+   ],
+   "markers": [],
+   "slots": [
+    "OBKatana_Cyber_v01"
+   ],
+   "paths_sample": [
+    "constraints[\"M6_ChildOf_Hand",
+    "constraints[\"M6_ChildOf_Scabbard"
+   ]
+  },
+  "RA_Preset_SwingCheck": {
+   "range": [
+    0.0,
+    100.0
+   ],
+   "use_cyclic": false,
+   "manual": false,
+   "n_fcurves": 10,
+   "key_frames": [
+    0.0,
+    50.0,
+    75.0,
+    100.0
+   ],
+   "markers": [],
+   "slots": [
+    "OBRHand_Rig"
+   ],
+   "paths_sample": [
+    "pose.bones[\"PRESET_ElbowPole.R",
+    "pose.bones[\"PRESET_Hand.R"
+   ]
+  },
+  "RA_Preset_SwordPose": {
+   "range": [
+    0.0,
+    100.0
+   ],
+   "use_cyclic": false,
+   "manual": false,
+   "n_fcurves": 10,
+   "key_frames": [
+    0.0,
+    25.0,
+    50.0,
+    62.5,
+    75.0,
+    100.0
+   ],
+   "markers": [],
+   "slots": [
+    "OBRHand_Rig"
+   ],
+   "paths_sample": [
+    "pose.bones[\"PRESET_ElbowPole.R",
+    "pose.bones[\"PRESET_Hand.R"
+   ]
+  },
+  "RA_Preset_SwordPose_Exact": {
+   "range": [
+    0.0,
+    100.0
+   ],
+   "use_cyclic": false,
+   "manual": false,
+   "n_fcurves": 10,
+   "key_frames": [
+    0.0,
+    25.0,
+    50.0,
+    62.5,
+    75.0,
+    87.5,
+    93.75,
+    100.0
+   ],
+   "markers": [],
+   "slots": [
+    "OBRHand_Rig"
+   ],
+   "paths_sample": [
+    "pose.bones[\"PRESET_ElbowPole.R",
+    "pose.bones[\"PRESET_Hand.R"
+   ]
+  },
+  "SG_Dial_NoMotion": {
+   "range": [
+    0.0,
+    100.0
+   ],
+   "use_cyclic": false,
+   "manual": false,
+   "n_fcurves": 3,
+   "key_frames": [
+    0.0,
+    100.0
+   ],
+   "markers": [],
+   "slots": [
+    "OBSG_tmp_dial"
+   ],
+   "paths_sample": [
+    "location[0]",
+    "location[1]",
+    "location[2]"
+   ]
+  },
+  "SG_GripClose": {
+   "range": [
+    0.0,
+    100.0
+   ],
+   "use_cyclic": false,
+   "manual": false,
+   "n_fcurves": 45,
+   "key_frames": [
+    0.0,
+    70.0,
+    100.0
+   ],
+   "markers": [],
+   "slots": [
+    "OBRHand_Rig"
+   ],
+   "paths_sample": [
+    "pose.bones[\"Index_1_MCP.R",
+    "pose.bones[\"Index_2_PIP.R",
+    "pose.bones[\"Index_3_DIP.R",
+    "pose.bones[\"Middle_1_MCP.R",
+    "pose.bones[\"Middle_2_PIP.R",
+    "pose.bones[\"Middle_3_DIP.R",
+    "pose.bones[\"Pinky_1_MCP.R",
+    "pose.bones[\"Pinky_2_PIP.R",
+    "pose.bones[\"Pinky_3_DIP.R",
+    "pose.bones[\"Ring_1_MCP.R",
+    "pose.bones[\"Ring_2_PIP.R",
+    "pose.bones[\"Ring_3_DIP.R",
+    "pose.bones[\"Thumb_1_CMC.R",
+    "pose.bones[\"Thumb_2_MCP.R",
+    "pose.bones[\"Thumb_3_IP.R"
+   ]
+  },
+  "SL_SlashGrip": {
+   "range": [
+    0.0,
+    100.0
+   ],
+   "use_cyclic": false,
+   "manual": false,
+   "n_fcurves": 52,
+   "key_frames": [
+    0.0,
+    5.0,
+    10.0,
+    11.0,
+    15.0,
+    20.0,
+    24.0,
+    25.0,
+    26.0,
+    29.0,
+    30.0,
+    35.0,
+    40.0,
+    45.0,
+    50.0,
+    55.0,
+    60.0,
+    65.0,
+    70.0,
+    75.0,
+    80.0,
+    85.0,
+    90.0,
+    95.0,
+    100.0
+   ],
+   "markers": [],
+   "slots": [
+    "OBRArm_Rig"
+   ],
+   "paths_sample": [
+    "pose.bones[\"Index_1_MCP.R",
+    "pose.bones[\"Index_2_PIP.R",
+    "pose.bones[\"Index_3_DIP.R",
+    "pose.bones[\"Katana_Socket.R",
+    "pose.bones[\"Middle_1_MCP.R",
+    "pose.bones[\"Middle_2_PIP.R",
+    "pose.bones[\"Middle_3_DIP.R",
+    "pose.bones[\"Pinky_1_MCP.R",
+    "pose.bones[\"Pinky_2_PIP.R",
+    "pose.bones[\"Pinky_3_DIP.R",
+    "pose.bones[\"Ring_1_MCP.R",
+    "pose.bones[\"Ring_2_PIP.R",
+    "pose.bones[\"Ring_3_DIP.R",
+    "pose.bones[\"Thumb_1_CMC.R",
+    "pose.bones[\"Thumb_2_MCP.R",
+    "pose.bones[\"Thumb_3_IP.R"
+   ]
+  }
+ },
+ "texts": [
+  "README_ArmRig",
+  "README_Moves6_anim_v02",
+  "README_Moves6_KeyPoses_v01_poses"
+ ],
+ "cameras": {
+  "CAM_FP_Anim": {
+   "lens": 20.784608840942383,
+   "sensor": 36.0,
+   "fit": "VERTICAL",
+   "angle_y": 1.0471975803375244
+  },
+  "CAM_FP_Fixed_VFOV60": {
+   "lens": 20.784608840942383,
+   "sensor": 36.0,
+   "fit": "VERTICAL",
+   "angle_y": 1.0471975803375244
+  },
+  "QA_Grip_ButtAxial": {
+   "lens": 50.0,
+   "sensor": 36.0,
+   "fit": "AUTO",
+   "angle_y": 0.4710899591445923
+  },
+  "QA_Grip_Dorsal": {
+   "lens": 50.0,
+   "sensor": 36.0,
+   "fit": "AUTO",
+   "angle_y": 0.4710899591445923
+  },
+  "QA_Grip_EdgeSide": {
+   "lens": 50.0,
+   "sensor": 36.0,
+   "fit": "AUTO",
+   "angle_y": 0.4710899591445923
+  },
+  "QA_Grip_GuardIndex": {
+   "lens": 50.0,
+   "sensor": 36.0,
+   "fit": "AUTO",
+   "angle_y": 0.4710899591445923
+  },
+  "QA_Grip_PalmSide": {
+   "lens": 50.0,
+   "sensor": 36.0,
+   "fit": "AUTO",
+   "angle_y": 0.4710899591445923
+  },
+  "QA_Grip_ThumbContact": {
+   "lens": 50.0,
+   "sensor": 36.0,
+   "fit": "AUTO",
+   "angle_y": 0.4710899591445923
+  },
+  "QA_World_Front": {
+   "lens": 50.0,
+   "sensor": 36.0,
+   "fit": "AUTO",
+   "angle_y": 0.4710899591445923
+  },
+  "QA_World_SideRight": {
+   "lens": 50.0,
+   "sensor": 36.0,
+   "fit": "AUTO",
+   "angle_y": 0.4710899591445923
+  },
+  "QA_World_Top": {
+   "lens": 50.0,
+   "sensor": 36.0,
+   "fit": "AUTO",
+   "angle_y": 0.4710899591445923
+  }
+ },
+ "is_dirty": false
+}

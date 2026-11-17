@@ -1,0 +1,128 @@
+{
+ "poses": [
+  {
+   "id": "P05",
+   "ref_frame": 468,
+   "scene_frame": 0,
+   "src_frame": 468,
+   "label": "1타 끝 (좌하 모서리로 베어 나감)",
+   "phase": "1타 끝",
+   "tip": [
+    33,
+    71,
+    "est"
+   ],
+   "guard": [
+    26.5,
+    82.5,
+    "read"
+   ],
+   "hand": [
+    20.5,
+    90,
+    "read"
+   ],
+   "wrist": [
+    28,
+    93,
+    "read"
+   ],
+   "fore": [
+    45,
+    97,
+    "read"
+   ],
+   "look": "thin",
+   "flatN": [
+    -0.53,
+    0.0,
+    0.85,
+    1.0
+   ],
+   "depth": "away",
+   "note": "유지 f464–469. 칼날은 가는 선으로 화면 중앙 쪽(전방)을 향해 짧게 보임. 오른 아래팔은 화면 아래를 따라 오른쪽에서 들어오고, 손끝이 카메라 쪽에 보임(손바닥이 위).",
+   "file_frame": 10,
+   "frame_v07": 10,
+   "frame_v08": 10,
+   "frame_v09": 10,
+   "frame_v10": 10,
+   "frame_v11": 10,
+   "ref_v1": "V1 f138"
+  },
+  {
+   "id": "R1a",
+   "scene_frame": 7,
+   "file_frame": null,
+   "ref_frame": null,
+   "label": "1타 후 복귀: 베기 기세로 좌하에 남음 (팔로스루 유지)",
+   "phase": "복귀",
+   "tip": [
+    null,
+    null,
+    "off"
+   ],
+   "ref_v1": "V1 f145"
+  },
+  {
+   "id": "R1b",
+   "scene_frame": 9,
+   "file_frame": null,
+   "ref_frame": null,
+   "label": "1타 후 복귀: 칼을 아래 중앙에서 다시 세움",
+   "phase": "복귀",
+   "tip": [
+    null,
+    null,
+    "off"
+   ],
+   "ref_v1": "V1 f147"
+  },
+  {
+   "id": "R1c",
+   "scene_frame": 10,
+   "file_frame": null,
+   "ref_frame": null,
+   "label": "1타 후 복귀: 거의 직립, 대기로 들어옴",
+   "phase": "복귀",
+   "tip": [
+    null,
+    null,
+    "off"
+   ],
+   "ref_v1": "V1 f148"
+  },
+  {
+   "id": "P19",
+   "ref_frame": 500,
+   "scene_frame": 12,
+   "src_frame": 500,
+   "label": "대기 복귀 (v03 normal)",
+   "phase": "대기",
+   "tip": [
+    52.7,
+    15.2,
+    "read"
+   ],
+   "guard": [
+    65.0,
+    67.8,
+    "read"
+   ],
+   "hand": [
+    70,
+    83,
+    "read"
+   ],
+   "fixed": "normal",
+   "file_frame": 45,
+   "frame_v07": 45,
+   "frame_v08": 45,
+   "frame_v09": 45,
+   "frame_v10": 45,
+   "frame_v11": 45,
+   "ref_v1": "V1 f150"
+  }
+ ],
+ "action": "Combo3_Recover_After1",
+ "note": "v13 recovery action Combo3_Recover_After1: scene_frame = frame in that action (30 fps), file_frame = frame of the fixed start / end pose in Combo3_keyposes_v12.blend (null = solved here); ref_v1 = reference frame of C:/dev/Cyber/attack_katana"
+}

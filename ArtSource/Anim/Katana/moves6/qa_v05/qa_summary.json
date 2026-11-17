@@ -1,0 +1,1593 @@
+{
+ "actions": {
+  "count": 49,
+  "guard_high_side": [],
+  "new_vs_v04": [
+   "Katana_GuardHitHeavy",
+   "Katana_GuardHitHeavy_BodyFX",
+   "Katana_GuardHitHeavy_CamFX",
+   "Katana_GuardHitLeft",
+   "Katana_GuardHitLeft_BodyFX",
+   "Katana_GuardHitLeft_CamFX"
+  ],
+  "removed_vs_v04": [
+   "Katana_GuardHighEnter",
+   "Katana_GuardHighEnter_BodyFX",
+   "Katana_GuardHighEnter_CamFX",
+   "Katana_GuardHighExit",
+   "Katana_GuardHighExit_BodyFX",
+   "Katana_GuardHighExit_CamFX",
+   "Katana_GuardHighHit",
+   "Katana_GuardHighHit_BodyFX",
+   "Katana_GuardHighHit_CamFX",
+   "Katana_GuardHighHold",
+   "Katana_GuardHighHold_BodyFX",
+   "Katana_GuardHighHold_CamFX",
+   "Katana_GuardSideEnter",
+   "Katana_GuardSideEnter_BodyFX",
+   "Katana_GuardSideEnter_CamFX",
+   "Katana_GuardSideExit",
+   "Katana_GuardSideExit_BodyFX",
+   "Katana_GuardSideExit_CamFX",
+   "Katana_GuardSideHit",
+   "Katana_GuardSideHit_BodyFX",
+   "Katana_GuardSideHit_CamFX",
+   "Katana_GuardSideHold",
+   "Katana_GuardSideHold_BodyFX",
+   "Katana_GuardSideHold_CamFX"
+  ]
+ },
+ "scan": {
+  "Katana_Dash": {
+   "n": 121,
+   "over_limit": 0,
+   "min_margin": [
+    3.23,
+    "wrist_z",
+    0.0
+   ],
+   "at_limit": [],
+   "ik_gap_max_mm": 0.0013,
+   "rot_gap_max_deg": 0.0,
+   "sword_hit": [],
+   "self_hit": [],
+   "sword_socket_dev_max_mm": 0.0,
+   "twist_step_max_deg": 13.15,
+   "wrist_step_max_deg": 7.97,
+   "elbow_reversal": [
+    [
+     4.0,
+     173.5,
+     10.6,
+     5.1
+    ]
+   ],
+   "tip_peak": [
+    823,
+    1.125
+   ],
+   "tip_per_frame_max_mm": 573,
+   "hand_rot_per_frame_max_deg": 40.4,
+   "near_min_depth": [
+    0.1155,
+    25.75,
+    "sword"
+   ],
+   "samples_depth_lt": {
+    "0.01": 0,
+    "0.05": 0,
+    "0.1": 0,
+    "0.2": 18,
+    "0.3": 52
+   },
+   "pop_in_screen": []
+  },
+  "Katana_Draw": {
+   "n": 85,
+   "over_limit": 0,
+   "min_margin": [
+    0.82,
+    "wrist_z",
+    10.25
+   ],
+   "at_limit": [],
+   "ik_gap_max_mm": 0.0009,
+   "rot_gap_max_deg": 0.0,
+   "sword_hit": [],
+   "self_hit": [],
+   "sword_socket_dev_max_mm": 0.0,
+   "twist_step_max_deg": 16.01,
+   "wrist_step_max_deg": 10.33,
+   "elbow_reversal": [],
+   "tip_peak": [
+    637,
+    9.375
+   ],
+   "tip_per_frame_max_mm": 520,
+   "hand_rot_per_frame_max_deg": 42.4,
+   "near_min_depth": [
+    0.2941,
+    17.25,
+    "arm"
+   ],
+   "samples_depth_lt": {
+    "0.01": 0,
+    "0.05": 0,
+    "0.1": 0,
+    "0.2": 0,
+    "0.3": 2
+   },
+   "pop_in_screen": []
+  },
+  "Katana_GuardEnter": {
+   "n": 45,
+   "over_limit": 0,
+   "min_margin": [
+    -0.0,
+    "wrist_z",
+    3.5
+   ],
+   "at_limit": [
+    [
+     3.5,
+     "wrist_z"
+    ],
+    [
+     3.75,
+     "wrist_z"
+    ]
+   ],
+   "ik_gap_max_mm": 0.0021,
+   "rot_gap_max_deg": 0.0,
+   "sword_hit": [],
+   "self_hit": [],
+   "sword_socket_dev_max_mm": 0.0,
+   "twist_step_max_deg": 23.9,
+   "wrist_step_max_deg": 2.85,
+   "elbow_reversal": [],
+   "tip_peak": [
+    361,
+    6.375
+   ],
+   "tip_per_frame_max_mm": 350,
+   "hand_rot_per_frame_max_deg": 50.3,
+   "near_min_depth": [
+    0.2084,
+    4.75,
+    "arm"
+   ],
+   "samples_depth_lt": {
+    "0.01": 0,
+    "0.05": 0,
+    "0.1": 0,
+    "0.2": 0,
+    "0.3": 40
+   },
+   "pop_in_screen": []
+  },
+  "Katana_GuardExit": {
+   "n": 53,
+   "over_limit": 0,
+   "min_margin": [
+    -0.0,
+    "wrist_z",
+    5.75
+   ],
+   "at_limit": [
+    [
+     5.75,
+     "wrist_z"
+    ]
+   ],
+   "ik_gap_max_mm": 0.0008,
+   "rot_gap_max_deg": 0.0,
+   "sword_hit": [],
+   "self_hit": [],
+   "sword_socket_dev_max_mm": 0.0,
+   "twist_step_max_deg": 17.16,
+   "wrist_step_max_deg": 4.16,
+   "elbow_reversal": [],
+   "tip_peak": [
+    334,
+    6.625
+   ],
+   "tip_per_frame_max_mm": 233,
+   "hand_rot_per_frame_max_deg": 56.6,
+   "near_min_depth": [
+    0.1854,
+    6.25,
+    "arm"
+   ],
+   "samples_depth_lt": {
+    "0.01": 0,
+    "0.05": 0,
+    "0.1": 0,
+    "0.2": 2,
+    "0.3": 39
+   },
+   "pop_in_screen": []
+  },
+  "Katana_GuardHit": {
+   "n": 49,
+   "over_limit": 0,
+   "min_margin": [
+    13.69,
+    "wrist_z",
+    5.0
+   ],
+   "at_limit": [],
+   "ik_gap_max_mm": 0.0009,
+   "rot_gap_max_deg": 0.0,
+   "sword_hit": [],
+   "self_hit": [],
+   "sword_socket_dev_max_mm": 0.0,
+   "twist_step_max_deg": 0.44,
+   "wrist_step_max_deg": 0.94,
+   "elbow_reversal": [],
+   "tip_peak": [
+    149,
+    7.125
+   ],
+   "tip_per_frame_max_mm": 138,
+   "hand_rot_per_frame_max_deg": 9.1,
+   "near_min_depth": [
+    0.2039,
+    2.0,
+    "arm"
+   ],
+   "samples_depth_lt": {
+    "0.01": 0,
+    "0.05": 0,
+    "0.1": 0,
+    "0.2": 0,
+    "0.3": 49
+   },
+   "pop_in_screen": []
+  },
+  "Katana_GuardHitHeavy": {
+   "n": 81,
+   "over_limit": 0,
+   "min_margin": [
+    9.4,
+    "elbow",
+    4.0
+   ],
+   "at_limit": [],
+   "ik_gap_max_mm": 0.0011,
+   "rot_gap_max_deg": 0.0,
+   "sword_hit": [],
+   "self_hit": [],
+   "sword_socket_dev_max_mm": 0.0,
+   "twist_step_max_deg": 0.61,
+   "wrist_step_max_deg": 2.23,
+   "elbow_reversal": [],
+   "tip_peak": [
+    59,
+    1.125
+   ],
+   "tip_per_frame_max_mm": 57,
+   "hand_rot_per_frame_max_deg": 2.5,
+   "near_min_depth": [
+    0.0844,
+    4.0,
+    "sword"
+   ],
+   "samples_depth_lt": {
+    "0.01": 0,
+    "0.05": 0,
+    "0.1": 22,
+    "0.2": 53,
+    "0.3": 81
+   },
+   "pop_in_screen": []
+  },
+  "Katana_GuardHitLeft": {
+   "n": 57,
+   "over_limit": 0,
+   "min_margin": [
+    6.0,
+    "twist",
+    5.0
+   ],
+   "at_limit": [],
+   "ik_gap_max_mm": 0.001,
+   "rot_gap_max_deg": 0.0,
+   "sword_hit": [],
+   "self_hit": [],
+   "sword_socket_dev_max_mm": 0.0,
+   "twist_step_max_deg": 1.69,
+   "wrist_step_max_deg": 2.05,
+   "elbow_reversal": [],
+   "tip_peak": [
+    143,
+    6.875
+   ],
+   "tip_per_frame_max_mm": 133,
+   "hand_rot_per_frame_max_deg": 10.6,
+   "near_min_depth": [
+    0.2116,
+    4.5,
+    "arm"
+   ],
+   "samples_depth_lt": {
+    "0.01": 0,
+    "0.05": 0,
+    "0.1": 0,
+    "0.2": 0,
+    "0.3": 57
+   },
+   "pop_in_screen": []
+  },
+  "Katana_GuardHold": {
+   "n": 121,
+   "over_limit": 0,
+   "min_margin": [
+    20.8,
+    "twist",
+    14.75
+   ],
+   "at_limit": [],
+   "ik_gap_max_mm": 0.001,
+   "rot_gap_max_deg": 0.0,
+   "sword_hit": [],
+   "self_hit": [],
+   "sword_socket_dev_max_mm": 0.001,
+   "twist_step_max_deg": 0.0,
+   "wrist_step_max_deg": 0.01,
+   "elbow_reversal": [],
+   "tip_peak": [
+    0,
+    22.625
+   ],
+   "tip_per_frame_max_mm": 0,
+   "hand_rot_per_frame_max_deg": 0.1,
+   "near_min_depth": [
+    0.2194,
+    11.5,
+    "arm"
+   ],
+   "samples_depth_lt": {
+    "0.01": 0,
+    "0.05": 0,
+    "0.1": 0,
+    "0.2": 0,
+    "0.3": 121
+   },
+   "pop_in_screen": []
+  },
+  "Katana_GuardSlam": {
+   "n": 85,
+   "over_limit": 0,
+   "min_margin": [
+    0.0,
+    "wrist_z",
+    16.75
+   ],
+   "at_limit": [
+    [
+     16.5,
+     "wrist_z"
+    ],
+    [
+     16.75,
+     "wrist_z"
+    ]
+   ],
+   "ik_gap_max_mm": 0.0009,
+   "rot_gap_max_deg": 0.0,
+   "sword_hit": [],
+   "self_hit": [],
+   "sword_socket_dev_max_mm": 0.0,
+   "twist_step_max_deg": 21.53,
+   "wrist_step_max_deg": 15.45,
+   "elbow_reversal": [
+    [
+     5.75,
+     167.0,
+     36.6,
+     42.8
+    ]
+   ],
+   "tip_peak": [
+    1838,
+    5.625
+   ],
+   "tip_per_frame_max_mm": 1245,
+   "hand_rot_per_frame_max_deg": 71.8,
+   "near_min_depth": [
+    0.1489,
+    4.25,
+    "arm"
+   ],
+   "samples_depth_lt": {
+    "0.01": 0,
+    "0.05": 0,
+    "0.1": 0,
+    "0.2": 13,
+    "0.3": 37
+   },
+   "pop_in_screen": []
+  },
+  "Katana_JumpAir": {
+   "n": 81,
+   "over_limit": 0,
+   "min_margin": [
+    8.71,
+    "wrist_z",
+    10.0
+   ],
+   "at_limit": [],
+   "ik_gap_max_mm": 0.0006,
+   "rot_gap_max_deg": 0.0,
+   "sword_hit": [],
+   "self_hit": [],
+   "sword_socket_dev_max_mm": 0.0,
+   "twist_step_max_deg": 0.01,
+   "wrist_step_max_deg": 0.03,
+   "elbow_reversal": [],
+   "tip_peak": [
+    1,
+    5.375
+   ],
+   "tip_per_frame_max_mm": 1,
+   "hand_rot_per_frame_max_deg": 0.2,
+   "near_min_depth": [
+    0.3659,
+    9.5,
+    "arm"
+   ],
+   "samples_depth_lt": {
+    "0.01": 0,
+    "0.05": 0,
+    "0.1": 0,
+    "0.2": 0,
+    "0.3": 0
+   },
+   "pop_in_screen": []
+  },
+  "Katana_JumpLand": {
+   "n": 37,
+   "over_limit": 0,
+   "min_margin": [
+    3.23,
+    "wrist_z",
+    9.0
+   ],
+   "at_limit": [],
+   "ik_gap_max_mm": 0.0011,
+   "rot_gap_max_deg": 0.0,
+   "sword_hit": [],
+   "self_hit": [],
+   "sword_socket_dev_max_mm": 0.0,
+   "twist_step_max_deg": 1.52,
+   "wrist_step_max_deg": 1.53,
+   "elbow_reversal": [],
+   "tip_peak": [
+    234,
+    1.125
+   ],
+   "tip_per_frame_max_mm": 193,
+   "hand_rot_per_frame_max_deg": 9.4,
+   "near_min_depth": [
+    0.3216,
+    8.75,
+    "arm"
+   ],
+   "samples_depth_lt": {
+    "0.01": 0,
+    "0.05": 0,
+    "0.1": 0,
+    "0.2": 0,
+    "0.3": 0
+   },
+   "pop_in_screen": []
+  },
+  "Katana_JumpStart": {
+   "n": 37,
+   "over_limit": 0,
+   "min_margin": [
+    3.23,
+    "wrist_z",
+    0.0
+   ],
+   "at_limit": [],
+   "ik_gap_max_mm": 0.0011,
+   "rot_gap_max_deg": 0.0,
+   "sword_hit": [],
+   "self_hit": [],
+   "sword_socket_dev_max_mm": 0.0,
+   "twist_step_max_deg": 3.39,
+   "wrist_step_max_deg": 1.76,
+   "elbow_reversal": [],
+   "tip_peak": [
+    76,
+    4.625
+   ],
+   "tip_per_frame_max_mm": 73,
+   "hand_rot_per_frame_max_deg": 4.9,
+   "near_min_depth": [
+    0.3216,
+    0.0,
+    "arm"
+   ],
+   "samples_depth_lt": {
+    "0.01": 0,
+    "0.05": 0,
+    "0.1": 0,
+    "0.2": 0,
+    "0.3": 0
+   },
+   "pop_in_screen": []
+  },
+  "Katana_Sheathe": {
+   "n": 77,
+   "over_limit": 0,
+   "min_margin": [
+    0.0,
+    "wrist_z",
+    7.5
+   ],
+   "at_limit": [
+    [
+     7.5,
+     "wrist_z"
+    ],
+    [
+     7.75,
+     "wrist_z"
+    ]
+   ],
+   "ik_gap_max_mm": 0.001,
+   "rot_gap_max_deg": 0.0,
+   "sword_hit": [],
+   "self_hit": [],
+   "sword_socket_dev_max_mm": 0.0,
+   "twist_step_max_deg": 8.73,
+   "wrist_step_max_deg": 7.46,
+   "elbow_reversal": [],
+   "tip_peak": [
+    455,
+    11.875
+   ],
+   "tip_per_frame_max_mm": 367,
+   "hand_rot_per_frame_max_deg": 42.9,
+   "near_min_depth": [
+    0.2946,
+    0.25,
+    "arm"
+   ],
+   "samples_depth_lt": {
+    "0.01": 0,
+    "0.05": 0,
+    "0.1": 0,
+    "0.2": 0,
+    "0.3": 1
+   },
+   "pop_in_screen": []
+  }
+ },
+ "sample_diff_v04_v05_mm": {
+  "Katana_Dash": 0.0,
+  "Katana_GuardEnter": 0.0,
+  "Katana_GuardHold": 0.0,
+  "Katana_GuardHit": 0.0,
+  "Katana_GuardExit": 0.0,
+  "Katana_GuardSlam": 0.0,
+  "Katana_JumpStart": 0.0,
+  "Katana_JumpAir": 0.0,
+  "Katana_JumpLand": 0.0,
+  "Katana_Draw": 0.0,
+  "Katana_Sheathe": 0.0
+ },
+ "hits_ABC": {
+  "A": {
+   "action": "Katana_GuardHit",
+   "length": 12.0,
+   "peak_guard_cam_mm": [
+    71.9,
+    4.5
+   ],
+   "peak_guard_dir_cam_mm": {
+    "right": 16.8,
+    "up": 68.0,
+    "toward_eye": 16.3
+   },
+   "recover_10pct_f": 10.75,
+   "guard_speed_peak": [
+    34,
+    0.875
+   ],
+   "tip_speed_peak": [
+    149,
+    7.125
+   ],
+   "tip_screen_f0": [
+    -67.1,
+    70.7
+   ],
+   "tip_screen_at_peak": [
+    -131.7,
+    -103.6
+   ],
+   "tip_screen_move_max_pct": 186.9,
+   "guard_screen_f0": [
+    66.9,
+    21.2
+   ],
+   "guard_screen_at_peak": [
+    71.0,
+    -2.6
+   ],
+   "blade_screen_angle_f0": -159.7,
+   "blade_screen_angle_change_max": 47.3,
+   "cam_pitch_max": 0.9,
+   "cam_roll_max": 0.45,
+   "cam_yaw_max": 0.0,
+   "cam_rot_signed_at_peak": [
+    -0.11,
+    -0.06,
+    0.0
+   ],
+   "cam_eye_to_guard_min_m": 0.314,
+   "cam_eye_to_guard_f0_m": 0.314,
+   "hand_vertices_on_screen": [
+    750,
+    750,
+    513
+   ],
+   "near_min_depth": [
+    0.2039,
+    2.0
+   ],
+   "frames_depth_lt_0_1": [],
+   "frames_depth_lt_0_3": 49,
+   "timeline": [
+    [
+     0.0,
+     0.0,
+     0.2195
+    ],
+    [
+     1.0,
+     27.9,
+     0.2102
+    ],
+    [
+     2.0,
+     53.0,
+     0.2039
+    ],
+    [
+     3.0,
+     64.2,
+     0.2058
+    ],
+    [
+     4.0,
+     70.8,
+     0.2092
+    ],
+    [
+     5.0,
+     71.3,
+     0.2092
+    ],
+    [
+     6.0,
+     58.2,
+     0.2136
+    ],
+    [
+     7.0,
+     33.0,
+     0.2219
+    ],
+    [
+     8.0,
+     14.0,
+     0.224
+    ],
+    [
+     9.0,
+     17.1,
+     0.2248
+    ],
+    [
+     10.0,
+     12.9,
+     0.2261
+    ],
+    [
+     11.0,
+     4.5,
+     0.2217
+    ],
+    [
+     12.0,
+     0.0,
+     0.2195
+    ]
+   ]
+  },
+  "B": {
+   "action": "Katana_GuardHitHeavy",
+   "length": 20.0,
+   "peak_guard_cam_mm": [
+    178.1,
+    4.0
+   ],
+   "peak_guard_dir_cam_mm": {
+    "right": -40.7,
+    "up": -26.5,
+    "toward_eye": 171.3
+   },
+   "recover_10pct_f": 14.5,
+   "guard_speed_peak": [
+    66,
+    1.125
+   ],
+   "tip_speed_peak": [
+    59,
+    1.125
+   ],
+   "tip_screen_f0": [
+    -67.1,
+    70.7
+   ],
+   "tip_screen_at_peak": [
+    -307.0,
+    200.9
+   ],
+   "tip_screen_move_max_pct": 273.0,
+   "guard_screen_f0": [
+    66.9,
+    21.2
+   ],
+   "guard_screen_at_peak": [
+    75.2,
+    -2.4
+   ],
+   "blade_screen_angle_f0": -159.7,
+   "blade_screen_angle_change_max": 7.7,
+   "cam_pitch_max": 2.0,
+   "cam_roll_max": 1.0,
+   "cam_yaw_max": 0.0,
+   "cam_rot_signed_at_peak": [
+    1.99,
+    0.99,
+    0.0
+   ],
+   "cam_eye_to_guard_min_m": 0.143,
+   "cam_eye_to_guard_f0_m": 0.314,
+   "hand_vertices_on_screen": [
+    750,
+    750,
+    197
+   ],
+   "near_min_depth": [
+    0.0844,
+    4.0
+   ],
+   "frames_depth_lt_0_1": [
+    3.0,
+    3.25,
+    3.5,
+    3.75,
+    4.0,
+    4.25,
+    4.5,
+    4.75,
+    5.0,
+    5.25,
+    5.5,
+    5.75,
+    6.0,
+    6.25,
+    6.5,
+    6.75,
+    7.0,
+    7.25,
+    7.5,
+    7.75,
+    8.0,
+    8.5
+   ],
+   "frames_depth_lt_0_3": 81,
+   "timeline": [
+    [
+     0.0,
+     0.0,
+     0.2195
+    ],
+    [
+     1.0,
+     54.4,
+     0.1928
+    ],
+    [
+     2.0,
+     116.4,
+     0.1349
+    ],
+    [
+     3.0,
+     161.9,
+     0.0986
+    ],
+    [
+     4.0,
+     178.1,
+     0.0844
+    ],
+    [
+     5.0,
+     177.0,
+     0.0855
+    ],
+    [
+     6.0,
+     174.4,
+     0.0876
+    ],
+    [
+     7.0,
+     169.4,
+     0.0917
+    ],
+    [
+     8.0,
+     161.3,
+     0.0989
+    ],
+    [
+     9.0,
+     149.4,
+     0.106
+    ],
+    [
+     10.0,
+     134.0,
+     0.1196
+    ],
+    [
+     11.0,
+     115.4,
+     0.1369
+    ],
+    [
+     12.0,
+     94.2,
+     0.1568
+    ],
+    [
+     13.0,
+     65.9,
+     0.1837
+    ],
+    [
+     14.0,
+     31.9,
+     0.2025
+    ],
+    [
+     15.0,
+     2.5,
+     0.2171
+    ],
+    [
+     16.0,
+     12.9,
+     0.2237
+    ],
+    [
+     17.0,
+     13.8,
+     0.225
+    ],
+    [
+     18.0,
+     9.0,
+     0.2217
+    ],
+    [
+     19.0,
+     3.0,
+     0.2217
+    ],
+    [
+     20.0,
+     0.0,
+     0.2195
+    ]
+   ]
+  },
+  "C": {
+   "action": "Katana_GuardHitLeft",
+   "length": 14.0,
+   "peak_guard_cam_mm": [
+    54.8,
+    4.5
+   ],
+   "peak_guard_dir_cam_mm": {
+    "right": 54.8,
+    "up": 0.0,
+    "toward_eye": 2.0
+   },
+   "recover_10pct_f": 7.75,
+   "guard_speed_peak": [
+    25,
+    6.625
+   ],
+   "tip_speed_peak": [
+    143,
+    6.875
+   ],
+   "tip_screen_f0": [
+    -67.1,
+    70.7
+   ],
+   "tip_screen_at_peak": [
+    6.5,
+    59.4
+   ],
+   "tip_screen_move_max_pct": 74.7,
+   "guard_screen_f0": [
+    66.9,
+    21.2
+   ],
+   "guard_screen_at_peak": [
+    76.6,
+    21.0
+   ],
+   "blade_screen_angle_f0": -159.7,
+   "blade_screen_angle_change_max": 8.5,
+   "cam_pitch_max": 0.2,
+   "cam_roll_max": 1.0,
+   "cam_yaw_max": 0.0,
+   "cam_rot_signed_at_peak": [
+    -0.05,
+    0.1,
+    0.0
+   ],
+   "cam_eye_to_guard_min_m": 0.311,
+   "cam_eye_to_guard_f0_m": 0.314,
+   "hand_vertices_on_screen": [
+    750,
+    750,
+    714
+   ],
+   "near_min_depth": [
+    0.2116,
+    4.5
+   ],
+   "frames_depth_lt_0_1": [],
+   "frames_depth_lt_0_3": 57,
+   "timeline": [
+    [
+     0.0,
+     0.0,
+     0.2195
+    ],
+    [
+     1.0,
+     19.6,
+     0.218
+    ],
+    [
+     2.0,
+     38.7,
+     0.2188
+    ],
+    [
+     3.0,
+     48.7,
+     0.2155
+    ],
+    [
+     4.0,
+     54.0,
+     0.2121
+    ],
+    [
+     5.0,
+     54.3,
+     0.2118
+    ],
+    [
+     6.0,
+     41.5,
+     0.2169
+    ],
+    [
+     7.0,
+     17.7,
+     0.2172
+    ],
+    [
+     8.0,
+     3.1,
+     0.2208
+    ],
+    [
+     9.0,
+     11.4,
+     0.2205
+    ],
+    [
+     10.0,
+     10.1,
+     0.2197
+    ],
+    [
+     11.0,
+     6.9,
+     0.2188
+    ],
+    [
+     12.0,
+     3.6,
+     0.217
+    ],
+    [
+     13.0,
+     1.1,
+     0.22
+    ],
+    [
+     14.0,
+     0.0,
+     0.2195
+    ]
+   ]
+  }
+ },
+ "ghold_seams": {
+  "A": {
+   "start_vs_hold_end": {
+    "tip": 0.0,
+    "guard": 0.0,
+    "wrist": 0.0,
+    "elbow": 0.0,
+    "hand_rot_deg": 0.0,
+    "cam_deg": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "end_vs_hold_start": {
+    "tip": 0.0,
+    "guard": 0.0,
+    "wrist": 0.0,
+    "elbow": 0.0,
+    "hand_rot_deg": 0.0,
+    "cam_deg": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "tip_speed_first_step": 105.61,
+   "tip_speed_last_step": 4.74,
+   "guard_speed_first_step": 23.31,
+   "guard_speed_last_step": 1.37,
+   "hold_tip_speed_end": 0.004,
+   "hold_tip_speed_start": 0.004
+  },
+  "B": {
+   "start_vs_hold_end": {
+    "tip": 0.0,
+    "guard": 0.0,
+    "wrist": 0.0,
+    "elbow": 0.0,
+    "hand_rot_deg": 0.0,
+    "cam_deg": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "end_vs_hold_start": {
+    "tip": 0.0,
+    "guard": 0.0,
+    "wrist": 0.0,
+    "elbow": 0.0,
+    "hand_rot_deg": 0.0,
+    "cam_deg": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "tip_speed_first_step": 49.18,
+   "tip_speed_last_step": 0.92,
+   "guard_speed_first_step": 44.55,
+   "guard_speed_last_step": 0.86,
+   "hold_tip_speed_end": 0.004,
+   "hold_tip_speed_start": 0.004
+  },
+  "C": {
+   "start_vs_hold_end": {
+    "tip": 0.0,
+    "guard": 0.0,
+    "wrist": 0.0,
+    "elbow": 0.0,
+    "hand_rot_deg": 0.0,
+    "cam_deg": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "end_vs_hold_start": {
+    "tip": 0.0,
+    "guard": 0.0,
+    "wrist": 0.0,
+    "elbow": 0.0,
+    "hand_rot_deg": 0.0,
+    "cam_deg": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "tip_speed_first_step": 95.41,
+   "tip_speed_last_step": 1.75,
+   "guard_speed_first_step": 15.44,
+   "guard_speed_last_step": 0.3,
+   "hold_tip_speed_end": 0.004,
+   "hold_tip_speed_start": 0.004
+  }
+ },
+ "junctions": [
+  [
+   "Katana_Draw",
+   20,
+   "Katana_Dash",
+   0,
+   {
+    "tip": 0.0,
+    "guard": 0.0,
+    "wrist": 0.0,
+    "elbow": 0.0,
+    "hand_rot_deg": 0.0,
+    "cam_deg": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  ],
+  [
+   "Katana_Dash",
+   30,
+   "Katana_GuardEnter",
+   0,
+   {
+    "tip": 0.054,
+    "guard": 0.028,
+    "wrist": 0.023,
+    "elbow": 0.012,
+    "hand_rot_deg": 0.0,
+    "cam_deg": [
+     0.002,
+     0.0,
+     -0.002
+    ]
+   }
+  ],
+  [
+   "Katana_GuardEnter",
+   11,
+   "Katana_GuardHold",
+   0,
+   {
+    "tip": 0.0,
+    "guard": 0.0,
+    "wrist": 0.0,
+    "elbow": 0.0,
+    "hand_rot_deg": 0.0,
+    "cam_deg": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  ],
+  [
+   "Katana_GuardHold",
+   30,
+   "Katana_GuardHit",
+   0,
+   {
+    "tip": 0.0,
+    "guard": 0.0,
+    "wrist": 0.0,
+    "elbow": 0.0,
+    "hand_rot_deg": 0.0,
+    "cam_deg": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  ],
+  [
+   "Katana_GuardHit",
+   12,
+   "Katana_GuardHold",
+   0,
+   {
+    "tip": 0.0,
+    "guard": 0.0,
+    "wrist": 0.0,
+    "elbow": 0.0,
+    "hand_rot_deg": 0.0,
+    "cam_deg": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  ],
+  [
+   "Katana_GuardHold",
+   30,
+   "Katana_GuardHitHeavy",
+   0,
+   {
+    "tip": 0.0,
+    "guard": 0.0,
+    "wrist": 0.0,
+    "elbow": 0.0,
+    "hand_rot_deg": 0.0,
+    "cam_deg": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  ],
+  [
+   "Katana_GuardHitHeavy",
+   20,
+   "Katana_GuardHold",
+   0,
+   {
+    "tip": 0.0,
+    "guard": 0.0,
+    "wrist": 0.0,
+    "elbow": 0.0,
+    "hand_rot_deg": 0.0,
+    "cam_deg": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  ],
+  [
+   "Katana_GuardHold",
+   30,
+   "Katana_GuardHitLeft",
+   0,
+   {
+    "tip": 0.0,
+    "guard": 0.0,
+    "wrist": 0.0,
+    "elbow": 0.0,
+    "hand_rot_deg": 0.0,
+    "cam_deg": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  ],
+  [
+   "Katana_GuardHitLeft",
+   14,
+   "Katana_GuardHold",
+   0,
+   {
+    "tip": 0.0,
+    "guard": 0.0,
+    "wrist": 0.0,
+    "elbow": 0.0,
+    "hand_rot_deg": 0.0,
+    "cam_deg": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  ],
+  [
+   "Katana_GuardHold",
+   30,
+   "Katana_GuardExit",
+   0,
+   {
+    "tip": 0.0,
+    "guard": 0.0,
+    "wrist": 0.0,
+    "elbow": 0.0,
+    "hand_rot_deg": 0.0,
+    "cam_deg": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  ],
+  [
+   "Katana_GuardExit",
+   13,
+   "Katana_JumpStart",
+   0,
+   {
+    "tip": 0.0,
+    "guard": 0.0,
+    "wrist": 0.0,
+    "elbow": 0.0,
+    "hand_rot_deg": 0.0,
+    "cam_deg": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  ],
+  [
+   "Katana_JumpStart",
+   9,
+   "Katana_JumpAir",
+   0,
+   {
+    "tip": 0.0,
+    "guard": 0.0,
+    "wrist": 0.0,
+    "elbow": 0.0,
+    "hand_rot_deg": 0.0,
+    "cam_deg": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  ],
+  [
+   "Katana_JumpAir",
+   20,
+   "Katana_JumpLand",
+   0,
+   {
+    "tip": 0.0,
+    "guard": 0.0,
+    "wrist": 0.0,
+    "elbow": 0.0,
+    "hand_rot_deg": 0.0,
+    "cam_deg": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  ],
+  [
+   "Katana_JumpLand",
+   9,
+   "Katana_Sheathe",
+   0,
+   {
+    "tip": 0.189,
+    "guard": 0.117,
+    "wrist": 0.101,
+    "elbow": 0.065,
+    "hand_rot_deg": 0.0,
+    "cam_deg": [
+     0.01,
+     -0.004,
+     -0.003
+    ]
+   }
+  ],
+  [
+   "Katana_GuardHitHeavy",
+   20,
+   "Katana_GuardSlam",
+   0,
+   {
+    "tip": 0.0,
+    "guard": 0.0,
+    "wrist": 0.0,
+    "elbow": 0.0,
+    "hand_rot_deg": 0.0,
+    "cam_deg": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  ],
+  [
+   "Katana_GuardHitLeft",
+   14,
+   "Katana_GuardSlam",
+   0,
+   {
+    "tip": 0.0,
+    "guard": 0.0,
+    "wrist": 0.0,
+    "elbow": 0.0,
+    "hand_rot_deg": 0.0,
+    "cam_deg": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  ]
+ ],
+ "keys": {
+  "approved_unchanged_vs_v04_set": 54,
+  "approved_changed_vs_keyposes": [
+   [
+    "Katana_Dash",
+    8.0
+   ],
+   [
+    "Katana_Dash",
+    10.0
+   ],
+   [
+    "Katana_Dash",
+    22.0
+   ],
+   [
+    "Katana_GuardEnter",
+    8.0
+   ],
+   [
+    "Katana_GuardHold",
+    0.0
+   ],
+   [
+    "Katana_GuardHold",
+    30.0
+   ],
+   [
+    "Katana_GuardHit",
+    0.0
+   ],
+   [
+    "Katana_GuardHit",
+    2.0
+   ],
+   [
+    "Katana_GuardHit",
+    5.0
+   ],
+   [
+    "Katana_GuardHit",
+    9.0
+   ],
+   [
+    "Katana_GuardHit",
+    12.0
+   ],
+   [
+    "Katana_GuardExit",
+    0.0
+   ],
+   [
+    "Katana_GuardSlam",
+    0.0
+   ]
+  ],
+  "approved_missing": [],
+  "v04_to_v05_common_actions_diff": {},
+  "common_count": 43,
+  "hit_key_frames": {
+   "Katana_GuardHit": [
+    0.0,
+    2.0,
+    5.0,
+    9.0,
+    12.0
+   ],
+   "Katana_GuardHitHeavy": [
+    0.0,
+    2.0,
+    4.0,
+    8.0,
+    12.0,
+    16.0,
+    20.0
+   ],
+   "Katana_GuardHitLeft": [
+    0.0,
+    2.0,
+    5.0,
+    9.0,
+    14.0
+   ]
+  },
+  "hit_markers": {
+   "Katana_GuardHit": [
+    [
+     0,
+     "GHOLD"
+    ],
+    [
+     2,
+     "Hh1"
+    ],
+    [
+     5,
+     "Hh2"
+    ],
+    [
+     9,
+     "Hh3"
+    ],
+    [
+     12,
+     "GHOLD"
+    ]
+   ],
+   "Katana_GuardHitHeavy": [
+    [
+     0,
+     "GHOLD"
+    ],
+    [
+     2,
+     "B1"
+    ],
+    [
+     4,
+     "B2"
+    ],
+    [
+     8,
+     "B3"
+    ],
+    [
+     12,
+     "B4"
+    ],
+    [
+     16,
+     "B5"
+    ],
+    [
+     20,
+     "GHOLD"
+    ]
+   ],
+   "Katana_GuardHitLeft": [
+    [
+     0,
+     "GHOLD"
+    ],
+    [
+     2,
+     "C1"
+    ],
+    [
+     5,
+     "C2"
+    ],
+    [
+     9,
+     "C3"
+    ],
+    [
+     14,
+     "GHOLD"
+    ]
+   ]
+  }
+ }
+}

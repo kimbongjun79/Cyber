@@ -1,0 +1,78 @@
+{
+ "probe": {
+  "after1_FP_vs_ref_1x.mp4": {
+   "codec": "h264",
+   "res": "2560x784",
+   "fps": "30",
+   "duration": "00:00:00.77",
+   "decoded_frames": 23
+  },
+  "after1_FP_vs_ref_quarter.mp4": {
+   "codec": "h264",
+   "res": "2560x784",
+   "fps": "30",
+   "duration": "00:00:03.07",
+   "decoded_frames": 92
+  },
+  "after1_side_1x.mp4": {
+   "codec": "h264",
+   "res": "960x784",
+   "fps": "30",
+   "duration": "00:00:00.77",
+   "decoded_frames": 23
+  },
+  "after2_FP_vs_ref_1x.mp4": {
+   "codec": "h264",
+   "res": "2560x784",
+   "fps": "30",
+   "duration": "00:00:01.10",
+   "decoded_frames": 33
+  },
+  "after2_FP_vs_ref_quarter.mp4": {
+   "codec": "h264",
+   "res": "2560x784",
+   "fps": "30",
+   "duration": "00:00:04.40",
+   "decoded_frames": 132
+  },
+  "after2_side_1x.mp4": {
+   "codec": "h264",
+   "res": "960x784",
+   "fps": "30",
+   "duration": "00:00:01.10",
+   "decoded_frames": 33
+  },
+  "attack3_FP_vs_ref_1x.mp4": {
+   "codec": "h264",
+   "res": "2560x784",
+   "fps": "30",
+   "duration": "00:00:01.53",
+   "decoded_frames": 46
+  },
+  "attack3_FP_vs_ref_quarter.mp4": {
+   "codec": "h264",
+   "res": "2560x784",
+   "fps": "30",
+   "duration": "00:00:06.13",
+   "decoded_frames": 184
+  },
+  "attack3_side_1x.mp4": {
+   "codec": "h264",
+   "res": "960x784",
+   "fps": "30",
+   "duration": "00:00:01.53",
+   "decoded_frames": 46
+  }
+ },
+ "extracted": {
+  "after1_FP_vs_ref_1x": 23,
+  "after1_FP_vs_ref_quarter": 92,
+  "after1_side_1x": 23,
+  "after2_FP_vs_ref_1x": 33,
+  "after2_FP_vs_ref_quarter": 132,
+  "after2_side_1x": 33,
+  "attack3_FP_vs_ref_1x": 46,
+  "attack3_FP_vs_ref_quarter": 184,
+  "attack3_side_1x": 46
+ }
+}

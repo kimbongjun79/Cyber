@@ -1,0 +1,55 @@
+Factory_Map player smoke 2026-11-17 22:51:28, right arm Arm_Right (avatar CyberArm_v08bAvatar, controller CyberArm_v08b_Viewmodel)
+[2.021] [throw_block] ---- throw_block
+[2.021] [throw_block] teleport (0.00, 0.05, 3.90) yaw 0
+[2.326] [throw_block] LMB down
+[2.534] [throw_block] Q during hit 1 (Attack3 f4): arm Katana_Attack3@f5.6 blocks=True
+[2.596] [throw_block] hit test resolved (scheduled t=2.591), arm Katana_Attack3@f7.4
+[2.596] [throw_block] PASS Q refused during hit 1 (Attack3 f4) knives 3->3 left False pending False arm Katana_Attack3@f7.4 (expect Katana_Attack3)
+[2.856] [throw_block] Q during hit 2 (Attack3 f15): arm Katana_Attack3@f15.2 blocks=True
+[2.960] [throw_block] hit test resolved (scheduled t=2.959), arm Katana_Attack3@f18.3
+[2.960] [throw_block] PASS Q refused during hit 2 (Attack3 f15) knives 3->3 left False pending False arm Katana_Attack3@f18.3 (expect Katana_Attack3)
+[3.316] [throw_block] Q during hit 3 (Attack3 f29): arm Katana_Attack3@f29.0 blocks=True
+[3.366] [throw_block] hit test resolved (scheduled t=3.346), arm Katana_Attack3@f30.5
+[3.387] [throw_block] PASS Q refused during hit 3 (Attack3 f29) knives 3->3 left False pending False arm Katana_Attack3@f31.1 (expect Katana_Attack3)
+[3.684] [throw_block] Q during hit 3 return (Attack3 f40): arm Katana_Attack3@f40.0 blocks=True
+[3.735] [throw_block] PASS Q refused during hit 3 return (Attack3 f40) knives 3->3 left False pending False arm Katana_Attack3@f41.6 (expect Katana_Attack3)
+[4.363] [throw_block] PASS no delayed throw after combo knives 3
+[4.569] [throw_block] LMB down
+[4.850] [throw_block] hit test resolved (scheduled t=4.836), arm Katana_Attack3@f7.7
+[4.973] [throw_block] Q during Recover_After1: arm Katana_Recover_After1@f2.0 blocks=True
+[5.039] [throw_block] PASS Q refused during Recover_After1 knives 3->3 left False pending False arm Katana_Recover_After1@f4.0 (expect Katana_Recover_After1)
+[6.101] [throw_block] LMB down
+[6.386] [throw_block] hit test resolved (scheduled t=6.355), arm Katana_Attack3@f8.2
+[6.723] [throw_block] hit test resolved (scheduled t=6.722), arm Katana_Attack3@f18.3
+[6.869] [throw_block] Q during Recover_After2: arm Katana_Recover_After2@f2.5 blocks=True
+[6.932] [throw_block] PASS Q refused during Recover_After2 knives 3->3 left False pending False arm Katana_Recover_After2@f4.4 (expect Katana_Recover_After2)
+[7.786] [throw_block] PASS no delayed throw after recovers knives 3
+[8.266] [throw_block] teleport (0.00, 0.05, 3.90) yaw 0
+[8.815] [throw_block] Q during Dash_In Katana_Dash_In@f3.1
+[8.878] [throw_block] PASS Q refused during Dash_In Katana_Dash_In@f6.4
+[8.935] [throw_block] dash: 0.176 s (frame-sampled), 8.780 m
+[9.066] [throw_block] Q during Dash_Loop Katana_Dash_Loop@f3.8
+[9.164] [throw_block] PASS Q refused during Dash_Loop Katana_Dash_Loop@f6.8
+[9.374] [throw_block] Q during Dash_Out: arm Katana_Dash_Out@f1.9 blocks=True
+[9.446] [throw_block] PASS Q refused during Dash_Out knives 3->3 left False pending False arm Katana_Dash_Out@f5.7 (expect Katana_Dash_Out)
+[10.059] [throw_block] PASS no delayed throw after dash knives 3
+[10.267] [throw_block] teleport (0.00, 0.05, 3.90) yaw 0
+[10.878] [throw_block] LMB down
+[11.089] [throw_block] Q during GuardSlam: arm Katana_GuardSlam@f5.6 blocks=True
+[11.141] [throw_block] PASS Q refused during GuardSlam knives 3->3 left False pending False arm Katana_GuardSlam@f7.1 (expect Katana_GuardSlam)
+[11.182] [throw_block] hit test resolved (scheduled t=11.170), arm Katana_GuardSlam@f8.4
+[12.064] [throw_block] PASS no delayed throw after slam knives 3
+[12.462] [throw_block] Q during Sheathe: arm Katana_Sheathe@f5.1 blocks=True
+[12.518] [throw_block] PASS Q refused during Sheathe knives 3->3 left False pending False arm Katana_Sheathe@f6.8 (expect Katana_Sheathe)
+[13.531] [throw_block] Q during Draw: arm Katana_Draw@f5.4 blocks=True
+[13.583] [throw_block] PASS Q refused during Draw knives 3->3 left False pending False arm Katana_Draw@f7.0 (expect Katana_Draw)
+[14.496] [throw_block] PASS no delayed throw after draw/sheathe, katana back in hand knives 3
+[14.798] [throw_allowed] ---- throw_allowed
+[14.860] [throw_allowed] Q during idle (rest pose): arm Katana_Attack3@f45.0
+[14.952] [throw_allowed] PASS Q throws during idle (rest pose) knives 3->2 left True arm Katana_Attack3@f45.0
+[16.727] [throw_allowed] PASS in GuardHold Katana_GuardHold@f8.5
+[16.793] [throw_allowed] Q during GuardHold: arm Katana_GuardHold@f10.5
+[16.848] [throw_allowed] PASS Q throws during GuardHold knives 2->1 left True arm Katana_GuardHold@f12.1
+[18.506] [kill_knife] ---- kill_knife
+[18.506] [kill_knife] teleport (2.77, 0.05, 61.74) yaw 20.00001
+[19.814] [kill_knife] PASS B2 killed by knife at 9 m hp 0

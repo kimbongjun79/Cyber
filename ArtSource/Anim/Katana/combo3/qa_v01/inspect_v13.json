@@ -1,0 +1,6873 @@
+{
+ "fps": 30,
+ "fps_base": 1.0,
+ "frame": [
+  0,
+  45
+ ],
+ "camera": "CAM_FP_Fixed_VFOV60",
+ "objects": [
+  {
+   "name": "CAM_FP_Fixed_VFOV60",
+   "type": "CAMERA",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": "",
+   "constraints": [],
+   "modifiers": [],
+   "hide_render": false,
+   "action": null,
+   "drivers": 0,
+   "props": []
+  },
+  {
+   "name": "Katana_Cyber_v01",
+   "type": "MESH",
+   "parent": "RArm_Rig",
+   "parent_type": "BONE",
+   "parent_bone": "Katana_Socket.R",
+   "constraints": [],
+   "modifiers": [],
+   "hide_render": false,
+   "action": null,
+   "drivers": 0,
+   "props": [
+    "sg_source"
+   ],
+   "verts": 12779,
+   "vgroups": []
+  },
+  {
+   "name": "QA_Grip_ButtAxial",
+   "type": "CAMERA",
+   "parent": "RArm_Rig",
+   "parent_type": "BONE",
+   "parent_bone": "Katana_Socket.R",
+   "constraints": [],
+   "modifiers": [],
+   "hide_render": false,
+   "action": null,
+   "drivers": 0,
+   "props": []
+  },
+  {
+   "name": "QA_Grip_Dorsal",
+   "type": "CAMERA",
+   "parent": "RArm_Rig",
+   "parent_type": "BONE",
+   "parent_bone": "Katana_Socket.R",
+   "constraints": [],
+   "modifiers": [],
+   "hide_render": false,
+   "action": null,
+   "drivers": 0,
+   "props": []
+  },
+  {
+   "name": "QA_Grip_EdgeSide",
+   "type": "CAMERA",
+   "parent": "RArm_Rig",
+   "parent_type": "BONE",
+   "parent_bone": "Katana_Socket.R",
+   "constraints": [],
+   "modifiers": [],
+   "hide_render": false,
+   "action": null,
+   "drivers": 0,
+   "props": []
+  },
+  {
+   "name": "QA_Grip_GuardIndex",
+   "type": "CAMERA",
+   "parent": "RArm_Rig",
+   "parent_type": "BONE",
+   "parent_bone": "Katana_Socket.R",
+   "constraints": [],
+   "modifiers": [],
+   "hide_render": false,
+   "action": null,
+   "drivers": 0,
+   "props": []
+  },
+  {
+   "name": "QA_Grip_PalmSide",
+   "type": "CAMERA",
+   "parent": "RArm_Rig",
+   "parent_type": "BONE",
+   "parent_bone": "Katana_Socket.R",
+   "constraints": [],
+   "modifiers": [],
+   "hide_render": false,
+   "action": null,
+   "drivers": 0,
+   "props": []
+  },
+  {
+   "name": "QA_Grip_ThumbContact",
+   "type": "CAMERA",
+   "parent": "RArm_Rig",
+   "parent_type": "BONE",
+   "parent_bone": "Katana_Socket.R",
+   "constraints": [],
+   "modifiers": [],
+   "hide_render": false,
+   "action": null,
+   "drivers": 0,
+   "props": []
+  },
+  {
+   "name": "QA_World_Front",
+   "type": "CAMERA",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": "",
+   "constraints": [],
+   "modifiers": [],
+   "hide_render": false,
+   "action": null,
+   "drivers": 0,
+   "props": []
+  },
+  {
+   "name": "QA_World_SideRight",
+   "type": "CAMERA",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": "",
+   "constraints": [],
+   "modifiers": [],
+   "hide_render": false,
+   "action": null,
+   "drivers": 0,
+   "props": []
+  },
+  {
+   "name": "QA_World_Top",
+   "type": "CAMERA",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": "",
+   "constraints": [],
+   "modifiers": [],
+   "hide_render": false,
+   "action": null,
+   "drivers": 0,
+   "props": []
+  },
+  {
+   "name": "RArm_Mesh",
+   "type": "MESH",
+   "parent": "RArm_Rig",
+   "parent_type": "OBJECT",
+   "parent_bone": "",
+   "constraints": [],
+   "modifiers": [
+    [
+     "ARMATURE",
+     "Armature",
+     "RArm_Rig"
+    ]
+   ],
+   "hide_render": false,
+   "action": null,
+   "drivers": 0,
+   "props": [
+    "ra_rings",
+    "ra_hand_verts"
+   ],
+   "verts": 1193,
+   "vgroups": [
+    "Hand.R",
+    "Index_1_MCP.R",
+    "Index_2_PIP.R",
+    "Index_3_DIP.R",
+    "Middle_1_MCP.R",
+    "Middle_2_PIP.R",
+    "Middle_3_DIP.R",
+    "Ring_1_MCP.R",
+    "Ring_2_PIP.R",
+    "Ring_3_DIP.R",
+    "Pinky_1_MCP.R",
+    "Pinky_2_PIP.R",
+    "Pinky_3_DIP.R",
+    "Thumb_1_CMC.R",
+    "Thumb_2_MCP.R",
+    "Thumb_3_IP.R",
+    "ForearmTwist_Wrist.R",
+    "UpperArm.R",
+    "Forearm.R",
+    "ForearmTwist_Mid.R"
+   ]
+  },
+  {
+   "name": "RArm_Rig",
+   "type": "ARMATURE",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": "",
+   "constraints": [
+    [
+     "ACTION",
+     "GRIP CLOSE  0=open  1=sword grasp",
+     null,
+     ""
+    ],
+    [
+     "ACTION",
+     "SWORD POSE  0=normal  1=forward",
+     null,
+     ""
+    ],
+    [
+     "ACTION",
+     "FWD SWITCH <.5 view >=.5 exact",
+     null,
+     ""
+    ],
+    [
+     "ACTION",
+     "SWING CHECK 0=off .5=ready 1=end",
+     null,
+     ""
+    ],
+    [
+     "ACTION",
+     "SLASH GRIP 0=approved 1=slash",
+     null,
+     ""
+    ]
+   ],
+   "modifiers": [],
+   "hide_render": false,
+   "action": "Combo3_KeyPoses_v12",
+   "drivers": 50,
+   "props": [
+    "sg_source",
+    "ra_rebase_matrix_from_v02_rig_space",
+    "mech SWORD POSE cap (driven)",
+    "IK reach gap (mm)",
+    "IK turn gap (deg)",
+    "ra_v02_normal_tip",
+    "ra_v03_normal_forward_tip",
+    "c3_keyposes_v02",
+    "sl_slash_grip",
+    "c3_keyposes_v03_slashgrip",
+    "c3_keyposes_v04",
+    "c3_keyposes_v05",
+    "c3_keyposes_v06",
+    "ARM_STRETCH",
+    "c3_keyposes_v07",
+    "c3_keyposes_v08",
+    "c3_keyposes_v09",
+    "c3_keyposes_v10",
+    "c3_keyposes_v11",
+    "c3_keyposes_v12",
+    "c3_keyposes_v13"
+   ],
+   "bones": [
+    {
+     "name": "Shoulder_Root.R",
+     "parent": null,
+     "rotmode": "QUATERNION",
+     "cons": [],
+     "deform": false,
+     "inherit_scale": "FULL"
+    },
+    {
+     "name": "UpperArm.R",
+     "parent": "Shoulder_Root.R",
+     "rotmode": "QUATERNION",
+     "cons": [],
+     "deform": true,
+     "inherit_scale": "FULL"
+    },
+    {
+     "name": "Forearm.R",
+     "parent": "UpperArm.R",
+     "rotmode": "QUATERNION",
+     "cons": [
+      [
+       "IK",
+       "RA arm IK (target IK_Hand.R, pole IK_ElbowPole.R)",
+       "RArm_Rig",
+       "IK_Hand.R",
+       1.0,
+       false
+      ]
+     ],
+     "deform": true,
+     "inherit_scale": "NONE"
+    },
+    {
+     "name": "ForearmTwist_Mid.R",
+     "parent": "Forearm.R",
+     "rotmode": "QUATERNION",
+     "cons": [
+      [
+       "TRANSFORM",
+       "RA forearm twist 50% of requested twist, clamped -80..+80",
+       "RArm_Rig",
+       "MCH_WristAim.R",
+       1.0,
+       false
+      ]
+     ],
+     "deform": true,
+     "inherit_scale": "NONE"
+    },
+    {
+     "name": "ForearmTwist_Wrist.R",
+     "parent": "Forearm.R",
+     "rotmode": "QUATERNION",
+     "cons": [
+      [
+       "TRANSFORM",
+       "RA forearm twist 100% of requested twist, clamped -80..+80",
+       "RArm_Rig",
+       "MCH_WristAim.R",
+       1.0,
+       false
+      ]
+     ],
+     "deform": true,
+     "inherit_scale": "NONE"
+    },
+    {
+     "name": "Hand.R",
+     "parent": "ForearmTwist_Wrist.R",
+     "rotmode": "QUATERNION",
+     "cons": [
+      [
+       "DAMPED_TRACK",
+       "RA hand swing = requested finger axis",
+       "RArm_Rig",
+       "MCH_WristAim.R",
+       1.0,
+       false
+      ],
+      [
+       "LIMIT_ROTATION",
+       "RA wrist swing limits (local XYZ: X flex, Z dev)",
+       null,
+       null,
+       1.0,
+       false
+      ]
+     ],
+     "deform": true,
+     "inherit_scale": "NONE"
+    },
+    {
+     "name": "Index_1_MCP.R",
+     "parent": "Hand.R",
+     "rotmode": "ZYX",
+     "cons": [
+      [
+       "ACTION",
+       "SG close (driven by GRIP CLOSE)",
+       null,
+       "",
+       1.0,
+       false
+      ],
+      [
+       "ACTION",
+       "SL slash (driven by SLASH GRIP)",
+       null,
+       "",
+       1.0,
+       false
+      ]
+     ],
+     "deform": true,
+     "inherit_scale": "FULL"
+    },
+    {
+     "name": "Index_2_PIP.R",
+     "parent": "Index_1_MCP.R",
+     "rotmode": "XYZ",
+     "cons": [
+      [
+       "ACTION",
+       "SG close (driven by GRIP CLOSE)",
+       null,
+       "",
+       1.0,
+       false
+      ],
+      [
+       "ACTION",
+       "SL slash (driven by SLASH GRIP)",
+       null,
+       "",
+       1.0,
+       false
+      ]
+     ],
+     "deform": true,
+     "inherit_scale": "FULL"
+    },
+    {
+     "name": "Index_3_DIP.R",
+     "parent": "Index_2_PIP.R",
+     "rotmode": "XYZ",
+     "cons": [
+      [
+       "ACTION",
+       "SG close (driven by GRIP CLOSE)",
+       null,
+       "",
+       1.0,
+       false
+      ],
+      [
+       "ACTION",
+       "SL slash (driven by SLASH GRIP)",
+       null,
+       "",
+       1.0,
+       false
+      ]
+     ],
+     "deform": true,
+     "inherit_scale": "FULL"
+    },
+    {
+     "name": "Middle_1_MCP.R",
+     "parent": "Hand.R",
+     "rotmode": "ZYX",
+     "cons": [
+      [
+       "ACTION",
+       "SG close (driven by GRIP CLOSE)",
+       null,
+       "",
+       1.0,
+       false
+      ],
+      [
+       "ACTION",
+       "SL slash (driven by SLASH GRIP)",
+       null,
+       "",
+       1.0,
+       false
+      ]
+     ],
+     "deform": true,
+     "inherit_scale": "FULL"
+    },
+    {
+     "name": "Middle_2_PIP.R",
+     "parent": "Middle_1_MCP.R",
+     "rotmode": "XYZ",
+     "cons": [
+      [
+       "ACTION",
+       "SG close (driven by GRIP CLOSE)",
+       null,
+       "",
+       1.0,
+       false
+      ],
+      [
+       "ACTION",
+       "SL slash (driven by SLASH GRIP)",
+       null,
+       "",
+       1.0,
+       false
+      ]
+     ],
+     "deform": true,
+     "inherit_scale": "FULL"
+    },
+    {
+     "name": "Middle_3_DIP.R",
+     "parent": "Middle_2_PIP.R",
+     "rotmode": "XYZ",
+     "cons": [
+      [
+       "ACTION",
+       "SG close (driven by GRIP CLOSE)",
+       null,
+       "",
+       1.0,
+       false
+      ],
+      [
+       "ACTION",
+       "SL slash (driven by SLASH GRIP)",
+       null,
+       "",
+       1.0,
+       false
+      ]
+     ],
+     "deform": true,
+     "inherit_scale": "FULL"
+    },
+    {
+     "name": "Ring_1_MCP.R",
+     "parent": "Hand.R",
+     "rotmode": "ZYX",
+     "cons": [
+      [
+       "ACTION",
+       "SG close (driven by GRIP CLOSE)",
+       null,
+       "",
+       1.0,
+       false
+      ],
+      [
+       "ACTION",
+       "SL slash (driven by SLASH GRIP)",
+       null,
+       "",
+       1.0,
+       false
+      ]
+     ],
+     "deform": true,
+     "inherit_scale": "FULL"
+    },
+    {
+     "name": "Ring_2_PIP.R",
+     "parent": "Ring_1_MCP.R",
+     "rotmode": "XYZ",
+     "cons": [
+      [
+       "ACTION",
+       "SG close (driven by GRIP CLOSE)",
+       null,
+       "",
+       1.0,
+       false
+      ],
+      [
+       "ACTION",
+       "SL slash (driven by SLASH GRIP)",
+       null,
+       "",
+       1.0,
+       false
+      ]
+     ],
+     "deform": true,
+     "inherit_scale": "FULL"
+    },
+    {
+     "name": "Ring_3_DIP.R",
+     "parent": "Ring_2_PIP.R",
+     "rotmode": "XYZ",
+     "cons": [
+      [
+       "ACTION",
+       "SG close (driven by GRIP CLOSE)",
+       null,
+       "",
+       1.0,
+       false
+      ],
+      [
+       "ACTION",
+       "SL slash (driven by SLASH GRIP)",
+       null,
+       "",
+       1.0,
+       false
+      ]
+     ],
+     "deform": true,
+     "inherit_scale": "FULL"
+    },
+    {
+     "name": "Pinky_1_MCP.R",
+     "parent": "Hand.R",
+     "rotmode": "ZYX",
+     "cons": [
+      [
+       "ACTION",
+       "SG close (driven by GRIP CLOSE)",
+       null,
+       "",
+       1.0,
+       false
+      ],
+      [
+       "ACTION",
+       "SL slash (driven by SLASH GRIP)",
+       null,
+       "",
+       1.0,
+       false
+      ]
+     ],
+     "deform": true,
+     "inherit_scale": "FULL"
+    },
+    {
+     "name": "Pinky_2_PIP.R",
+     "parent": "Pinky_1_MCP.R",
+     "rotmode": "XYZ",
+     "cons": [
+      [
+       "ACTION",
+       "SG close (driven by GRIP CLOSE)",
+       null,
+       "",
+       1.0,
+       false
+      ],
+      [
+       "ACTION",
+       "SL slash (driven by SLASH GRIP)",
+       null,
+       "",
+       1.0,
+       false
+      ]
+     ],
+     "deform": true,
+     "inherit_scale": "FULL"
+    },
+    {
+     "name": "Pinky_3_DIP.R",
+     "parent": "Pinky_2_PIP.R",
+     "rotmode": "XYZ",
+     "cons": [
+      [
+       "ACTION",
+       "SG close (driven by GRIP CLOSE)",
+       null,
+       "",
+       1.0,
+       false
+      ],
+      [
+       "ACTION",
+       "SL slash (driven by SLASH GRIP)",
+       null,
+       "",
+       1.0,
+       false
+      ]
+     ],
+     "deform": true,
+     "inherit_scale": "FULL"
+    },
+    {
+     "name": "Thumb_1_CMC.R",
+     "parent": "Hand.R",
+     "rotmode": "XYZ",
+     "cons": [
+      [
+       "ACTION",
+       "SG close (driven by GRIP CLOSE)",
+       null,
+       "",
+       1.0,
+       false
+      ],
+      [
+       "ACTION",
+       "SL slash (driven by SLASH GRIP)",
+       null,
+       "",
+       1.0,
+       false
+      ]
+     ],
+     "deform": true,
+     "inherit_scale": "FULL"
+    },
+    {
+     "name": "Thumb_2_MCP.R",
+     "parent": "Thumb_1_CMC.R",
+     "rotmode": "XYZ",
+     "cons": [
+      [
+       "ACTION",
+       "SG close (driven by GRIP CLOSE)",
+       null,
+       "",
+       1.0,
+       false
+      ],
+      [
+       "ACTION",
+       "SL slash (driven by SLASH GRIP)",
+       null,
+       "",
+       1.0,
+       false
+      ]
+     ],
+     "deform": true,
+     "inherit_scale": "FULL"
+    },
+    {
+     "name": "Thumb_3_IP.R",
+     "parent": "Thumb_2_MCP.R",
+     "rotmode": "XYZ",
+     "cons": [
+      [
+       "ACTION",
+       "SG close (driven by GRIP CLOSE)",
+       null,
+       "",
+       1.0,
+       false
+      ],
+      [
+       "ACTION",
+       "SL slash (driven by SLASH GRIP)",
+       null,
+       "",
+       1.0,
+       false
+      ]
+     ],
+     "deform": true,
+     "inherit_scale": "FULL"
+    },
+    {
+     "name": "Katana_Socket.R",
+     "parent": "Hand.R",
+     "rotmode": "QUATERNION",
+     "cons": [
+      [
+       "ACTION",
+       "SL slash (driven by SLASH GRIP)",
+       null,
+       "",
+       1.0,
+       false
+      ]
+     ],
+     "deform": false,
+     "inherit_scale": "FULL"
+    },
+    {
+     "name": "MCH_WristAim.R",
+     "parent": "Forearm.R",
+     "rotmode": "QUATERNION",
+     "cons": [
+      [
+       "COPY_ROTATION",
+       "RA requested hand orientation = IK_Hand.R",
+       "RArm_Rig",
+       "IK_Hand.R",
+       1.0,
+       false
+      ]
+     ],
+     "deform": false,
+     "inherit_scale": "NONE"
+    },
+    {
+     "name": "PRESET_Hand.R",
+     "parent": "Shoulder_Root.R",
+     "rotmode": "QUATERNION",
+     "cons": [
+      [
+       "ACTION",
+       "RA preset SWORD POSE (view)",
+       null,
+       "",
+       1.0,
+       false
+      ],
+      [
+       "ACTION",
+       "RA preset SWORD POSE (exact)",
+       null,
+       "",
+       0.0,
+       false
+      ],
+      [
+       "ACTION",
+       "RA preset SWING CHECK",
+       null,
+       "",
+       0.0,
+       false
+      ]
+     ],
+     "deform": false,
+     "inherit_scale": "FULL"
+    },
+    {
+     "name": "IK_Hand.R",
+     "parent": "PRESET_Hand.R",
+     "rotmode": "QUATERNION",
+     "cons": [],
+     "deform": false,
+     "inherit_scale": "FULL"
+    },
+    {
+     "name": "PRESET_ElbowPole.R",
+     "parent": "Shoulder_Root.R",
+     "rotmode": "QUATERNION",
+     "cons": [
+      [
+       "ACTION",
+       "RA preset SWORD POSE (view)",
+       null,
+       "",
+       1.0,
+       false
+      ],
+      [
+       "ACTION",
+       "RA preset SWORD POSE (exact)",
+       null,
+       "",
+       0.0,
+       false
+      ],
+      [
+       "ACTION",
+       "RA preset SWING CHECK",
+       null,
+       "",
+       0.0,
+       false
+      ]
+     ],
+     "deform": false,
+     "inherit_scale": "FULL"
+    },
+    {
+     "name": "IK_ElbowPole.R",
+     "parent": "PRESET_ElbowPole.R",
+     "rotmode": "QUATERNION",
+     "cons": [],
+     "deform": false,
+     "inherit_scale": "FULL"
+    }
+   ],
+   "drv": [
+    [
+     "pose.bones[\"Index_1_MCP.R\"].constraints[\"SG close (driven by GRIP CLOSE)\"].eval_time",
+     0,
+     "AVERAGE",
+     "0.0",
+     true,
+     [
+      [
+       "dial",
+       "SINGLE_PROP",
+       [
+        [
+         "RArm_Rig",
+         "constraints[\"GRIP CLOSE  0=open  1=sword grasp\"].eval_time",
+         "",
+         "LOC_X"
+        ]
+       ]
+      ]
+     ]
+    ],
+    [
+     "pose.bones[\"Index_2_PIP.R\"].constraints[\"SG close (driven by GRIP CLOSE)\"].eval_time",
+     0,
+     "AVERAGE",
+     "0.0",
+     true,
+     [
+      [
+       "dial",
+       "SINGLE_PROP",
+       [
+        [
+         "RArm_Rig",
+         "constraints[\"GRIP CLOSE  0=open  1=sword grasp\"].eval_time",
+         "",
+         "LOC_X"
+        ]
+       ]
+      ]
+     ]
+    ],
+    [
+     "pose.bones[\"Index_3_DIP.R\"].constraints[\"SG close (driven by GRIP CLOSE)\"].eval_time",
+     0,
+     "AVERAGE",
+     "0.0",
+     true,
+     [
+      [
+       "dial",
+       "SINGLE_PROP",
+       [
+        [
+         "RArm_Rig",
+         "constraints[\"GRIP CLOSE  0=open  1=sword grasp\"].eval_time",
+         "",
+         "LOC_X"
+        ]
+       ]
+      ]
+     ]
+    ],
+    [
+     "pose.bones[\"Middle_1_MCP.R\"].constraints[\"SG close (driven by GRIP CLOSE)\"].eval_time",
+     0,
+     "AVERAGE",
+     "0.0",
+     true,
+     [
+      [
+       "dial",
+       "SINGLE_PROP",
+       [
+        [
+         "RArm_Rig",
+         "constraints[\"GRIP CLOSE  0=open  1=sword grasp\"].eval_time",
+         "",
+         "LOC_X"
+        ]
+       ]
+      ]
+     ]
+    ],
+    [
+     "pose.bones[\"Middle_2_PIP.R\"].constraints[\"SG close (driven by GRIP CLOSE)\"].eval_time",
+     0,
+     "AVERAGE",
+     "0.0",
+     true,
+     [
+      [
+       "dial",
+       "SINGLE_PROP",
+       [
+        [
+         "RArm_Rig",
+         "constraints[\"GRIP CLOSE  0=open  1=sword grasp\"].eval_time",
+         "",
+         "LOC_X"
+        ]
+       ]
+      ]
+     ]
+    ],
+    [
+     "pose.bones[\"Middle_3_DIP.R\"].constraints[\"SG close (driven by GRIP CLOSE)\"].eval_time",
+     0,
+     "AVERAGE",
+     "0.0",
+     true,
+     [
+      [
+       "dial",
+       "SINGLE_PROP",
+       [
+        [
+         "RArm_Rig",
+         "constraints[\"GRIP CLOSE  0=open  1=sword grasp\"].eval_time",
+         "",
+         "LOC_X"
+        ]
+       ]
+      ]
+     ]
+    ],
+    [
+     "pose.bones[\"Ring_1_MCP.R\"].constraints[\"SG close (driven by GRIP CLOSE)\"].eval_time",
+     0,
+     "AVERAGE",
+     "0.0",
+     true,
+     [
+      [
+       "dial",
+       "SINGLE_PROP",
+       [
+        [
+         "RArm_Rig",
+         "constraints[\"GRIP CLOSE  0=open  1=sword grasp\"].eval_time",
+         "",
+         "LOC_X"
+        ]
+       ]
+      ]
+     ]
+    ],
+    [
+     "pose.bones[\"Ring_2_PIP.R\"].constraints[\"SG close (driven by GRIP CLOSE)\"].eval_time",
+     0,
+     "AVERAGE",
+     "0.0",
+     true,
+     [
+      [
+       "dial",
+       "SINGLE_PROP",
+       [
+        [
+         "RArm_Rig",
+         "constraints[\"GRIP CLOSE  0=open  1=sword grasp\"].eval_time",
+         "",
+         "LOC_X"
+        ]
+       ]
+      ]
+     ]
+    ],
+    [
+     "pose.bones[\"Ring_3_DIP.R\"].constraints[\"SG close (driven by GRIP CLOSE)\"].eval_time",
+     0,
+     "AVERAGE",
+     "0.0",
+     true,
+     [
+      [
+       "dial",
+       "SINGLE_PROP",
+       [
+        [
+         "RArm_Rig",
+         "constraints[\"GRIP CLOSE  0=open  1=sword grasp\"].eval_time",
+         "",
+         "LOC_X"
+        ]
+       ]
+      ]
+     ]
+    ],
+    [
+     "pose.bones[\"Pinky_1_MCP.R\"].constraints[\"SG close (driven by GRIP CLOSE)\"].eval_time",
+     0,
+     "AVERAGE",
+     "0.0",
+     true,
+     [
+      [
+       "dial",
+       "SINGLE_PROP",
+       [
+        [
+         "RArm_Rig",
+         "constraints[\"GRIP CLOSE  0=open  1=sword grasp\"].eval_time",
+         "",
+         "LOC_X"
+        ]
+       ]
+      ]
+     ]
+    ],
+    [
+     "pose.bones[\"Pinky_2_PIP.R\"].constraints[\"SG close (driven by GRIP CLOSE)\"].eval_time",
+     0,
+     "AVERAGE",
+     "0.0",
+     true,
+     [
+      [
+       "dial",
+       "SINGLE_PROP",
+       [
+        [
+         "RArm_Rig",
+         "constraints[\"GRIP CLOSE  0=open  1=sword grasp\"].eval_time",
+         "",
+         "LOC_X"
+        ]
+       ]
+      ]
+     ]
+    ],
+    [
+     "pose.bones[\"Pinky_3_DIP.R\"].constraints[\"SG close (driven by GRIP CLOSE)\"].eval_time",
+     0,
+     "AVERAGE",
+     "0.0",
+     true,
+     [
+      [
+       "dial",
+       "SINGLE_PROP",
+       [
+        [
+         "RArm_Rig",
+         "constraints[\"GRIP CLOSE  0=open  1=sword grasp\"].eval_time",
+         "",
+         "LOC_X"
+        ]
+       ]
+      ]
+     ]
+    ],
+    [
+     "pose.bones[\"Thumb_1_CMC.R\"].constraints[\"SG close (driven by GRIP CLOSE)\"].eval_time",
+     0,
+     "AVERAGE",
+     "0.0",
+     true,
+     [
+      [
+       "dial",
+       "SINGLE_PROP",
+       [
+        [
+         "RArm_Rig",
+         "constraints[\"GRIP CLOSE  0=open  1=sword grasp\"].eval_time",
+         "",
+         "LOC_X"
+        ]
+       ]
+      ]
+     ]
+    ],
+    [
+     "pose.bones[\"Thumb_2_MCP.R\"].constraints[\"SG close (driven by GRIP CLOSE)\"].eval_time",
+     0,
+     "AVERAGE",
+     "0.0",
+     true,
+     [
+      [
+       "dial",
+       "SINGLE_PROP",
+       [
+        [
+         "RArm_Rig",
+         "constraints[\"GRIP CLOSE  0=open  1=sword grasp\"].eval_time",
+         "",
+         "LOC_X"
+        ]
+       ]
+      ]
+     ]
+    ],
+    [
+     "pose.bones[\"Thumb_3_IP.R\"].constraints[\"SG close (driven by GRIP CLOSE)\"].eval_time",
+     0,
+     "AVERAGE",
+     "0.0",
+     true,
+     [
+      [
+       "dial",
+       "SINGLE_PROP",
+       [
+        [
+         "RArm_Rig",
+         "constraints[\"GRIP CLOSE  0=open  1=sword grasp\"].eval_time",
+         "",
+         "LOC_X"
+        ]
+       ]
+      ]
+     ]
+    ],
+    [
+     "[\"mech SWORD POSE cap (driven)\"]",
+     0,
+     "AVERAGE",
+     "1.0",
+     true,
+     [
+      [
+       "check",
+       "SINGLE_PROP",
+       [
+        [
+         "RArm_Rig",
+         "constraints[\"SWING CHECK 0=off .5=ready 1=end\"].eval_time",
+         "",
+         "LOC_X"
+        ]
+       ]
+      ]
+     ]
+    ],
+    [
+     "pose.bones[\"PRESET_Hand.R\"].constraints[\"RA preset SWORD POSE (view)\"].eval_time",
+     0,
+     "MIN",
+     "0.0",
+     true,
+     [
+      [
+       "dial",
+       "SINGLE_PROP",
+       [
+        [
+         "RArm_Rig",
+         "constraints[\"SWORD POSE  0=normal  1=forward\"].eval_time",
+         "",
+         "LOC_X"
+        ]
+       ]
+      ],
+      [
+       "cap",
+       "SINGLE_PROP",
+       [
+        [
+         "RArm_Rig",
+         "[\"mech SWORD POSE cap (driven)\"]",
+         "",
+         "LOC_X"
+        ]
+       ]
+      ]
+     ]
+    ],
+    [
+     "pose.bones[\"PRESET_Hand.R\"].constraints[\"RA preset SWORD POSE (view)\"].influence",
+     0,
+     "AVERAGE",
+     "1.0",
+     true,
+     [
+      [
+       "switch",
+       "SINGLE_PROP",
+       [
+        [
+         "RArm_Rig",
+         "constraints[\"FWD SWITCH <.5 view >=.5 exact\"].eval_time",
+         "",
+         "LOC_X"
+        ]
+       ]
+      ]
+     ]
+    ],
+    [
+     "pose.bones[\"PRESET_Hand.R\"].constraints[\"RA preset SWORD POSE (exact)\"].eval_time",
+     0,
+     "MIN",
+     "0.0",
+     true,
+     [
+      [
+       "dial",
+       "SINGLE_PROP",
+       [
+        [
+         "RArm_Rig",
+         "constraints[\"SWORD POSE  0=normal  1=forward\"].eval_time",
+         "",
+         "LOC_X"
+        ]
+       ]
+      ],
+      [
+       "cap",
+       "SINGLE_PROP",
+       [
+        [
+         "RArm_Rig",
+         "[\"mech SWORD POSE cap (driven)\"]",
+         "",
+         "LOC_X"
+        ]
+       ]
+      ]
+     ]
+    ],
+    [
+     "pose.bones[\"PRESET_Hand.R\"].constraints[\"RA preset SWORD POSE (exact)\"].influence",
+     0,
+     "AVERAGE",
+     "1.0",
+     true,
+     [
+      [
+       "switch",
+       "SINGLE_PROP",
+       [
+        [
+         "RArm_Rig",
+         "constraints[\"FWD SWITCH <.5 view >=.5 exact\"].eval_time",
+         "",
+         "LOC_X"
+        ]
+       ]
+      ]
+     ]
+    ],
+    [
+     "pose.bones[\"PRESET_Hand.R\"].constraints[\"RA preset SWING CHECK\"].eval_time",
+     0,
+     "AVERAGE",
+     "0.0",
+     true,
+     [
+      [
+       "dial",
+       "SINGLE_PROP",
+       [
+        [
+         "RArm_Rig",
+         "constraints[\"SWING CHECK 0=off .5=ready 1=end\"].eval_time",
+         "",
+         "LOC_X"
+        ]
+       ]
+      ]
+     ]
+    ],
+    [
+     "pose.bones[\"PRESET_Hand.R\"].constraints[\"RA preset SWING CHECK\"].influence",
+     0,
+     "AVERAGE",
+     "1.0",
+     true,
+     [
+      [
+       "switch",
+       "SINGLE_PROP",
+       [
+        [
+         "RArm_Rig",
+         "constraints[\"SWING CHECK 0=off .5=ready 1=end\"].eval_time",
+         "",
+         "LOC_X"
+        ]
+       ]
+      ]
+     ]
+    ],
+    [
+     "pose.bones[\"PRESET_ElbowPole.R\"].constraints[\"RA preset SWORD POSE (view)\"].eval_time",
+     0,
+     "MIN",
+     "0.0",
+     true,
+     [
+      [
+       "dial",
+       "SINGLE_PROP",
+       [
+        [
+         "RArm_Rig",
+         "constraints[\"SWORD POSE  0=normal  1=forward\"].eval_time",
+         "",
+         "LOC_X"
+        ]
+       ]
+      ],
+      [
+       "cap",
+       "SINGLE_PROP",
+       [
+        [
+         "RArm_Rig",
+         "[\"mech SWORD POSE cap (driven)\"]",
+         "",
+         "LOC_X"
+        ]
+       ]
+      ]
+     ]
+    ],
+    [
+     "pose.bones[\"PRESET_ElbowPole.R\"].constraints[\"RA preset SWORD POSE (view)\"].influence",
+     0,
+     "AVERAGE",
+     "1.0",
+     true,
+     [
+      [
+       "switch",
+       "SINGLE_PROP",
+       [
+        [
+         "RArm_Rig",
+         "constraints[\"FWD SWITCH <.5 view >=.5 exact\"].eval_time",
+         "",
+         "LOC_X"
+        ]
+       ]
+      ]
+     ]
+    ],
+    [
+     "pose.bones[\"PRESET_ElbowPole.R\"].constraints[\"RA preset SWORD POSE (exact)\"].eval_time",
+     0,
+     "MIN",
+     "0.0",
+     true,
+     [
+      [
+       "dial",
+       "SINGLE_PROP",
+       [
+        [
+         "RArm_Rig",
+         "constraints[\"SWORD POSE  0=normal  1=forward\"].eval_time",
+         "",
+         "LOC_X"
+        ]
+       ]
+      ],
+      [
+       "cap",
+       "SINGLE_PROP",
+       [
+        [
+         "RArm_Rig",
+         "[\"mech SWORD POSE cap (driven)\"]",
+         "",
+         "LOC_X"
+        ]
+       ]
+      ]
+     ]
+    ],
+    [
+     "pose.bones[\"PRESET_ElbowPole.R\"].constraints[\"RA preset SWORD POSE (exact)\"].influence",
+     0,
+     "AVERAGE",
+     "1.0",
+     true,
+     [
+      [
+       "switch",
+       "SINGLE_PROP",
+       [
+        [
+         "RArm_Rig",
+         "constraints[\"FWD SWITCH <.5 view >=.5 exact\"].eval_time",
+         "",
+         "LOC_X"
+        ]
+       ]
+      ]
+     ]
+    ],
+    [
+     "pose.bones[\"PRESET_ElbowPole.R\"].constraints[\"RA preset SWING CHECK\"].eval_time",
+     0,
+     "AVERAGE",
+     "0.0",
+     true,
+     [
+      [
+       "dial",
+       "SINGLE_PROP",
+       [
+        [
+         "RArm_Rig",
+         "constraints[\"SWING CHECK 0=off .5=ready 1=end\"].eval_time",
+         "",
+         "LOC_X"
+        ]
+       ]
+      ]
+     ]
+    ],
+    [
+     "pose.bones[\"PRESET_ElbowPole.R\"].constraints[\"RA preset SWING CHECK\"].influence",
+     0,
+     "AVERAGE",
+     "1.0",
+     true,
+     [
+      [
+       "switch",
+       "SINGLE_PROP",
+       [
+        [
+         "RArm_Rig",
+         "constraints[\"SWING CHECK 0=off .5=ready 1=end\"].eval_time",
+         "",
+         "LOC_X"
+        ]
+       ]
+      ]
+     ]
+    ],
+    [
+     "[\"IK reach gap (mm)\"]",
+     0,
+     "AVERAGE",
+     "0.0",
+     true,
+     [
+      [
+       "gap",
+       "LOC_DIFF",
+       [
+        [
+         "RArm_Rig",
+         "",
+         "IK_Hand.R",
+         "LOC_X"
+        ],
+        [
+         "RArm_Rig",
+         "",
+         "Hand.R",
+         "LOC_X"
+        ]
+       ]
+      ]
+     ]
+    ],
+    [
+     "[\"IK turn gap (deg)\"]",
+     0,
+     "AVERAGE",
+     "0.0",
+     true,
+     [
+      [
+       "gap",
+       "ROTATION_DIFF",
+       [
+        [
+         "RArm_Rig",
+         "",
+         "IK_Hand.R",
+         "LOC_X"
+        ],
+        [
+         "RArm_Rig",
+         "",
+         "Hand.R",
+         "LOC_X"
+        ]
+       ]
+      ]
+     ]
+    ],
+    [
+     "pose.bones[\"Katana_Socket.R\"].constraints[\"SL slash (driven by SLASH GRIP)\"].eval_time",
+     0,
+     "AVERAGE",
+     "0.0",
+     true,
+     [
+      [
+       "slash",
+       "SINGLE_PROP",
+       [
+        [
+         "RArm_Rig",
+         "constraints[\"SLASH GRIP 0=approved 1=slash\"].eval_time",
+         "",
+         "LOC_X"
+        ]
+       ]
+      ]
+     ]
+    ],
+    [
+     "pose.bones[\"Index_1_MCP.R\"].constraints[\"SL slash (driven by SLASH GRIP)\"].eval_time",
+     0,
+     "AVERAGE",
+     "0.0",
+     true,
+     [
+      [
+       "slash",
+       "SINGLE_PROP",
+       [
+        [
+         "RArm_Rig",
+         "constraints[\"SLASH GRIP 0=approved 1=slash\"].eval_time",
+         "",
+         "LOC_X"
+        ]
+       ]
+      ]
+     ]
+    ],
+    [
+     "pose.bones[\"Index_2_PIP.R\"].constraints[\"SL slash (driven by SLASH GRIP)\"].eval_time",
+     0,
+     "AVERAGE",
+     "0.0",
+     true,
+     [
+      [
+       "slash",
+       "SINGLE_PROP",
+       [
+        [
+         "RArm_Rig",
+         "constraints[\"SLASH GRIP 0=approved 1=slash\"].eval_time",
+         "",
+         "LOC_X"
+        ]
+       ]
+      ]
+     ]
+    ],
+    [
+     "pose.bones[\"Index_3_DIP.R\"].constraints[\"SL slash (driven by SLASH GRIP)\"].eval_time",
+     0,
+     "AVERAGE",
+     "0.0",
+     true,
+     [
+      [
+       "slash",
+       "SINGLE_PROP",
+       [
+        [
+         "RArm_Rig",
+         "constraints[\"SLASH GRIP 0=approved 1=slash\"].eval_time",
+         "",
+         "LOC_X"
+        ]
+       ]
+      ]
+     ]
+    ],
+    [
+     "pose.bones[\"Middle_1_MCP.R\"].constraints[\"SL slash (driven by SLASH GRIP)\"].eval_time",
+     0,
+     "AVERAGE",
+     "0.0",
+     true,
+     [
+      [
+       "slash",
+       "SINGLE_PROP",
+       [
+        [
+         "RArm_Rig",
+         "constraints[\"SLASH GRIP 0=approved 1=slash\"].eval_time",
+         "",
+         "LOC_X"
+        ]
+       ]
+      ]
+     ]
+    ],
+    [
+     "pose.bones[\"Middle_2_PIP.R\"].constraints[\"SL slash (driven by SLASH GRIP)\"].eval_time",
+     0,
+     "AVERAGE",
+     "0.0",
+     true,
+     [
+      [
+       "slash",
+       "SINGLE_PROP",
+       [
+        [
+         "RArm_Rig",
+         "constraints[\"SLASH GRIP 0=approved 1=slash\"].eval_time",
+         "",
+         "LOC_X"
+        ]
+       ]
+      ]
+     ]
+    ],
+    [
+     "pose.bones[\"Middle_3_DIP.R\"].constraints[\"SL slash (driven by SLASH GRIP)\"].eval_time",
+     0,
+     "AVERAGE",
+     "0.0",
+     true,
+     [
+      [
+       "slash",
+       "SINGLE_PROP",
+       [
+        [
+         "RArm_Rig",
+         "constraints[\"SLASH GRIP 0=approved 1=slash\"].eval_time",
+         "",
+         "LOC_X"
+        ]
+       ]
+      ]
+     ]
+    ],
+    [
+     "pose.bones[\"Ring_1_MCP.R\"].constraints[\"SL slash (driven by SLASH GRIP)\"].eval_time",
+     0,
+     "AVERAGE",
+     "0.0",
+     true,
+     [
+      [
+       "slash",
+       "SINGLE_PROP",
+       [
+        [
+         "RArm_Rig",
+         "constraints[\"SLASH GRIP 0=approved 1=slash\"].eval_time",
+         "",
+         "LOC_X"
+        ]
+       ]
+      ]
+     ]
+    ],
+    [
+     "pose.bones[\"Ring_2_PIP.R\"].constraints[\"SL slash (driven by SLASH GRIP)\"].eval_time",
+     0,
+     "AVERAGE",
+     "0.0",
+     true,
+     [
+      [
+       "slash",
+       "SINGLE_PROP",
+       [
+        [
+         "RArm_Rig",
+         "constraints[\"SLASH GRIP 0=approved 1=slash\"].eval_time",
+         "",
+         "LOC_X"
+        ]
+       ]
+      ]
+     ]
+    ],
+    [
+     "pose.bones[\"Ring_3_DIP.R\"].constraints[\"SL slash (driven by SLASH GRIP)\"].eval_time",
+     0,
+     "AVERAGE",
+     "0.0",
+     true,
+     [
+      [
+       "slash",
+       "SINGLE_PROP",
+       [
+        [
+         "RArm_Rig",
+         "constraints[\"SLASH GRIP 0=approved 1=slash\"].eval_time",
+         "",
+         "LOC_X"
+        ]
+       ]
+      ]
+     ]
+    ],
+    [
+     "pose.bones[\"Pinky_1_MCP.R\"].constraints[\"SL slash (driven by SLASH GRIP)\"].eval_time",
+     0,
+     "AVERAGE",
+     "0.0",
+     true,
+     [
+      [
+       "slash",
+       "SINGLE_PROP",
+       [
+        [
+         "RArm_Rig",
+         "constraints[\"SLASH GRIP 0=approved 1=slash\"].eval_time",
+         "",
+         "LOC_X"
+        ]
+       ]
+      ]
+     ]
+    ],
+    [
+     "pose.bones[\"Pinky_2_PIP.R\"].constraints[\"SL slash (driven by SLASH GRIP)\"].eval_time",
+     0,
+     "AVERAGE",
+     "0.0",
+     true,
+     [
+      [
+       "slash",
+       "SINGLE_PROP",
+       [
+        [
+         "RArm_Rig",
+         "constraints[\"SLASH GRIP 0=approved 1=slash\"].eval_time",
+         "",
+         "LOC_X"
+        ]
+       ]
+      ]
+     ]
+    ],
+    [
+     "pose.bones[\"Pinky_3_DIP.R\"].constraints[\"SL slash (driven by SLASH GRIP)\"].eval_time",
+     0,
+     "AVERAGE",
+     "0.0",
+     true,
+     [
+      [
+       "slash",
+       "SINGLE_PROP",
+       [
+        [
+         "RArm_Rig",
+         "constraints[\"SLASH GRIP 0=approved 1=slash\"].eval_time",
+         "",
+         "LOC_X"
+        ]
+       ]
+      ]
+     ]
+    ],
+    [
+     "pose.bones[\"Thumb_1_CMC.R\"].constraints[\"SL slash (driven by SLASH GRIP)\"].eval_time",
+     0,
+     "AVERAGE",
+     "0.0",
+     true,
+     [
+      [
+       "slash",
+       "SINGLE_PROP",
+       [
+        [
+         "RArm_Rig",
+         "constraints[\"SLASH GRIP 0=approved 1=slash\"].eval_time",
+         "",
+         "LOC_X"
+        ]
+       ]
+      ]
+     ]
+    ],
+    [
+     "pose.bones[\"Thumb_2_MCP.R\"].constraints[\"SL slash (driven by SLASH GRIP)\"].eval_time",
+     0,
+     "AVERAGE",
+     "0.0",
+     true,
+     [
+      [
+       "slash",
+       "SINGLE_PROP",
+       [
+        [
+         "RArm_Rig",
+         "constraints[\"SLASH GRIP 0=approved 1=slash\"].eval_time",
+         "",
+         "LOC_X"
+        ]
+       ]
+      ]
+     ]
+    ],
+    [
+     "pose.bones[\"Thumb_3_IP.R\"].constraints[\"SL slash (driven by SLASH GRIP)\"].eval_time",
+     0,
+     "AVERAGE",
+     "0.0",
+     true,
+     [
+      [
+       "slash",
+       "SINGLE_PROP",
+       [
+        [
+         "RArm_Rig",
+         "constraints[\"SLASH GRIP 0=approved 1=slash\"].eval_time",
+         "",
+         "LOC_X"
+        ]
+       ]
+      ]
+     ]
+    ],
+    [
+     "pose.bones[\"UpperArm.R\"].scale",
+     1,
+     "SUM",
+     "1.0",
+     true,
+     [
+      [
+       "stretch",
+       "SINGLE_PROP",
+       [
+        [
+         "RArm_Rig",
+         "[\"ARM_STRETCH\"]",
+         "",
+         "LOC_X"
+        ]
+       ]
+      ]
+     ]
+    ],
+    [
+     "pose.bones[\"Forearm.R\"].scale",
+     1,
+     "SUM",
+     "1.0",
+     true,
+     [
+      [
+       "stretch",
+       "SINGLE_PROP",
+       [
+        [
+         "RArm_Rig",
+         "[\"ARM_STRETCH\"]",
+         "",
+         "LOC_X"
+        ]
+       ]
+      ]
+     ]
+    ],
+    [
+     "pose.bones[\"ForearmTwist_Mid.R\"].scale",
+     1,
+     "SUM",
+     "1.0",
+     true,
+     [
+      [
+       "stretch",
+       "SINGLE_PROP",
+       [
+        [
+         "RArm_Rig",
+         "[\"ARM_STRETCH\"]",
+         "",
+         "LOC_X"
+        ]
+       ]
+      ]
+     ]
+    ],
+    [
+     "pose.bones[\"ForearmTwist_Wrist.R\"].scale",
+     1,
+     "SUM",
+     "1.0",
+     true,
+     [
+      [
+       "stretch",
+       "SINGLE_PROP",
+       [
+        [
+         "RArm_Rig",
+         "[\"ARM_STRETCH\"]",
+         "",
+         "LOC_X"
+        ]
+       ]
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "SG_Fill",
+   "type": "LIGHT",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": "",
+   "constraints": [],
+   "modifiers": [],
+   "hide_render": false,
+   "action": null,
+   "drivers": 0,
+   "props": []
+  },
+  {
+   "name": "SG_Floor_Reference",
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": "",
+   "constraints": [],
+   "modifiers": [],
+   "hide_render": false,
+   "action": null,
+   "drivers": 0,
+   "props": [],
+   "verts": 4,
+   "vgroups": []
+  },
+  {
+   "name": "SG_Guide_CameraForward",
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": "",
+   "constraints": [],
+   "modifiers": [],
+   "hide_render": false,
+   "action": null,
+   "drivers": 0,
+   "props": [],
+   "verts": 24,
+   "vgroups": []
+  },
+  {
+   "name": "SG_Key",
+   "type": "LIGHT",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": "",
+   "constraints": [],
+   "modifiers": [],
+   "hide_render": false,
+   "action": null,
+   "drivers": 0,
+   "props": []
+  },
+  {
+   "name": "SG_Rim",
+   "type": "LIGHT",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": "",
+   "constraints": [],
+   "modifiers": [],
+   "hide_render": false,
+   "action": null,
+   "drivers": 0,
+   "props": []
+  },
+  {
+   "name": "WGT_IK_Hand",
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": "",
+   "constraints": [],
+   "modifiers": [],
+   "hide_render": false,
+   "action": null,
+   "drivers": 0,
+   "props": [],
+   "verts": 30,
+   "vgroups": []
+  },
+  {
+   "name": "WGT_IK_Pole",
+   "type": "MESH",
+   "parent": null,
+   "parent_type": "OBJECT",
+   "parent_bone": "",
+   "constraints": [],
+   "modifiers": [],
+   "hide_render": false,
+   "action": null,
+   "drivers": 0,
+   "props": [],
+   "verts": 6,
+   "vgroups": []
+  }
+ ],
+ "actions": {
+  "Combo3_KeyPoses_v12": {
+   "range": [
+    0.0,
+    45.0
+   ],
+   "manual": false,
+   "users": 2,
+   "slots": [
+    "OBRHand_Rig"
+   ],
+   "nch": 12,
+   "chans": [
+    {
+     "path": "pose.bones[\"IK_Hand.R\"].location",
+     "idx": 0,
+     "n": 27,
+     "frames": [
+      0.0,
+      3.0,
+      5.0,
+      7.0,
+      8.0,
+      9.0,
+      10.0,
+      11.0,
+      12.0,
+      13.0,
+      14.0,
+      15.0,
+      16.0,
+      17.0,
+      21.0,
+      24.0,
+      25.0,
+      27.0,
+      28.0,
+      29.0,
+      30.0,
+      32.0,
+      35.0,
+      39.0,
+      40.0,
+      41.0,
+      45.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"IK_Hand.R\"].location",
+     "idx": 1,
+     "n": 27,
+     "frames": [
+      0.0,
+      3.0,
+      5.0,
+      7.0,
+      8.0,
+      9.0,
+      10.0,
+      11.0,
+      12.0,
+      13.0,
+      14.0,
+      15.0,
+      16.0,
+      17.0,
+      21.0,
+      24.0,
+      25.0,
+      27.0,
+      28.0,
+      29.0,
+      30.0,
+      32.0,
+      35.0,
+      39.0,
+      40.0,
+      41.0,
+      45.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"IK_Hand.R\"].location",
+     "idx": 2,
+     "n": 27,
+     "frames": [
+      0.0,
+      3.0,
+      5.0,
+      7.0,
+      8.0,
+      9.0,
+      10.0,
+      11.0,
+      12.0,
+      13.0,
+      14.0,
+      15.0,
+      16.0,
+      17.0,
+      21.0,
+      24.0,
+      25.0,
+      27.0,
+      28.0,
+      29.0,
+      30.0,
+      32.0,
+      35.0,
+      39.0,
+      40.0,
+      41.0,
+      45.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"IK_Hand.R\"].rotation_quaternion",
+     "idx": 0,
+     "n": 27,
+     "frames": [
+      0.0,
+      3.0,
+      5.0,
+      7.0,
+      8.0,
+      9.0,
+      10.0,
+      11.0,
+      12.0,
+      13.0,
+      14.0,
+      15.0,
+      16.0,
+      17.0,
+      21.0,
+      24.0,
+      25.0,
+      27.0,
+      28.0,
+      29.0,
+      30.0,
+      32.0,
+      35.0,
+      39.0,
+      40.0,
+      41.0,
+      45.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"IK_Hand.R\"].rotation_quaternion",
+     "idx": 1,
+     "n": 27,
+     "frames": [
+      0.0,
+      3.0,
+      5.0,
+      7.0,
+      8.0,
+      9.0,
+      10.0,
+      11.0,
+      12.0,
+      13.0,
+      14.0,
+      15.0,
+      16.0,
+      17.0,
+      21.0,
+      24.0,
+      25.0,
+      27.0,
+      28.0,
+      29.0,
+      30.0,
+      32.0,
+      35.0,
+      39.0,
+      40.0,
+      41.0,
+      45.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"IK_Hand.R\"].rotation_quaternion",
+     "idx": 2,
+     "n": 27,
+     "frames": [
+      0.0,
+      3.0,
+      5.0,
+      7.0,
+      8.0,
+      9.0,
+      10.0,
+      11.0,
+      12.0,
+      13.0,
+      14.0,
+      15.0,
+      16.0,
+      17.0,
+      21.0,
+      24.0,
+      25.0,
+      27.0,
+      28.0,
+      29.0,
+      30.0,
+      32.0,
+      35.0,
+      39.0,
+      40.0,
+      41.0,
+      45.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"IK_Hand.R\"].rotation_quaternion",
+     "idx": 3,
+     "n": 27,
+     "frames": [
+      0.0,
+      3.0,
+      5.0,
+      7.0,
+      8.0,
+      9.0,
+      10.0,
+      11.0,
+      12.0,
+      13.0,
+      14.0,
+      15.0,
+      16.0,
+      17.0,
+      21.0,
+      24.0,
+      25.0,
+      27.0,
+      28.0,
+      29.0,
+      30.0,
+      32.0,
+      35.0,
+      39.0,
+      40.0,
+      41.0,
+      45.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"IK_ElbowPole.R\"].location",
+     "idx": 0,
+     "n": 27,
+     "frames": [
+      0.0,
+      3.0,
+      5.0,
+      7.0,
+      8.0,
+      9.0,
+      10.0,
+      11.0,
+      12.0,
+      13.0,
+      14.0,
+      15.0,
+      16.0,
+      17.0,
+      21.0,
+      24.0,
+      25.0,
+      27.0,
+      28.0,
+      29.0,
+      30.0,
+      32.0,
+      35.0,
+      39.0,
+      40.0,
+      41.0,
+      45.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"IK_ElbowPole.R\"].location",
+     "idx": 1,
+     "n": 27,
+     "frames": [
+      0.0,
+      3.0,
+      5.0,
+      7.0,
+      8.0,
+      9.0,
+      10.0,
+      11.0,
+      12.0,
+      13.0,
+      14.0,
+      15.0,
+      16.0,
+      17.0,
+      21.0,
+      24.0,
+      25.0,
+      27.0,
+      28.0,
+      29.0,
+      30.0,
+      32.0,
+      35.0,
+      39.0,
+      40.0,
+      41.0,
+      45.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"IK_ElbowPole.R\"].location",
+     "idx": 2,
+     "n": 27,
+     "frames": [
+      0.0,
+      3.0,
+      5.0,
+      7.0,
+      8.0,
+      9.0,
+      10.0,
+      11.0,
+      12.0,
+      13.0,
+      14.0,
+      15.0,
+      16.0,
+      17.0,
+      21.0,
+      24.0,
+      25.0,
+      27.0,
+      28.0,
+      29.0,
+      30.0,
+      32.0,
+      35.0,
+      39.0,
+      40.0,
+      41.0,
+      45.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "constraints[\"SLASH GRIP 0=approved 1=slash\"].eval_time",
+     "idx": 0,
+     "n": 27,
+     "frames": [
+      0.0,
+      3.0,
+      5.0,
+      7.0,
+      8.0,
+      9.0,
+      10.0,
+      11.0,
+      12.0,
+      13.0,
+      14.0,
+      15.0,
+      16.0,
+      17.0,
+      21.0,
+      24.0,
+      25.0,
+      27.0,
+      28.0,
+      29.0,
+      30.0,
+      32.0,
+      35.0,
+      39.0,
+      40.0,
+      41.0,
+      45.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "[\"ARM_STRETCH\"]",
+     "idx": 0,
+     "n": 27,
+     "frames": [
+      0.0,
+      3.0,
+      5.0,
+      7.0,
+      8.0,
+      9.0,
+      10.0,
+      11.0,
+      12.0,
+      13.0,
+      14.0,
+      15.0,
+      16.0,
+      17.0,
+      21.0,
+      24.0,
+      25.0,
+      27.0,
+      28.0,
+      29.0,
+      30.0,
+      32.0,
+      35.0,
+      39.0,
+      40.0,
+      41.0,
+      45.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    }
+   ]
+  },
+  "Combo3_Recover_After1": {
+   "range": [
+    0.0,
+    12.0
+   ],
+   "manual": true,
+   "users": 1,
+   "slots": [
+    "OBRHand_Rig"
+   ],
+   "nch": 12,
+   "chans": [
+    {
+     "path": "pose.bones[\"IK_Hand.R\"].location",
+     "idx": 0,
+     "n": 5,
+     "frames": [
+      0.0,
+      7.0,
+      9.0,
+      10.0,
+      12.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"IK_Hand.R\"].location",
+     "idx": 1,
+     "n": 5,
+     "frames": [
+      0.0,
+      7.0,
+      9.0,
+      10.0,
+      12.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"IK_Hand.R\"].location",
+     "idx": 2,
+     "n": 5,
+     "frames": [
+      0.0,
+      7.0,
+      9.0,
+      10.0,
+      12.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"IK_Hand.R\"].rotation_quaternion",
+     "idx": 0,
+     "n": 5,
+     "frames": [
+      0.0,
+      7.0,
+      9.0,
+      10.0,
+      12.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"IK_Hand.R\"].rotation_quaternion",
+     "idx": 1,
+     "n": 5,
+     "frames": [
+      0.0,
+      7.0,
+      9.0,
+      10.0,
+      12.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"IK_Hand.R\"].rotation_quaternion",
+     "idx": 2,
+     "n": 5,
+     "frames": [
+      0.0,
+      7.0,
+      9.0,
+      10.0,
+      12.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"IK_Hand.R\"].rotation_quaternion",
+     "idx": 3,
+     "n": 5,
+     "frames": [
+      0.0,
+      7.0,
+      9.0,
+      10.0,
+      12.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"IK_ElbowPole.R\"].location",
+     "idx": 0,
+     "n": 5,
+     "frames": [
+      0.0,
+      7.0,
+      9.0,
+      10.0,
+      12.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"IK_ElbowPole.R\"].location",
+     "idx": 1,
+     "n": 5,
+     "frames": [
+      0.0,
+      7.0,
+      9.0,
+      10.0,
+      12.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"IK_ElbowPole.R\"].location",
+     "idx": 2,
+     "n": 5,
+     "frames": [
+      0.0,
+      7.0,
+      9.0,
+      10.0,
+      12.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "constraints[\"SLASH GRIP 0=approved 1=slash\"].eval_time",
+     "idx": 0,
+     "n": 5,
+     "frames": [
+      0.0,
+      7.0,
+      9.0,
+      10.0,
+      12.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "[\"ARM_STRETCH\"]",
+     "idx": 0,
+     "n": 5,
+     "frames": [
+      0.0,
+      7.0,
+      9.0,
+      10.0,
+      12.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    }
+   ]
+  },
+  "Combo3_Recover_After2": {
+   "range": [
+    0.0,
+    11.0
+   ],
+   "manual": true,
+   "users": 1,
+   "slots": [
+    "OBRHand_Rig"
+   ],
+   "nch": 12,
+   "chans": [
+    {
+     "path": "pose.bones[\"IK_Hand.R\"].location",
+     "idx": 0,
+     "n": 5,
+     "frames": [
+      0.0,
+      7.0,
+      8.0,
+      9.0,
+      11.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"IK_Hand.R\"].location",
+     "idx": 1,
+     "n": 5,
+     "frames": [
+      0.0,
+      7.0,
+      8.0,
+      9.0,
+      11.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"IK_Hand.R\"].location",
+     "idx": 2,
+     "n": 5,
+     "frames": [
+      0.0,
+      7.0,
+      8.0,
+      9.0,
+      11.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"IK_Hand.R\"].rotation_quaternion",
+     "idx": 0,
+     "n": 5,
+     "frames": [
+      0.0,
+      7.0,
+      8.0,
+      9.0,
+      11.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"IK_Hand.R\"].rotation_quaternion",
+     "idx": 1,
+     "n": 5,
+     "frames": [
+      0.0,
+      7.0,
+      8.0,
+      9.0,
+      11.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"IK_Hand.R\"].rotation_quaternion",
+     "idx": 2,
+     "n": 5,
+     "frames": [
+      0.0,
+      7.0,
+      8.0,
+      9.0,
+      11.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"IK_Hand.R\"].rotation_quaternion",
+     "idx": 3,
+     "n": 5,
+     "frames": [
+      0.0,
+      7.0,
+      8.0,
+      9.0,
+      11.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"IK_ElbowPole.R\"].location",
+     "idx": 0,
+     "n": 5,
+     "frames": [
+      0.0,
+      7.0,
+      8.0,
+      9.0,
+      11.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"IK_ElbowPole.R\"].location",
+     "idx": 1,
+     "n": 5,
+     "frames": [
+      0.0,
+      7.0,
+      8.0,
+      9.0,
+      11.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"IK_ElbowPole.R\"].location",
+     "idx": 2,
+     "n": 5,
+     "frames": [
+      0.0,
+      7.0,
+      8.0,
+      9.0,
+      11.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "constraints[\"SLASH GRIP 0=approved 1=slash\"].eval_time",
+     "idx": 0,
+     "n": 5,
+     "frames": [
+      0.0,
+      7.0,
+      8.0,
+      9.0,
+      11.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "[\"ARM_STRETCH\"]",
+     "idx": 0,
+     "n": 5,
+     "frames": [
+      0.0,
+      7.0,
+      8.0,
+      9.0,
+      11.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    }
+   ]
+  },
+  "RA_Preset_SwingCheck": {
+   "range": [
+    0.0,
+    100.0
+   ],
+   "manual": false,
+   "users": 3,
+   "slots": [
+    "OBRHand_Rig"
+   ],
+   "nch": 10,
+   "chans": [
+    {
+     "path": "pose.bones[\"PRESET_Hand.R\"].location",
+     "idx": 0,
+     "n": 4,
+     "frames": [
+      0.0,
+      50.0,
+      75.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"PRESET_Hand.R\"].location",
+     "idx": 1,
+     "n": 4,
+     "frames": [
+      0.0,
+      50.0,
+      75.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"PRESET_Hand.R\"].location",
+     "idx": 2,
+     "n": 4,
+     "frames": [
+      0.0,
+      50.0,
+      75.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"PRESET_Hand.R\"].rotation_quaternion",
+     "idx": 0,
+     "n": 4,
+     "frames": [
+      0.0,
+      50.0,
+      75.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"PRESET_Hand.R\"].rotation_quaternion",
+     "idx": 1,
+     "n": 4,
+     "frames": [
+      0.0,
+      50.0,
+      75.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"PRESET_Hand.R\"].rotation_quaternion",
+     "idx": 2,
+     "n": 4,
+     "frames": [
+      0.0,
+      50.0,
+      75.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"PRESET_Hand.R\"].rotation_quaternion",
+     "idx": 3,
+     "n": 4,
+     "frames": [
+      0.0,
+      50.0,
+      75.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"PRESET_ElbowPole.R\"].location",
+     "idx": 0,
+     "n": 4,
+     "frames": [
+      0.0,
+      50.0,
+      75.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"PRESET_ElbowPole.R\"].location",
+     "idx": 1,
+     "n": 4,
+     "frames": [
+      0.0,
+      50.0,
+      75.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"PRESET_ElbowPole.R\"].location",
+     "idx": 2,
+     "n": 4,
+     "frames": [
+      0.0,
+      50.0,
+      75.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    }
+   ]
+  },
+  "RA_Preset_SwordPose": {
+   "range": [
+    0.0,
+    100.0
+   ],
+   "manual": false,
+   "users": 3,
+   "slots": [
+    "OBRHand_Rig"
+   ],
+   "nch": 10,
+   "chans": [
+    {
+     "path": "pose.bones[\"PRESET_Hand.R\"].location",
+     "idx": 0,
+     "n": 6,
+     "frames": [
+      0.0,
+      25.0,
+      50.0,
+      62.5,
+      75.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"PRESET_Hand.R\"].location",
+     "idx": 1,
+     "n": 6,
+     "frames": [
+      0.0,
+      25.0,
+      50.0,
+      62.5,
+      75.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"PRESET_Hand.R\"].location",
+     "idx": 2,
+     "n": 6,
+     "frames": [
+      0.0,
+      25.0,
+      50.0,
+      62.5,
+      75.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"PRESET_Hand.R\"].rotation_quaternion",
+     "idx": 0,
+     "n": 6,
+     "frames": [
+      0.0,
+      25.0,
+      50.0,
+      62.5,
+      75.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"PRESET_Hand.R\"].rotation_quaternion",
+     "idx": 1,
+     "n": 6,
+     "frames": [
+      0.0,
+      25.0,
+      50.0,
+      62.5,
+      75.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"PRESET_Hand.R\"].rotation_quaternion",
+     "idx": 2,
+     "n": 6,
+     "frames": [
+      0.0,
+      25.0,
+      50.0,
+      62.5,
+      75.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"PRESET_Hand.R\"].rotation_quaternion",
+     "idx": 3,
+     "n": 6,
+     "frames": [
+      0.0,
+      25.0,
+      50.0,
+      62.5,
+      75.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"PRESET_ElbowPole.R\"].location",
+     "idx": 0,
+     "n": 6,
+     "frames": [
+      0.0,
+      25.0,
+      50.0,
+      62.5,
+      75.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"PRESET_ElbowPole.R\"].location",
+     "idx": 1,
+     "n": 6,
+     "frames": [
+      0.0,
+      25.0,
+      50.0,
+      62.5,
+      75.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"PRESET_ElbowPole.R\"].location",
+     "idx": 2,
+     "n": 6,
+     "frames": [
+      0.0,
+      25.0,
+      50.0,
+      62.5,
+      75.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    }
+   ]
+  },
+  "RA_Preset_SwordPose_Exact": {
+   "range": [
+    0.0,
+    100.0
+   ],
+   "manual": false,
+   "users": 3,
+   "slots": [
+    "OBRHand_Rig"
+   ],
+   "nch": 10,
+   "chans": [
+    {
+     "path": "pose.bones[\"PRESET_Hand.R\"].location",
+     "idx": 0,
+     "n": 8,
+     "frames": [
+      0.0,
+      25.0,
+      50.0,
+      62.5,
+      75.0,
+      87.5,
+      93.75,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"PRESET_Hand.R\"].location",
+     "idx": 1,
+     "n": 8,
+     "frames": [
+      0.0,
+      25.0,
+      50.0,
+      62.5,
+      75.0,
+      87.5,
+      93.75,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"PRESET_Hand.R\"].location",
+     "idx": 2,
+     "n": 8,
+     "frames": [
+      0.0,
+      25.0,
+      50.0,
+      62.5,
+      75.0,
+      87.5,
+      93.75,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"PRESET_Hand.R\"].rotation_quaternion",
+     "idx": 0,
+     "n": 8,
+     "frames": [
+      0.0,
+      25.0,
+      50.0,
+      62.5,
+      75.0,
+      87.5,
+      93.75,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"PRESET_Hand.R\"].rotation_quaternion",
+     "idx": 1,
+     "n": 8,
+     "frames": [
+      0.0,
+      25.0,
+      50.0,
+      62.5,
+      75.0,
+      87.5,
+      93.75,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"PRESET_Hand.R\"].rotation_quaternion",
+     "idx": 2,
+     "n": 8,
+     "frames": [
+      0.0,
+      25.0,
+      50.0,
+      62.5,
+      75.0,
+      87.5,
+      93.75,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"PRESET_Hand.R\"].rotation_quaternion",
+     "idx": 3,
+     "n": 8,
+     "frames": [
+      0.0,
+      25.0,
+      50.0,
+      62.5,
+      75.0,
+      87.5,
+      93.75,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"PRESET_ElbowPole.R\"].location",
+     "idx": 0,
+     "n": 8,
+     "frames": [
+      0.0,
+      25.0,
+      50.0,
+      62.5,
+      75.0,
+      87.5,
+      93.75,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"PRESET_ElbowPole.R\"].location",
+     "idx": 1,
+     "n": 8,
+     "frames": [
+      0.0,
+      25.0,
+      50.0,
+      62.5,
+      75.0,
+      87.5,
+      93.75,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"PRESET_ElbowPole.R\"].location",
+     "idx": 2,
+     "n": 8,
+     "frames": [
+      0.0,
+      25.0,
+      50.0,
+      62.5,
+      75.0,
+      87.5,
+      93.75,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    }
+   ]
+  },
+  "SG_Dial_NoMotion": {
+   "range": [
+    0.0,
+    100.0
+   ],
+   "manual": false,
+   "users": 6,
+   "slots": [
+    "OBSG_tmp_dial"
+   ],
+   "nch": 3,
+   "chans": [
+    {
+     "path": "location",
+     "idx": 0,
+     "n": 2,
+     "frames": [
+      0.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "location",
+     "idx": 1,
+     "n": 2,
+     "frames": [
+      0.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "location",
+     "idx": 2,
+     "n": 2,
+     "frames": [
+      0.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    }
+   ]
+  },
+  "SG_GripClose": {
+   "range": [
+    0.0,
+    100.0
+   ],
+   "manual": false,
+   "users": 16,
+   "slots": [
+    "OBRHand_Rig"
+   ],
+   "nch": 45,
+   "chans": [
+    {
+     "path": "pose.bones[\"Index_1_MCP.R\"].rotation_euler",
+     "idx": 0,
+     "n": 3,
+     "frames": [
+      0.0,
+      70.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"Index_1_MCP.R\"].rotation_euler",
+     "idx": 1,
+     "n": 3,
+     "frames": [
+      0.0,
+      70.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"Index_1_MCP.R\"].rotation_euler",
+     "idx": 2,
+     "n": 3,
+     "frames": [
+      0.0,
+      70.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"Index_2_PIP.R\"].rotation_euler",
+     "idx": 0,
+     "n": 3,
+     "frames": [
+      0.0,
+      70.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"Index_2_PIP.R\"].rotation_euler",
+     "idx": 1,
+     "n": 3,
+     "frames": [
+      0.0,
+      70.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"Index_2_PIP.R\"].rotation_euler",
+     "idx": 2,
+     "n": 3,
+     "frames": [
+      0.0,
+      70.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"Index_3_DIP.R\"].rotation_euler",
+     "idx": 0,
+     "n": 3,
+     "frames": [
+      0.0,
+      70.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"Index_3_DIP.R\"].rotation_euler",
+     "idx": 1,
+     "n": 3,
+     "frames": [
+      0.0,
+      70.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"Index_3_DIP.R\"].rotation_euler",
+     "idx": 2,
+     "n": 3,
+     "frames": [
+      0.0,
+      70.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"Middle_1_MCP.R\"].rotation_euler",
+     "idx": 0,
+     "n": 3,
+     "frames": [
+      0.0,
+      70.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"Middle_1_MCP.R\"].rotation_euler",
+     "idx": 1,
+     "n": 3,
+     "frames": [
+      0.0,
+      70.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"Middle_1_MCP.R\"].rotation_euler",
+     "idx": 2,
+     "n": 3,
+     "frames": [
+      0.0,
+      70.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"Middle_2_PIP.R\"].rotation_euler",
+     "idx": 0,
+     "n": 3,
+     "frames": [
+      0.0,
+      70.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"Middle_2_PIP.R\"].rotation_euler",
+     "idx": 1,
+     "n": 3,
+     "frames": [
+      0.0,
+      70.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"Middle_2_PIP.R\"].rotation_euler",
+     "idx": 2,
+     "n": 3,
+     "frames": [
+      0.0,
+      70.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"Middle_3_DIP.R\"].rotation_euler",
+     "idx": 0,
+     "n": 3,
+     "frames": [
+      0.0,
+      70.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"Middle_3_DIP.R\"].rotation_euler",
+     "idx": 1,
+     "n": 3,
+     "frames": [
+      0.0,
+      70.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"Middle_3_DIP.R\"].rotation_euler",
+     "idx": 2,
+     "n": 3,
+     "frames": [
+      0.0,
+      70.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"Ring_1_MCP.R\"].rotation_euler",
+     "idx": 0,
+     "n": 3,
+     "frames": [
+      0.0,
+      70.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"Ring_1_MCP.R\"].rotation_euler",
+     "idx": 1,
+     "n": 3,
+     "frames": [
+      0.0,
+      70.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"Ring_1_MCP.R\"].rotation_euler",
+     "idx": 2,
+     "n": 3,
+     "frames": [
+      0.0,
+      70.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"Ring_2_PIP.R\"].rotation_euler",
+     "idx": 0,
+     "n": 3,
+     "frames": [
+      0.0,
+      70.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"Ring_2_PIP.R\"].rotation_euler",
+     "idx": 1,
+     "n": 3,
+     "frames": [
+      0.0,
+      70.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"Ring_2_PIP.R\"].rotation_euler",
+     "idx": 2,
+     "n": 3,
+     "frames": [
+      0.0,
+      70.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"Ring_3_DIP.R\"].rotation_euler",
+     "idx": 0,
+     "n": 3,
+     "frames": [
+      0.0,
+      70.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"Ring_3_DIP.R\"].rotation_euler",
+     "idx": 1,
+     "n": 3,
+     "frames": [
+      0.0,
+      70.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"Ring_3_DIP.R\"].rotation_euler",
+     "idx": 2,
+     "n": 3,
+     "frames": [
+      0.0,
+      70.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"Pinky_1_MCP.R\"].rotation_euler",
+     "idx": 0,
+     "n": 3,
+     "frames": [
+      0.0,
+      70.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"Pinky_1_MCP.R\"].rotation_euler",
+     "idx": 1,
+     "n": 3,
+     "frames": [
+      0.0,
+      70.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"Pinky_1_MCP.R\"].rotation_euler",
+     "idx": 2,
+     "n": 3,
+     "frames": [
+      0.0,
+      70.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"Pinky_2_PIP.R\"].rotation_euler",
+     "idx": 0,
+     "n": 3,
+     "frames": [
+      0.0,
+      70.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"Pinky_2_PIP.R\"].rotation_euler",
+     "idx": 1,
+     "n": 3,
+     "frames": [
+      0.0,
+      70.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"Pinky_2_PIP.R\"].rotation_euler",
+     "idx": 2,
+     "n": 3,
+     "frames": [
+      0.0,
+      70.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"Pinky_3_DIP.R\"].rotation_euler",
+     "idx": 0,
+     "n": 3,
+     "frames": [
+      0.0,
+      70.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"Pinky_3_DIP.R\"].rotation_euler",
+     "idx": 1,
+     "n": 3,
+     "frames": [
+      0.0,
+      70.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"Pinky_3_DIP.R\"].rotation_euler",
+     "idx": 2,
+     "n": 3,
+     "frames": [
+      0.0,
+      70.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"Thumb_1_CMC.R\"].rotation_euler",
+     "idx": 0,
+     "n": 3,
+     "frames": [
+      0.0,
+      70.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"Thumb_1_CMC.R\"].rotation_euler",
+     "idx": 1,
+     "n": 3,
+     "frames": [
+      0.0,
+      70.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"Thumb_1_CMC.R\"].rotation_euler",
+     "idx": 2,
+     "n": 3,
+     "frames": [
+      0.0,
+      70.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"Thumb_2_MCP.R\"].rotation_euler",
+     "idx": 0,
+     "n": 3,
+     "frames": [
+      0.0,
+      70.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"Thumb_2_MCP.R\"].rotation_euler",
+     "idx": 1,
+     "n": 3,
+     "frames": [
+      0.0,
+      70.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"Thumb_2_MCP.R\"].rotation_euler",
+     "idx": 2,
+     "n": 3,
+     "frames": [
+      0.0,
+      70.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"Thumb_3_IP.R\"].rotation_euler",
+     "idx": 0,
+     "n": 3,
+     "frames": [
+      0.0,
+      70.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"Thumb_3_IP.R\"].rotation_euler",
+     "idx": 1,
+     "n": 3,
+     "frames": [
+      0.0,
+      70.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"Thumb_3_IP.R\"].rotation_euler",
+     "idx": 2,
+     "n": 3,
+     "frames": [
+      0.0,
+      70.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    }
+   ]
+  },
+  "SL_SlashGrip": {
+   "range": [
+    0.0,
+    100.0
+   ],
+   "manual": false,
+   "users": 17,
+   "slots": [
+    "OBRArm_Rig"
+   ],
+   "nch": 52,
+   "chans": [
+    {
+     "path": "pose.bones[\"Katana_Socket.R\"].location",
+     "idx": 0,
+     "n": 25,
+     "frames": [
+      0.0,
+      5.0,
+      10.0,
+      11.0,
+      15.0,
+      20.0,
+      24.0,
+      25.0,
+      26.0,
+      29.0,
+      30.0,
+      35.0,
+      40.0,
+      45.0,
+      50.0,
+      55.0,
+      60.0,
+      65.0,
+      70.0,
+      75.0,
+      80.0,
+      85.0,
+      90.0,
+      95.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"Katana_Socket.R\"].location",
+     "idx": 1,
+     "n": 25,
+     "frames": [
+      0.0,
+      5.0,
+      10.0,
+      11.0,
+      15.0,
+      20.0,
+      24.0,
+      25.0,
+      26.0,
+      29.0,
+      30.0,
+      35.0,
+      40.0,
+      45.0,
+      50.0,
+      55.0,
+      60.0,
+      65.0,
+      70.0,
+      75.0,
+      80.0,
+      85.0,
+      90.0,
+      95.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"Katana_Socket.R\"].location",
+     "idx": 2,
+     "n": 25,
+     "frames": [
+      0.0,
+      5.0,
+      10.0,
+      11.0,
+      15.0,
+      20.0,
+      24.0,
+      25.0,
+      26.0,
+      29.0,
+      30.0,
+      35.0,
+      40.0,
+      45.0,
+      50.0,
+      55.0,
+      60.0,
+      65.0,
+      70.0,
+      75.0,
+      80.0,
+      85.0,
+      90.0,
+      95.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"Katana_Socket.R\"].rotation_quaternion",
+     "idx": 0,
+     "n": 25,
+     "frames": [
+      0.0,
+      5.0,
+      10.0,
+      11.0,
+      15.0,
+      20.0,
+      24.0,
+      25.0,
+      26.0,
+      29.0,
+      30.0,
+      35.0,
+      40.0,
+      45.0,
+      50.0,
+      55.0,
+      60.0,
+      65.0,
+      70.0,
+      75.0,
+      80.0,
+      85.0,
+      90.0,
+      95.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"Katana_Socket.R\"].rotation_quaternion",
+     "idx": 1,
+     "n": 25,
+     "frames": [
+      0.0,
+      5.0,
+      10.0,
+      11.0,
+      15.0,
+      20.0,
+      24.0,
+      25.0,
+      26.0,
+      29.0,
+      30.0,
+      35.0,
+      40.0,
+      45.0,
+      50.0,
+      55.0,
+      60.0,
+      65.0,
+      70.0,
+      75.0,
+      80.0,
+      85.0,
+      90.0,
+      95.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"Katana_Socket.R\"].rotation_quaternion",
+     "idx": 2,
+     "n": 25,
+     "frames": [
+      0.0,
+      5.0,
+      10.0,
+      11.0,
+      15.0,
+      20.0,
+      24.0,
+      25.0,
+      26.0,
+      29.0,
+      30.0,
+      35.0,
+      40.0,
+      45.0,
+      50.0,
+      55.0,
+      60.0,
+      65.0,
+      70.0,
+      75.0,
+      80.0,
+      85.0,
+      90.0,
+      95.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"Katana_Socket.R\"].rotation_quaternion",
+     "idx": 3,
+     "n": 25,
+     "frames": [
+      0.0,
+      5.0,
+      10.0,
+      11.0,
+      15.0,
+      20.0,
+      24.0,
+      25.0,
+      26.0,
+      29.0,
+      30.0,
+      35.0,
+      40.0,
+      45.0,
+      50.0,
+      55.0,
+      60.0,
+      65.0,
+      70.0,
+      75.0,
+      80.0,
+      85.0,
+      90.0,
+      95.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"Index_1_MCP.R\"].rotation_euler",
+     "idx": 0,
+     "n": 25,
+     "frames": [
+      0.0,
+      5.0,
+      10.0,
+      11.0,
+      15.0,
+      20.0,
+      24.0,
+      25.0,
+      26.0,
+      29.0,
+      30.0,
+      35.0,
+      40.0,
+      45.0,
+      50.0,
+      55.0,
+      60.0,
+      65.0,
+      70.0,
+      75.0,
+      80.0,
+      85.0,
+      90.0,
+      95.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"Index_1_MCP.R\"].rotation_euler",
+     "idx": 1,
+     "n": 25,
+     "frames": [
+      0.0,
+      5.0,
+      10.0,
+      11.0,
+      15.0,
+      20.0,
+      24.0,
+      25.0,
+      26.0,
+      29.0,
+      30.0,
+      35.0,
+      40.0,
+      45.0,
+      50.0,
+      55.0,
+      60.0,
+      65.0,
+      70.0,
+      75.0,
+      80.0,
+      85.0,
+      90.0,
+      95.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"Index_1_MCP.R\"].rotation_euler",
+     "idx": 2,
+     "n": 25,
+     "frames": [
+      0.0,
+      5.0,
+      10.0,
+      11.0,
+      15.0,
+      20.0,
+      24.0,
+      25.0,
+      26.0,
+      29.0,
+      30.0,
+      35.0,
+      40.0,
+      45.0,
+      50.0,
+      55.0,
+      60.0,
+      65.0,
+      70.0,
+      75.0,
+      80.0,
+      85.0,
+      90.0,
+      95.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"Index_2_PIP.R\"].rotation_euler",
+     "idx": 0,
+     "n": 25,
+     "frames": [
+      0.0,
+      5.0,
+      10.0,
+      11.0,
+      15.0,
+      20.0,
+      24.0,
+      25.0,
+      26.0,
+      29.0,
+      30.0,
+      35.0,
+      40.0,
+      45.0,
+      50.0,
+      55.0,
+      60.0,
+      65.0,
+      70.0,
+      75.0,
+      80.0,
+      85.0,
+      90.0,
+      95.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"Index_2_PIP.R\"].rotation_euler",
+     "idx": 1,
+     "n": 25,
+     "frames": [
+      0.0,
+      5.0,
+      10.0,
+      11.0,
+      15.0,
+      20.0,
+      24.0,
+      25.0,
+      26.0,
+      29.0,
+      30.0,
+      35.0,
+      40.0,
+      45.0,
+      50.0,
+      55.0,
+      60.0,
+      65.0,
+      70.0,
+      75.0,
+      80.0,
+      85.0,
+      90.0,
+      95.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"Index_2_PIP.R\"].rotation_euler",
+     "idx": 2,
+     "n": 25,
+     "frames": [
+      0.0,
+      5.0,
+      10.0,
+      11.0,
+      15.0,
+      20.0,
+      24.0,
+      25.0,
+      26.0,
+      29.0,
+      30.0,
+      35.0,
+      40.0,
+      45.0,
+      50.0,
+      55.0,
+      60.0,
+      65.0,
+      70.0,
+      75.0,
+      80.0,
+      85.0,
+      90.0,
+      95.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"Index_3_DIP.R\"].rotation_euler",
+     "idx": 0,
+     "n": 25,
+     "frames": [
+      0.0,
+      5.0,
+      10.0,
+      11.0,
+      15.0,
+      20.0,
+      24.0,
+      25.0,
+      26.0,
+      29.0,
+      30.0,
+      35.0,
+      40.0,
+      45.0,
+      50.0,
+      55.0,
+      60.0,
+      65.0,
+      70.0,
+      75.0,
+      80.0,
+      85.0,
+      90.0,
+      95.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"Index_3_DIP.R\"].rotation_euler",
+     "idx": 1,
+     "n": 25,
+     "frames": [
+      0.0,
+      5.0,
+      10.0,
+      11.0,
+      15.0,
+      20.0,
+      24.0,
+      25.0,
+      26.0,
+      29.0,
+      30.0,
+      35.0,
+      40.0,
+      45.0,
+      50.0,
+      55.0,
+      60.0,
+      65.0,
+      70.0,
+      75.0,
+      80.0,
+      85.0,
+      90.0,
+      95.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"Index_3_DIP.R\"].rotation_euler",
+     "idx": 2,
+     "n": 25,
+     "frames": [
+      0.0,
+      5.0,
+      10.0,
+      11.0,
+      15.0,
+      20.0,
+      24.0,
+      25.0,
+      26.0,
+      29.0,
+      30.0,
+      35.0,
+      40.0,
+      45.0,
+      50.0,
+      55.0,
+      60.0,
+      65.0,
+      70.0,
+      75.0,
+      80.0,
+      85.0,
+      90.0,
+      95.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"Middle_1_MCP.R\"].rotation_euler",
+     "idx": 0,
+     "n": 25,
+     "frames": [
+      0.0,
+      5.0,
+      10.0,
+      11.0,
+      15.0,
+      20.0,
+      24.0,
+      25.0,
+      26.0,
+      29.0,
+      30.0,
+      35.0,
+      40.0,
+      45.0,
+      50.0,
+      55.0,
+      60.0,
+      65.0,
+      70.0,
+      75.0,
+      80.0,
+      85.0,
+      90.0,
+      95.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"Middle_1_MCP.R\"].rotation_euler",
+     "idx": 1,
+     "n": 25,
+     "frames": [
+      0.0,
+      5.0,
+      10.0,
+      11.0,
+      15.0,
+      20.0,
+      24.0,
+      25.0,
+      26.0,
+      29.0,
+      30.0,
+      35.0,
+      40.0,
+      45.0,
+      50.0,
+      55.0,
+      60.0,
+      65.0,
+      70.0,
+      75.0,
+      80.0,
+      85.0,
+      90.0,
+      95.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"Middle_1_MCP.R\"].rotation_euler",
+     "idx": 2,
+     "n": 25,
+     "frames": [
+      0.0,
+      5.0,
+      10.0,
+      11.0,
+      15.0,
+      20.0,
+      24.0,
+      25.0,
+      26.0,
+      29.0,
+      30.0,
+      35.0,
+      40.0,
+      45.0,
+      50.0,
+      55.0,
+      60.0,
+      65.0,
+      70.0,
+      75.0,
+      80.0,
+      85.0,
+      90.0,
+      95.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"Middle_2_PIP.R\"].rotation_euler",
+     "idx": 0,
+     "n": 25,
+     "frames": [
+      0.0,
+      5.0,
+      10.0,
+      11.0,
+      15.0,
+      20.0,
+      24.0,
+      25.0,
+      26.0,
+      29.0,
+      30.0,
+      35.0,
+      40.0,
+      45.0,
+      50.0,
+      55.0,
+      60.0,
+      65.0,
+      70.0,
+      75.0,
+      80.0,
+      85.0,
+      90.0,
+      95.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"Middle_2_PIP.R\"].rotation_euler",
+     "idx": 1,
+     "n": 25,
+     "frames": [
+      0.0,
+      5.0,
+      10.0,
+      11.0,
+      15.0,
+      20.0,
+      24.0,
+      25.0,
+      26.0,
+      29.0,
+      30.0,
+      35.0,
+      40.0,
+      45.0,
+      50.0,
+      55.0,
+      60.0,
+      65.0,
+      70.0,
+      75.0,
+      80.0,
+      85.0,
+      90.0,
+      95.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"Middle_2_PIP.R\"].rotation_euler",
+     "idx": 2,
+     "n": 25,
+     "frames": [
+      0.0,
+      5.0,
+      10.0,
+      11.0,
+      15.0,
+      20.0,
+      24.0,
+      25.0,
+      26.0,
+      29.0,
+      30.0,
+      35.0,
+      40.0,
+      45.0,
+      50.0,
+      55.0,
+      60.0,
+      65.0,
+      70.0,
+      75.0,
+      80.0,
+      85.0,
+      90.0,
+      95.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"Middle_3_DIP.R\"].rotation_euler",
+     "idx": 0,
+     "n": 25,
+     "frames": [
+      0.0,
+      5.0,
+      10.0,
+      11.0,
+      15.0,
+      20.0,
+      24.0,
+      25.0,
+      26.0,
+      29.0,
+      30.0,
+      35.0,
+      40.0,
+      45.0,
+      50.0,
+      55.0,
+      60.0,
+      65.0,
+      70.0,
+      75.0,
+      80.0,
+      85.0,
+      90.0,
+      95.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"Middle_3_DIP.R\"].rotation_euler",
+     "idx": 1,
+     "n": 25,
+     "frames": [
+      0.0,
+      5.0,
+      10.0,
+      11.0,
+      15.0,
+      20.0,
+      24.0,
+      25.0,
+      26.0,
+      29.0,
+      30.0,
+      35.0,
+      40.0,
+      45.0,
+      50.0,
+      55.0,
+      60.0,
+      65.0,
+      70.0,
+      75.0,
+      80.0,
+      85.0,
+      90.0,
+      95.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"Middle_3_DIP.R\"].rotation_euler",
+     "idx": 2,
+     "n": 25,
+     "frames": [
+      0.0,
+      5.0,
+      10.0,
+      11.0,
+      15.0,
+      20.0,
+      24.0,
+      25.0,
+      26.0,
+      29.0,
+      30.0,
+      35.0,
+      40.0,
+      45.0,
+      50.0,
+      55.0,
+      60.0,
+      65.0,
+      70.0,
+      75.0,
+      80.0,
+      85.0,
+      90.0,
+      95.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"Ring_1_MCP.R\"].rotation_euler",
+     "idx": 0,
+     "n": 25,
+     "frames": [
+      0.0,
+      5.0,
+      10.0,
+      11.0,
+      15.0,
+      20.0,
+      24.0,
+      25.0,
+      26.0,
+      29.0,
+      30.0,
+      35.0,
+      40.0,
+      45.0,
+      50.0,
+      55.0,
+      60.0,
+      65.0,
+      70.0,
+      75.0,
+      80.0,
+      85.0,
+      90.0,
+      95.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"Ring_1_MCP.R\"].rotation_euler",
+     "idx": 1,
+     "n": 25,
+     "frames": [
+      0.0,
+      5.0,
+      10.0,
+      11.0,
+      15.0,
+      20.0,
+      24.0,
+      25.0,
+      26.0,
+      29.0,
+      30.0,
+      35.0,
+      40.0,
+      45.0,
+      50.0,
+      55.0,
+      60.0,
+      65.0,
+      70.0,
+      75.0,
+      80.0,
+      85.0,
+      90.0,
+      95.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"Ring_1_MCP.R\"].rotation_euler",
+     "idx": 2,
+     "n": 25,
+     "frames": [
+      0.0,
+      5.0,
+      10.0,
+      11.0,
+      15.0,
+      20.0,
+      24.0,
+      25.0,
+      26.0,
+      29.0,
+      30.0,
+      35.0,
+      40.0,
+      45.0,
+      50.0,
+      55.0,
+      60.0,
+      65.0,
+      70.0,
+      75.0,
+      80.0,
+      85.0,
+      90.0,
+      95.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"Ring_2_PIP.R\"].rotation_euler",
+     "idx": 0,
+     "n": 25,
+     "frames": [
+      0.0,
+      5.0,
+      10.0,
+      11.0,
+      15.0,
+      20.0,
+      24.0,
+      25.0,
+      26.0,
+      29.0,
+      30.0,
+      35.0,
+      40.0,
+      45.0,
+      50.0,
+      55.0,
+      60.0,
+      65.0,
+      70.0,
+      75.0,
+      80.0,
+      85.0,
+      90.0,
+      95.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"Ring_2_PIP.R\"].rotation_euler",
+     "idx": 1,
+     "n": 25,
+     "frames": [
+      0.0,
+      5.0,
+      10.0,
+      11.0,
+      15.0,
+      20.0,
+      24.0,
+      25.0,
+      26.0,
+      29.0,
+      30.0,
+      35.0,
+      40.0,
+      45.0,
+      50.0,
+      55.0,
+      60.0,
+      65.0,
+      70.0,
+      75.0,
+      80.0,
+      85.0,
+      90.0,
+      95.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"Ring_2_PIP.R\"].rotation_euler",
+     "idx": 2,
+     "n": 25,
+     "frames": [
+      0.0,
+      5.0,
+      10.0,
+      11.0,
+      15.0,
+      20.0,
+      24.0,
+      25.0,
+      26.0,
+      29.0,
+      30.0,
+      35.0,
+      40.0,
+      45.0,
+      50.0,
+      55.0,
+      60.0,
+      65.0,
+      70.0,
+      75.0,
+      80.0,
+      85.0,
+      90.0,
+      95.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"Ring_3_DIP.R\"].rotation_euler",
+     "idx": 0,
+     "n": 25,
+     "frames": [
+      0.0,
+      5.0,
+      10.0,
+      11.0,
+      15.0,
+      20.0,
+      24.0,
+      25.0,
+      26.0,
+      29.0,
+      30.0,
+      35.0,
+      40.0,
+      45.0,
+      50.0,
+      55.0,
+      60.0,
+      65.0,
+      70.0,
+      75.0,
+      80.0,
+      85.0,
+      90.0,
+      95.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"Ring_3_DIP.R\"].rotation_euler",
+     "idx": 1,
+     "n": 25,
+     "frames": [
+      0.0,
+      5.0,
+      10.0,
+      11.0,
+      15.0,
+      20.0,
+      24.0,
+      25.0,
+      26.0,
+      29.0,
+      30.0,
+      35.0,
+      40.0,
+      45.0,
+      50.0,
+      55.0,
+      60.0,
+      65.0,
+      70.0,
+      75.0,
+      80.0,
+      85.0,
+      90.0,
+      95.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"Ring_3_DIP.R\"].rotation_euler",
+     "idx": 2,
+     "n": 25,
+     "frames": [
+      0.0,
+      5.0,
+      10.0,
+      11.0,
+      15.0,
+      20.0,
+      24.0,
+      25.0,
+      26.0,
+      29.0,
+      30.0,
+      35.0,
+      40.0,
+      45.0,
+      50.0,
+      55.0,
+      60.0,
+      65.0,
+      70.0,
+      75.0,
+      80.0,
+      85.0,
+      90.0,
+      95.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"Pinky_1_MCP.R\"].rotation_euler",
+     "idx": 0,
+     "n": 25,
+     "frames": [
+      0.0,
+      5.0,
+      10.0,
+      11.0,
+      15.0,
+      20.0,
+      24.0,
+      25.0,
+      26.0,
+      29.0,
+      30.0,
+      35.0,
+      40.0,
+      45.0,
+      50.0,
+      55.0,
+      60.0,
+      65.0,
+      70.0,
+      75.0,
+      80.0,
+      85.0,
+      90.0,
+      95.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"Pinky_1_MCP.R\"].rotation_euler",
+     "idx": 1,
+     "n": 25,
+     "frames": [
+      0.0,
+      5.0,
+      10.0,
+      11.0,
+      15.0,
+      20.0,
+      24.0,
+      25.0,
+      26.0,
+      29.0,
+      30.0,
+      35.0,
+      40.0,
+      45.0,
+      50.0,
+      55.0,
+      60.0,
+      65.0,
+      70.0,
+      75.0,
+      80.0,
+      85.0,
+      90.0,
+      95.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"Pinky_1_MCP.R\"].rotation_euler",
+     "idx": 2,
+     "n": 25,
+     "frames": [
+      0.0,
+      5.0,
+      10.0,
+      11.0,
+      15.0,
+      20.0,
+      24.0,
+      25.0,
+      26.0,
+      29.0,
+      30.0,
+      35.0,
+      40.0,
+      45.0,
+      50.0,
+      55.0,
+      60.0,
+      65.0,
+      70.0,
+      75.0,
+      80.0,
+      85.0,
+      90.0,
+      95.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"Pinky_2_PIP.R\"].rotation_euler",
+     "idx": 0,
+     "n": 25,
+     "frames": [
+      0.0,
+      5.0,
+      10.0,
+      11.0,
+      15.0,
+      20.0,
+      24.0,
+      25.0,
+      26.0,
+      29.0,
+      30.0,
+      35.0,
+      40.0,
+      45.0,
+      50.0,
+      55.0,
+      60.0,
+      65.0,
+      70.0,
+      75.0,
+      80.0,
+      85.0,
+      90.0,
+      95.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"Pinky_2_PIP.R\"].rotation_euler",
+     "idx": 1,
+     "n": 25,
+     "frames": [
+      0.0,
+      5.0,
+      10.0,
+      11.0,
+      15.0,
+      20.0,
+      24.0,
+      25.0,
+      26.0,
+      29.0,
+      30.0,
+      35.0,
+      40.0,
+      45.0,
+      50.0,
+      55.0,
+      60.0,
+      65.0,
+      70.0,
+      75.0,
+      80.0,
+      85.0,
+      90.0,
+      95.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"Pinky_2_PIP.R\"].rotation_euler",
+     "idx": 2,
+     "n": 25,
+     "frames": [
+      0.0,
+      5.0,
+      10.0,
+      11.0,
+      15.0,
+      20.0,
+      24.0,
+      25.0,
+      26.0,
+      29.0,
+      30.0,
+      35.0,
+      40.0,
+      45.0,
+      50.0,
+      55.0,
+      60.0,
+      65.0,
+      70.0,
+      75.0,
+      80.0,
+      85.0,
+      90.0,
+      95.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"Pinky_3_DIP.R\"].rotation_euler",
+     "idx": 0,
+     "n": 25,
+     "frames": [
+      0.0,
+      5.0,
+      10.0,
+      11.0,
+      15.0,
+      20.0,
+      24.0,
+      25.0,
+      26.0,
+      29.0,
+      30.0,
+      35.0,
+      40.0,
+      45.0,
+      50.0,
+      55.0,
+      60.0,
+      65.0,
+      70.0,
+      75.0,
+      80.0,
+      85.0,
+      90.0,
+      95.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"Pinky_3_DIP.R\"].rotation_euler",
+     "idx": 1,
+     "n": 25,
+     "frames": [
+      0.0,
+      5.0,
+      10.0,
+      11.0,
+      15.0,
+      20.0,
+      24.0,
+      25.0,
+      26.0,
+      29.0,
+      30.0,
+      35.0,
+      40.0,
+      45.0,
+      50.0,
+      55.0,
+      60.0,
+      65.0,
+      70.0,
+      75.0,
+      80.0,
+      85.0,
+      90.0,
+      95.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"Pinky_3_DIP.R\"].rotation_euler",
+     "idx": 2,
+     "n": 25,
+     "frames": [
+      0.0,
+      5.0,
+      10.0,
+      11.0,
+      15.0,
+      20.0,
+      24.0,
+      25.0,
+      26.0,
+      29.0,
+      30.0,
+      35.0,
+      40.0,
+      45.0,
+      50.0,
+      55.0,
+      60.0,
+      65.0,
+      70.0,
+      75.0,
+      80.0,
+      85.0,
+      90.0,
+      95.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"Thumb_1_CMC.R\"].rotation_euler",
+     "idx": 0,
+     "n": 25,
+     "frames": [
+      0.0,
+      5.0,
+      10.0,
+      11.0,
+      15.0,
+      20.0,
+      24.0,
+      25.0,
+      26.0,
+      29.0,
+      30.0,
+      35.0,
+      40.0,
+      45.0,
+      50.0,
+      55.0,
+      60.0,
+      65.0,
+      70.0,
+      75.0,
+      80.0,
+      85.0,
+      90.0,
+      95.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"Thumb_1_CMC.R\"].rotation_euler",
+     "idx": 1,
+     "n": 25,
+     "frames": [
+      0.0,
+      5.0,
+      10.0,
+      11.0,
+      15.0,
+      20.0,
+      24.0,
+      25.0,
+      26.0,
+      29.0,
+      30.0,
+      35.0,
+      40.0,
+      45.0,
+      50.0,
+      55.0,
+      60.0,
+      65.0,
+      70.0,
+      75.0,
+      80.0,
+      85.0,
+      90.0,
+      95.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"Thumb_1_CMC.R\"].rotation_euler",
+     "idx": 2,
+     "n": 25,
+     "frames": [
+      0.0,
+      5.0,
+      10.0,
+      11.0,
+      15.0,
+      20.0,
+      24.0,
+      25.0,
+      26.0,
+      29.0,
+      30.0,
+      35.0,
+      40.0,
+      45.0,
+      50.0,
+      55.0,
+      60.0,
+      65.0,
+      70.0,
+      75.0,
+      80.0,
+      85.0,
+      90.0,
+      95.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"Thumb_2_MCP.R\"].rotation_euler",
+     "idx": 0,
+     "n": 25,
+     "frames": [
+      0.0,
+      5.0,
+      10.0,
+      11.0,
+      15.0,
+      20.0,
+      24.0,
+      25.0,
+      26.0,
+      29.0,
+      30.0,
+      35.0,
+      40.0,
+      45.0,
+      50.0,
+      55.0,
+      60.0,
+      65.0,
+      70.0,
+      75.0,
+      80.0,
+      85.0,
+      90.0,
+      95.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"Thumb_2_MCP.R\"].rotation_euler",
+     "idx": 1,
+     "n": 25,
+     "frames": [
+      0.0,
+      5.0,
+      10.0,
+      11.0,
+      15.0,
+      20.0,
+      24.0,
+      25.0,
+      26.0,
+      29.0,
+      30.0,
+      35.0,
+      40.0,
+      45.0,
+      50.0,
+      55.0,
+      60.0,
+      65.0,
+      70.0,
+      75.0,
+      80.0,
+      85.0,
+      90.0,
+      95.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"Thumb_2_MCP.R\"].rotation_euler",
+     "idx": 2,
+     "n": 25,
+     "frames": [
+      0.0,
+      5.0,
+      10.0,
+      11.0,
+      15.0,
+      20.0,
+      24.0,
+      25.0,
+      26.0,
+      29.0,
+      30.0,
+      35.0,
+      40.0,
+      45.0,
+      50.0,
+      55.0,
+      60.0,
+      65.0,
+      70.0,
+      75.0,
+      80.0,
+      85.0,
+      90.0,
+      95.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"Thumb_3_IP.R\"].rotation_euler",
+     "idx": 0,
+     "n": 25,
+     "frames": [
+      0.0,
+      5.0,
+      10.0,
+      11.0,
+      15.0,
+      20.0,
+      24.0,
+      25.0,
+      26.0,
+      29.0,
+      30.0,
+      35.0,
+      40.0,
+      45.0,
+      50.0,
+      55.0,
+      60.0,
+      65.0,
+      70.0,
+      75.0,
+      80.0,
+      85.0,
+      90.0,
+      95.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"Thumb_3_IP.R\"].rotation_euler",
+     "idx": 1,
+     "n": 25,
+     "frames": [
+      0.0,
+      5.0,
+      10.0,
+      11.0,
+      15.0,
+      20.0,
+      24.0,
+      25.0,
+      26.0,
+      29.0,
+      30.0,
+      35.0,
+      40.0,
+      45.0,
+      50.0,
+      55.0,
+      60.0,
+      65.0,
+      70.0,
+      75.0,
+      80.0,
+      85.0,
+      90.0,
+      95.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    },
+    {
+     "path": "pose.bones[\"Thumb_3_IP.R\"].rotation_euler",
+     "idx": 2,
+     "n": 25,
+     "frames": [
+      0.0,
+      5.0,
+      10.0,
+      11.0,
+      15.0,
+      20.0,
+      24.0,
+      25.0,
+      26.0,
+      29.0,
+      30.0,
+      35.0,
+      40.0,
+      45.0,
+      50.0,
+      55.0,
+      60.0,
+      65.0,
+      70.0,
+      75.0,
+      80.0,
+      85.0,
+      90.0,
+      95.0,
+      100.0
+     ],
+     "interp": [
+      "LINEAR"
+     ],
+     "easing": [
+      "AUTO"
+     ],
+     "extrap": "CONSTANT",
+     "mods": []
+    }
+   ]
+  }
+ },
+ "markers": [
+  [
+   "P00_f455",
+   0
+  ],
+  [
+   "P01_f458",
+   3
+  ],
+  [
+   "P02_f460",
+   5
+  ],
+  [
+   "P03_f462",
+   7
+  ],
+  [
+   "P03b_mid",
+   8
+  ],
+  [
+   "P04_f463",
+   9
+  ],
+  [
+   "P05_f468",
+   10
+  ],
+  [
+   "P06_f469",
+   11
+  ],
+  [
+   "P06b_mid",
+   12
+  ],
+  [
+   "P07_f470",
+   13
+  ],
+  [
+   "P07b_mid",
+   14
+  ],
+  [
+   "P08_f471",
+   15
+  ],
+  [
+   "P08b_mid",
+   16
+  ],
+  [
+   "P09_f472",
+   17
+  ],
+  [
+   "P10_f476",
+   21
+  ],
+  [
+   "P11_f480",
+   24
+  ],
+  [
+   "P11b_mid",
+   25
+  ],
+  [
+   "P12_f483",
+   27
+  ],
+  [
+   "P12b_mid",
+   28
+  ],
+  [
+   "P13_f484",
+   29
+  ],
+  [
+   "P14_f485",
+   30
+  ],
+  [
+   "P15_f490",
+   35
+  ],
+  [
+   "P16_f494",
+   39
+  ],
+  [
+   "P17_f495",
+   40
+  ],
+  [
+   "P18_f496",
+   41
+  ],
+  [
+   "P19_f500",
+   45
+  ],
+  [
+   "P14b_mid",
+   32
+  ]
+ ],
+ "texts": [
+  "README_ArmRig",
+  "README_Combo3_KeyPoses_v02",
+  "README_Combo3_KeyPoses_v03_slashgrip",
+  "README_Combo3_KeyPoses_v04",
+  "README_Combo3_KeyPoses_v05",
+  "README_Combo3_KeyPoses_v06",
+  "README_Combo3_KeyPoses_v07",
+  "README_Combo3_KeyPoses_v08",
+  "README_Combo3_KeyPoses_v09",
+  "README_Combo3_KeyPoses_v10",
+  "README_Combo3_KeyPoses_v11",
+  "README_Combo3_KeyPoses_v12",
+  "README_Combo3_KeyPoses_v13"
+ ]
+}

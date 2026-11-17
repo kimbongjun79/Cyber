@@ -1,0 +1,254 @@
+{
+ "note": "Dagger_Throw_L key table v03 (joint keys). wrist = IK_Hand.L head (m, Blender world with FX at rest; camera 0,0,1.6 looking +Y); pole = IK_ElbowPole.L; joint = [forearm twist, wrist flex, wrist deviation] deg on MCH_WristAim.L (dev + tilts the dagger back = cocked, dev - tilts it forward = snap). Limits: flex -60..70, dev -35..20, twist -80..80. Sheath (not modelled): horizontal on the left hip, tip forward; the draw is a pull backwards that turns into the back-swing.",
+ "grab_frame": 1.643,
+ "release_frame": 6.9,
+ "end_frame": 21.0,
+ "speed_mps": 35.0,
+ "spin_rev_s": 2.5,
+ "interp": "BEZIER",
+ "keys": [
+  {
+   "f": 0.0,
+   "name": "대기 (화면 밖 왼쪽 아래): 손을 편 채 허리 칼집 손잡이 뒤 6 cm",
+   "wrist": [
+    -0.252,
+    0.002,
+    1.057
+   ],
+   "pole": [
+    -0.6,
+    -0.2,
+    0.9
+   ],
+   "joint": [
+    -70,
+    0,
+    -30
+   ]
+  },
+  {
+   "f": 1.643,
+   "name": "쥠: 손잡이를 감싸 쥠",
+   "wrist": [
+    -0.25,
+    0.06,
+    1.07
+   ],
+   "pole": [
+    -0.6,
+    -0.2,
+    0.9
+   ],
+   "joint": [
+    -70,
+    0,
+    -30
+   ]
+  },
+  {
+   "f": 3.614,
+   "name": "꺼냄: 뒤로 당겨 칼집에서 뽑음",
+   "wrist": [
+    -0.29,
+    -0.1,
+    1.1
+   ],
+   "pole": [
+    -0.6,
+    -0.3,
+    0.9
+   ],
+   "joint": [
+    -60,
+    0,
+    -10
+   ]
+  },
+  {
+   "f": 4.6,
+   "name": "예비 동작: 손목 젖힘(단검 끝이 뒤-위)",
+   "wrist": [
+    -0.34,
+    -0.04,
+    1.12
+   ],
+   "pole": [
+    -0.6,
+    -0.25,
+    0.95
+   ],
+   "joint": [
+    -45,
+    0,
+    10
+   ]
+  },
+  {
+   "f": 5.75,
+   "name": "투척 가속: 팔꿈치 펴며 앞으로",
+   "wrist": [
+    -0.27,
+    0.22,
+    1.25
+   ],
+   "pole": [
+    -0.55,
+    -0.05,
+    0.95
+   ],
+   "joint": [
+    -40,
+    0,
+    0
+   ]
+  },
+  {
+   "f": 6.9,
+   "name": "이탈: 손목 스냅 끝, 단검 손에서 떠남 (0.230 s)",
+   "wrist": [
+    -0.16,
+    0.4,
+    1.46
+   ],
+   "pole": [
+    -0.5,
+    0.1,
+    0.95
+   ],
+   "joint": [
+    -55,
+    0,
+    -35
+   ]
+  },
+  {
+   "f": 8.7,
+   "name": "팔로스루: 손 펴짐, 손목 굽힘",
+   "wrist": [
+    -0.11,
+    0.475,
+    1.38
+   ],
+   "pole": [
+    -0.5,
+    0.15,
+    0.95
+   ],
+   "joint": [
+    -35,
+    20,
+    -30
+   ]
+  },
+  {
+   "f": 10.7,
+   "name": "팔로스루 끝",
+   "wrist": [
+    -0.13,
+    0.43,
+    1.34
+   ],
+   "pole": [
+    -0.5,
+    0.1,
+    0.9
+   ],
+   "joint": [
+    -20,
+    20,
+    -20
+   ]
+  },
+  {
+   "f": 14.7,
+   "name": "복귀: 왼쪽 아래 화면 밖으로",
+   "wrist": [
+    -0.23,
+    0.27,
+    1.12
+   ],
+   "pole": [
+    -0.55,
+    0.0,
+    0.9
+   ],
+   "joint": [
+    -30,
+    15,
+    -10
+   ]
+  },
+  {
+   "f": 18.0,
+   "name": "오른팔 복귀 중 (대기 자세로)",
+   "wrist": [
+    -0.25,
+    0.09,
+    1.03
+   ],
+   "pole": [
+    -0.6,
+    -0.2,
+    0.9
+   ],
+   "joint": [
+    -70,
+    0,
+    -30
+   ]
+  },
+  {
+   "f": 21.0,
+   "name": "대기 복귀",
+   "wrist": [
+    -0.25,
+    0.09,
+    1.03
+   ],
+   "pole": [
+    -0.6,
+    -0.2,
+    0.9
+   ],
+   "joint": [
+    -70,
+    0,
+    -30
+   ]
+  }
+ ],
+ "grip": [
+  [
+   0.0,
+   0.0
+  ],
+  [
+   0.986,
+   0.0
+  ],
+  [
+   1.643,
+   1.0
+  ],
+  [
+   6.9,
+   1.0
+  ],
+  [
+   8.1,
+   0.15
+  ],
+  [
+   21.0,
+   0.0
+  ]
+ ],
+ "grip_offset_mm": [
+  -4.0,
+  0.0,
+  -6.0
+ ],
+ "note_grip": "grip_offset_mm: dagger moved in the fist (dagger axes X blade-flat normal, Y blade, Z finger-groove axis) after the fit search tools/dg_grip_fit.py (evidence/grip_fit_*.json)",
+ "note_limits": "Joint envelope kept inside what the approved right-arm motions (v08b, 16 actions) already exercise, mirrored: elbow flex <= 115.6 deg, wrist flex -56.9..23.6, deviation -35..18.6 (mirrored), twist -79..79.",
+ "note_v02": "v02 (user confirm 2026-11-17): release moved 0.140 s -> 0.230 s (f6.9). Keys up to the release scaled x1.6429, keys after shifted +2.7 frames, last key at f21 (0.70 s)."
+}

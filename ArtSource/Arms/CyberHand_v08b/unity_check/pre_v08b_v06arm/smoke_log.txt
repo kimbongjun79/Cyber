@@ -1,0 +1,121 @@
+Factory_Map player smoke 2026-11-17 21:21:48, right arm Arm_Right (avatar CyberArm_v06Avatar, controller CyberArm_Viewmodel)
+[2.512] [rest] ---- rest
+[2.512] [rest] PASS rest pose = Katana_Attack3 last frame Katana_Attack3@f45.0
+[2.512] [rest] capture 01_rest.png arm Katana_Attack3@f45.0 screen 1920x1080
+[2.812] [rest] LMB down
+[2.888] [combo_full] ---- combo_full
+[2.941] [combo_full] LMB down (queue hit 2) at Katana_Attack3@f3.2
+[3.068] [combo_full] PASS hit 1 plays Attack3 segment Katana_Attack3@f7.0 combo 1
+[3.068] [combo_full] capture 02_hit1.png arm Katana_Attack3@f7.0 screen 1920x1080
+[3.086] [combo_full] hit test resolved (scheduled t=3.077), arm Katana_Attack3@f7.5
+[3.259] [combo_full] LMB down (queue hit 3) at Katana_Attack3@f12.7
+[3.351] [combo_full] PASS hit 2 continues the same take Katana_Attack3@f15.5 combo 2
+[3.458] [combo_full] hit test resolved (scheduled t=3.445), arm Katana_Attack3@f18.7
+[3.793] [combo_full] PASS hit 3 segment Katana_Attack3@f28.8
+[3.793] [combo_full] capture 03_hit3.png arm Katana_Attack3@f28.8 screen 1920x1080
+[3.996] [combo_full] hit test resolved (scheduled t=3.831), arm Katana_Attack3@f34.8
+[4.795] [combo_full] PASS after hit 3: rest pose, combo 0 Katana_Attack3@f45.0
+[5.209] [combo_full] LMB down
+[5.285] [stop_after_1] ---- stop_after_1
+[5.481] [stop_after_1] hit test resolved (scheduled t=5.470), arm Katana_Attack3@f7.6
+[5.746] [stop_after_1] PASS stop after hit 1 -> Katana_Recover_After1 Katana_Recover_After1@f6.2
+[6.364] [stop_after_1] PASS back at rest Katana_Attack3@f45.0
+[6.770] [stop_after_1] LMB down
+[6.842] [stop_after_2] ---- stop_after_2
+[7.010] [stop_after_2] LMB down
+[7.048] [stop_after_2] hit test resolved (scheduled t=7.030), arm Katana_Attack3@f7.8
+[7.409] [stop_after_2] hit test resolved (scheduled t=7.398), arm Katana_Attack3@f18.6
+[7.670] [stop_after_2] PASS stop after hit 2 -> Katana_Recover_After2 Katana_Recover_After2@f7.3
+[8.275] [stop_after_2] PASS back at rest Katana_Attack3@f45.0
+[8.692] [stop_after_2] LMB down
+[8.768] [late_continue] ---- late_continue
+[8.962] [late_continue] hit test resolved (scheduled t=8.953), arm Katana_Attack3@f7.5
+[9.114] [late_continue] LMB down
+[9.322] [late_continue] hit test resolved (scheduled t=9.321), arm Katana_Attack3@f18.3
+[9.322] [late_continue] PASS request during Recover_After1 hold continues to hit 2 Katana_Attack3@f18.3
+[11.234] [late_continue] LMB down
+[11.309] [early_request] ---- early_request
+[11.344] [early_request] LMB down
+[11.513] [early_request] hit test resolved (scheduled t=11.496), arm Katana_Attack3@f7.8
+[11.858] [early_request] PASS press at hit-1 start still continues to hit 2 Katana_Attack3@f18.1
+[11.877] [early_request] hit test resolved (scheduled t=11.863), arm Katana_Attack3@f18.7
+[13.796] [guard] ---- guard
+[13.956] [guard] PASS GuardEnter Katana_GuardEnter@f2.7
+[14.459] [guard] PASS GuardHold loop Katana_GuardHold@f6.2
+[14.459] [guard] capture 04_guard.png arm Katana_GuardHold@f6.2 screen 1920x1080
+[14.838] [guard] PASS front hit blocked -> GuardHit hp 3, Katana_GuardHit
+[14.998] [guard] PASS GuardHit plays Katana_GuardHit@f4.4
+[15.649] [guard] PASS heavy (damage 2) blocked -> GuardHitHeavy hp 3, Katana_GuardHitHeavy
+[15.856] [guard] PASS GuardHitHeavy plays Katana_GuardHitHeavy@f5.8
+[16.772] [guard] PASS left 40 deg blocked -> GuardHitLeft hp 3, Katana_GuardHitLeft
+[16.925] [guard] PASS GuardHitLeft plays Katana_GuardHitLeft@f2.4
+[17.627] [guard] PASS hit from behind not blocked (-1 hp) hp 3 -> 2
+[18.467] [guard] PASS back to GuardHold Katana_GuardHold@f5.7
+[18.790] [guard] PASS GuardExit on release Katana_GuardExit@f4.4
+[19.431] [guard] PASS rest after GuardExit Katana_Attack3@f45.0
+[19.766] [guard_slam] ---- guard_slam
+[20.370] [guard_slam] LMB down
+[20.597] [guard_slam] PASS GuardSlam from guard Katana_GuardSlam@f5.4
+[20.597] [guard_slam] capture 05_guard_slam.png arm Katana_GuardSlam@f5.4 screen 1920x1080
+[20.944] [guard_slam] hit test resolved (scheduled t=20.684), arm Katana_GuardSlam@f15.8
+[21.763] [guard_slam] PASS rest after slam (guard released) Katana_Attack3@f45.0
+[22.093] [dash] ---- dash
+[22.093] [dash] teleport (0.00, 0.05, 3.90) yaw 0
+[22.649] [dash] dash: 0.165 s (frame-sampled), 8.836 m
+[22.649] [dash] PASS Katana_Dash_In / Loop on dash Katana_Dash_In@f8.9
+[23.564] [dash] PASS plain dash: In -> one Loop cycle -> Out -> rest Katana_Attack3@f45.0
+[23.899] [dash] teleport (0.00, 0.05, 3.90) yaw 0
+[24.603] [dash] dash: 0.177 s (frame-sampled), 6.901 m
+[24.826] [dash] PASS sprinting after dash keeps Katana_Dash_Loop Katana_Dash_Loop@f6.9
+[24.826] [dash] capture 06_dash.png arm Katana_Dash_Loop@f6.9 screen 1920x1080
+[25.516] [dash] PASS Katana_Dash_Out after sprint stops Katana_Dash_Out@f6.5
+[26.017] [dash] PASS rest after dash Katana_Attack3@f45.0
+[26.331] [jump] ---- jump
+[26.331] [jump] teleport (0.00, 0.05, 3.90) yaw 0
+[26.905] [jump] PASS Katana_JumpStart Katana_JumpStart@f1.3
+[27.316] [jump] PASS Katana_JumpAir while airborne Katana_JumpAir@f4.1
+[27.676] [jump] PASS Katana_JumpLand on landing Katana_JumpLand@f1.9
+[27.676] [jump] single jump apex 1.698 m
+[28.782] [jump] PASS double jump replays JumpStart Katana_JumpStart@f0.0
+[30.015] [jump] double jump apex 3.088 m (2nd press 0.35 s after the first)
+[30.336] [speed_run] ---- speed_run
+[30.336] [speed_run] teleport (0.00, 0.05, 3.90) yaw 0
+[31.346] [speed_run] run speed 7.500 m/s
+[31.820] [speed_sprint] ---- speed_sprint
+[31.820] [speed_sprint] teleport (0.00, 0.05, 3.90) yaw 0
+[32.821] [speed_sprint] sprint speed 11.000 m/s
+[33.276] [speed_walk] ---- speed_walk
+[33.276] [speed_walk] teleport (0.00, 0.05, 3.90) yaw 0
+[34.396] [speed_walk] walk speed 3.200 m/s (walking True)
+[34.813] [dash_distance] ---- dash_distance
+[34.813] [dash_distance] teleport (0.00, 0.05, 3.90) yaw 0
+[35.378] [dash_distance] dash: 0.190 s (frame-sampled), 9.712 m
+[36.154] [wall_run] ---- wall_run
+[36.154] [wall_run] teleport (12.20, 0.05, 10.00) yaw 0
+[36.964] [wall_run] wall run start, hspeed 11.000, vy 3.500
+[37.425] [wall_run] PASS wall run entered start t=36.964 roll cam
+[38.423] [wall_run] wall run end after 1.459 s
+[39.229] [wall_run] wall run apex above floor 1.412 m
+[39.844] [knife] ---- knife
+[39.844] [knife] teleport (0.00, 0.05, 3.90) yaw 0
+[40.278] [knife] PASS left arm shown for throw, knives 3->2 left True knives 2
+[41.085] [knife] PASS left arm hidden after throw 
+[41.395] [kill_light] ---- kill_light
+[41.395] [kill_light] teleport (0.66, 0.05, 22.01) yaw 10
+[41.799] [kill_light] LMB down
+[42.077] [kill_light] hit test resolved (scheduled t=42.068), arm Katana_Attack3@f7.5
+[42.532] [kill_light] PASS A1 killed by light hit 1 at 2.2 m hp 0
+[43.734] [kill_slam] ---- kill_slam
+[43.734] [kill_slam] teleport (-5.85, 0.05, 54.20) yaw 5.008956E-06
+[44.245] [kill_slam] LMB down
+[44.581] [kill_slam] hit test resolved (scheduled t=44.527), arm Katana_GuardSlam@f9.6
+[44.946] [kill_slam] PASS B1 killed by guard slam at 3.0 m hp -2
+[45.951] [kill_knife] ---- kill_knife
+[45.951] [kill_knife] teleport (2.77, 0.05, 61.74) yaw 20.00001
+[47.270] [kill_knife] PASS B2 killed by knife at 9 m hp 0
+[47.612] [guard_real_shots] ---- guard_real_shots
+[47.612] [guard_real_shots] teleport (0.00, 0.05, 18.27) yaw 10
+[53.118] [guard_real_shots] PASS guarding facing A1 for 5.5 s: no damage hp 3, last reaction Katana_GuardHit
+[53.131] [guard_real_shots] teleport (0.00, 0.05, 18.27) yaw 100
+[53.131] [guard_real_shots] turned 90 deg away while guarding
+[56.658] [guard_real_shots] PASS shot from the side (90 deg) not blocked hp 1

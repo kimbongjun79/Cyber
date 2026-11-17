@@ -1,0 +1,236 @@
+{
+ "note": "URP Lit: Base Map colour = base_color_linear (linear; Unity colour pickers are sRGB - convert, or set via script in linear), Metallic / Smoothness = values below (smoothness = 1 - roughness; source alpha of the metallic map if a texture is given), Normal Map = normal_texture (OpenGL +Y, import as Normal map), Emission = HDR colour x strength.  Glow strength follows fx/<action>_CyberFX.csv emission_strength (= CF_GlowBase*1.5 + CF_Glow*6, the driver of the Blender file); Blender strength 1 ~ Unity intensity 0 EV (tune by eye, not checked in Unity).  Chrome needs a reflection probe.",
+ "materials": {
+  "M_CA6_SatinLight": {
+   "used_by": [
+    "CA6_Elbow",
+    "CA6_Fingers",
+    "CA6_Forearm",
+    "CA6_Hand",
+    "CA6_UpperArm",
+    "CA6_Wrist"
+   ],
+   "base_color_linear": [
+    0.13,
+    0.13,
+    0.1351
+   ],
+   "base_color_texture": null,
+   "metallic": 1.0,
+   "metallic_roughness_texture": null,
+   "roughness": 0.35,
+   "smoothness": 0.65,
+   "normal_texture": "CA6_Normal_4096",
+   "emission_color_linear": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emission_strength_blender": 0.0,
+   "emission_texture": null,
+   "emission_driver": []
+  },
+  "M_CA6_Gunmetal": {
+   "used_by": [
+    "CA6_Elbow",
+    "CA6_Fingers",
+    "CA6_Forearm",
+    "CA6_Hand",
+    "CA6_UpperArm",
+    "CA6_Wrist"
+   ],
+   "base_color_linear": [
+    0.05,
+    0.0517,
+    0.0558
+   ],
+   "base_color_texture": null,
+   "metallic": 1.0,
+   "metallic_roughness_texture": null,
+   "roughness": 0.28,
+   "smoothness": 0.72,
+   "normal_texture": "CA6_Normal_4096",
+   "emission_color_linear": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emission_strength_blender": 0.0,
+   "emission_texture": null,
+   "emission_driver": []
+  },
+  "M_CA6_CoreBlack": {
+   "used_by": [
+    "CA6_Elbow",
+    "CA6_Fingers",
+    "CA6_Forearm",
+    "CA6_Hand",
+    "CA6_UpperArm",
+    "CA6_Wrist"
+   ],
+   "base_color_linear": [
+    0.018,
+    0.018,
+    0.0196
+   ],
+   "base_color_texture": null,
+   "metallic": 1.0,
+   "metallic_roughness_texture": null,
+   "roughness": 0.52,
+   "smoothness": 0.48,
+   "normal_texture": "CA6_Normal_4096",
+   "emission_color_linear": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emission_strength_blender": 0.0,
+   "emission_texture": null,
+   "emission_driver": []
+  },
+  "M_CA6_Teal": {
+   "used_by": [
+    "CA6_Elbow",
+    "CA6_Fingers",
+    "CA6_Forearm",
+    "CA6_Hand",
+    "CA6_UpperArm",
+    "CA6_Wrist"
+   ],
+   "base_color_linear": [
+    0.02,
+    0.35,
+    0.33
+   ],
+   "base_color_texture": null,
+   "metallic": 0.0,
+   "metallic_roughness_texture": null,
+   "roughness": 0.25,
+   "smoothness": 0.75,
+   "normal_texture": "CA6_Normal_4096",
+   "emission_color_linear": [
+    0.05,
+    0.95,
+    0.85
+   ],
+   "emission_strength_blender": 1.5,
+   "emission_texture": null,
+   "emission_driver": [
+    "b*1.5 + g*6.0"
+   ]
+  },
+  "M_CA6_Cavity": {
+   "used_by": [
+    "CA6_Elbow",
+    "CA6_Fingers",
+    "CA6_Forearm",
+    "CA6_Hand",
+    "CA6_UpperArm",
+    "CA6_Wrist"
+   ],
+   "base_color_linear": [
+    0.008,
+    0.0082,
+    0.009
+   ],
+   "base_color_texture": null,
+   "metallic": 1.0,
+   "metallic_roughness_texture": null,
+   "roughness": 0.62,
+   "smoothness": 0.38,
+   "normal_texture": "CA6_Normal_4096",
+   "emission_color_linear": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emission_strength_blender": 0.0,
+   "emission_texture": null,
+   "emission_driver": []
+  },
+  "M_CA6_EdgeLight": {
+   "used_by": [
+    "CA6_Elbow",
+    "CA6_Fingers",
+    "CA6_Forearm",
+    "CA6_Hand",
+    "CA6_UpperArm",
+    "CA6_Wrist"
+   ],
+   "base_color_linear": [
+    0.3,
+    0.3,
+    0.31
+   ],
+   "base_color_texture": null,
+   "metallic": 1.0,
+   "metallic_roughness_texture": null,
+   "roughness": 0.3,
+   "smoothness": 0.7,
+   "normal_texture": "CA6_Normal_4096",
+   "emission_color_linear": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emission_strength_blender": 0.0,
+   "emission_texture": null,
+   "emission_driver": []
+  },
+  "M_CA6_BrightMetal": {
+   "used_by": [
+    "CA6_Elbow",
+    "CA6_Fingers",
+    "CA6_Forearm",
+    "CA6_Hand",
+    "CA6_UpperArm",
+    "CA6_Wrist"
+   ],
+   "base_color_linear": [
+    0.55,
+    0.55,
+    0.56
+   ],
+   "base_color_texture": null,
+   "metallic": 1.0,
+   "metallic_roughness_texture": null,
+   "roughness": 0.22,
+   "smoothness": 0.78,
+   "normal_texture": "CA6_Normal_4096",
+   "emission_color_linear": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emission_strength_blender": 0.0,
+   "emission_texture": null,
+   "emission_driver": []
+  },
+  "M_Katana_Cyber_v01_CA": {
+   "used_by": [
+    "Katana_Cyber_v01"
+   ],
+   "base_color_linear": [
+    0.8,
+    0.8,
+    0.8
+   ],
+   "base_color_texture": "Katana_Cyber_v01_BaseColor_4K",
+   "metallic": 0.0,
+   "metallic_roughness_texture": "Katana_Cyber_v01_ORM_4K",
+   "roughness": 0.5,
+   "smoothness": 0.5,
+   "normal_texture": "Katana_Cyber_v01_Normal_4K",
+   "emission_color_linear": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emission_strength_blender": 0.0,
+   "emission_texture": null,
+   "emission_driver": [
+    "base*1.5 + g*6.0"
+   ]
+  }
+ }
+}

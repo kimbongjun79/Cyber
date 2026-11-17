@@ -1,0 +1,666 @@
+using System;
+using System.Collections.Generic;
+using System.Globalization;
+using System.IO;
+using System.Linq;
+using System.Reflection;
+using System.Text;
+using CyberTutorial;
+using UnityEditor;
+using UnityEngine;
+using UnityEngine.InputSystem;
+using UnityEngine.InputSystem.LowLevel;
+using UnityEngine.SceneManagement;
+
+namespace PlayerSmokeTemp
+{
+    /// <summary>
+    /// Temporary Play smoke for the Factory_Map player (deleted after the check): virtual keyboard + mouse drive the katana combo,
+    /// guard, slam, dash, jumps, knife and movement; a per-frame CSV and a step log are written to the output folder.
+    /// </summary>
+    [InitializeOnLoad]
+    public static class FactoryPlayerSmoke
+    {
+        private const string Flag = "FactoryPlayerSmoke.Run";
+        private const string OutKey = "FactoryPlayerSmoke.Out";
+        private const string ScenePath = "Assets/Scenes/Factory_Map.unity";
+
+        private static List<(float wait, string name, Action action)> steps;
+        private static int stepIndex;
+        private static double stepTime;
+        private static string output;
+        private static StringBuilder log;
+        private static StringBuilder csv;
+        private static string section = "start";
+        private static Keyboard keyboard;
+        private static Mouse mouse;
+        private static Key[] keys = Array.Empty<Key>();
+        private static bool lmb, rmb;
+        private static readonly List<InputDevice> disabled = new();
+        private static bool runInBackground, asyncShaders;
+        private static InputSettings.BackgroundBehavior backgroundBehavior;
+        private static InputSettings.EditorInputBehaviorInPlayMode editorBehavior;
+
+        private static PlayerMotor motor;
+        private static PlayerWeapons weapons;
+        private static PlayerHealth health;
+        private static Animator arm;
+        private static CyberArm.DaggerThrowArm leftArm;
+        private static Dictionary<int, string> stateNames;
+        private static FieldInfo hitPendingField, hitAtField;
+        private static bool lastHitPending;
+        private static float hitScheduledAt;
+        private static Transform spawn;
+        private static EnemyShooter[] enemies;
+        private static float sectionStartY;
+        private static float maxY;
+        private static Vector3 markPos, prevPos;
+        private static float markTime;
+        private static float dashStart = -1f, dashEnd = -1f;
+        private static float wallRunStart = -1f, wallRunEnd = -1f;
+        private static readonly CultureInfo Inv = CultureInfo.InvariantCulture;
+
+        static FactoryPlayerSmoke()
+        {
+            EditorApplication.playModeStateChanged += state =>
+            {
+                if (state == PlayModeStateChange.EnteredPlayMode && SessionState.GetBool(Flag, false)) Begin();
+                if (state == PlayModeStateChange.ExitingPlayMode) Stop();
+            };
+        }
+
+        /// <summary>Starts the smoke; <paramref name="outDir"/> is an absolute folder for the CSV, log and captures.</summary>
+        public static string Run(string outDir, string mode = "player")
+        {
+            if (EditorApplication.isPlaying) return "already playing";
+            if (SceneManager.GetActiveScene().path != ScenePath) return "open " + ScenePath;
+            if (SceneManager.GetActiveScene().isDirty) return "scene dirty";
+            Directory.CreateDirectory(outDir);
+            SessionState.SetString(OutKey, outDir);
+            SessionState.SetString(OutKey + ".mode", mode);
+            SessionState.SetBool(Flag, true);
+            EditorApplication.ExecuteMenuItem("Window/General/Game");
+            EditorApplication.isPlaying = true;
+            return "started";
+        }
+
+        // ------------------------------------------------------------------ helpers
+        private static float T => Time.time;
+        private static string F(float v, string fmt = "F3") => v.ToString(fmt, Inv);
+        private static void Log(string line) => log.AppendLine($"[{F(T)}] [{section}] {line}");
+        private static void Sec(string name) { section = name; Log("---- " + name); }
+
+        private static string ArmState(Animator a, out float frame)
+        {
+            var s = a.GetCurrentAnimatorStateInfo(0);
+            var clips = a.GetCurrentAnimatorClipInfo(0);
+            float len = clips.Length > 0 ? clips[0].clip.length : 0f;
+            float n = clips.Length > 0 && clips[0].clip.isLooping ? s.normalizedTime - Mathf.Floor(s.normalizedTime) : Mathf.Clamp01(s.normalizedTime);
+            frame = n * len * 30f;
+            return stateNames.TryGetValue(s.shortNameHash, out var name) ? name : s.shortNameHash.ToString();
+        }
+
+        private static string Arm() { var n = ArmState(arm, out float f); return $"{n}@f{F(f, "F1")}{(arm.IsInTransition(0) ? "(fading)" : "")}"; }
+
+        private static void Capture(string name)
+        {
+            string path = Path.Combine(output, name + ".png");
+            ScreenCapture.CaptureScreenshot(path);
+            Log($"capture {name}.png arm {Arm()} screen {Screen.width}x{Screen.height}");
+        }
+
+        private static void Check(string what, bool ok, string detail = "") => Log($"{(ok ? "PASS" : "FAIL")} {what} {detail}");
+
+        private static void Place(Vector3 pos, float yaw)
+        {
+            spawn.SetPositionAndRotation(pos, Quaternion.Euler(0f, yaw, 0f));
+            motor.Teleport(spawn);
+            Log($"teleport {pos} yaw {yaw}");
+        }
+
+        /// <summary>Spawn point <paramref name="distance"/> m in front of an enemy, facing it (rotated by <paramref name="yawOffset"/>).</summary>
+        private static void PlaceBefore(EnemyShooter e, float distance, float yawOffset = 0f)
+        {
+            Vector3 f = e.transform.forward; f.y = 0f; f.Normalize();
+            Vector3 pos = e.transform.position + f * distance;
+            pos.y = e.transform.position.y + 0.05f;
+            float yaw = Quaternion.LookRotation(-f).eulerAngles.y + yawOffset;
+            Place(pos, yaw);
+        }
+
+        private static EnemyShooter Enemy(string name) => enemies.First(e => e.name == name);
+        private static void EnemiesActive(params string[] names) { foreach (var e in enemies) e.enabled = names.Contains(e.name); }
+        private static int EnemyHealth(EnemyShooter e) => (int)typeof(EnemyShooter).GetField("health", BindingFlags.NonPublic | BindingFlags.Instance).GetValue(e);
+
+        private static float HSpeed() { var v = motor.Velocity; return new Vector2(v.x, v.z).magnitude; }
+
+        // ------------------------------------------------------------------ run
+        private static void Begin()
+        {
+            SessionState.SetBool(Flag, false);
+            output = SessionState.GetString(OutKey, "");
+            runInBackground = Application.runInBackground;
+            asyncShaders = ShaderUtil.allowAsyncCompilation;
+            ShaderUtil.allowAsyncCompilation = false;
+            Application.runInBackground = true;
+            backgroundBehavior = InputSystem.settings.backgroundBehavior;
+            editorBehavior = InputSystem.settings.editorInputBehaviorInPlayMode;
+            InputSystem.settings.backgroundBehavior = InputSettings.BackgroundBehavior.IgnoreFocus;
+            InputSystem.settings.editorInputBehaviorInPlayMode = InputSettings.EditorInputBehaviorInPlayMode.AllDeviceInputAlwaysGoesToGameView;
+            keyboard = InputSystem.AddDevice<Keyboard>("SmokeKeyboard");
+            mouse = InputSystem.AddDevice<Mouse>("SmokeMouse");
+            disabled.Clear();
+            foreach (var d in InputSystem.devices.ToArray())
+                if (d != keyboard && d != mouse && d.enabled && (d is Keyboard || d is Mouse || d is Gamepad || d is UnityEngine.InputSystem.Pointer))
+                {
+                    disabled.Add(d);
+                    InputSystem.DisableDevice(d);
+                }
+            keyboard.MakeCurrent();
+            mouse.MakeCurrent();
+
+            motor = UnityEngine.Object.FindFirstObjectByType<PlayerMotor>();
+            weapons = motor.GetComponent<PlayerWeapons>();
+            health = motor.GetComponent<PlayerHealth>();
+            var vm = motor.GetComponent<PlayerViewmodel>();
+            var vso = new SerializedObject(vm);
+            arm = (Animator)vso.FindProperty("rightArm").objectReferenceValue;
+            leftArm = (CyberArm.DaggerThrowArm)vso.FindProperty("leftArm").objectReferenceValue;
+            stateNames = arm.runtimeAnimatorController.animationClips.Select(c => c.name).Distinct().ToDictionary(Animator.StringToHash, n => n);
+            hitPendingField = typeof(PlayerWeapons).GetField("hitPending", BindingFlags.NonPublic | BindingFlags.Instance);
+            hitAtField = typeof(PlayerWeapons).GetField("hitAt", BindingFlags.NonPublic | BindingFlags.Instance);
+            enemies = UnityEngine.Object.FindObjectsByType<EnemyShooter>(FindObjectsSortMode.None);
+            spawn = new GameObject("SmokeSpawn").transform;
+            EnemiesActive();
+
+            log = new StringBuilder($"Factory_Map player smoke {DateTime.Now:yyyy-MM-dd HH:mm:ss}, right arm {arm.name} (avatar {arm.avatar?.name}, controller {arm.runtimeAnimatorController.name})\n");
+            csv = new StringBuilder("t,section,arm_state,arm_frame,fading,combo,guard,last_reaction,health,knives,left_arm,x,y,z,hspeed,vy,grounded,dashing,wallrun,hit_resolved\n");
+            section = "start";
+            if (SessionState.GetString(OutKey + ".mode", "player") == "throw") BuildThrowSteps(); else BuildSteps();
+            stepIndex = 0;
+            stepTime = Time.time;
+            EditorApplication.update += Drive;
+            InputSystem.onBeforeUpdate += Feed;
+        }
+
+        private static void Feed()
+        {
+            if (keyboard == null || InputState.currentUpdateType != InputUpdateType.Dynamic) return;
+            InputSystem.QueueStateEvent(keyboard, new KeyboardState(keys));
+            var ms = new MouseState();
+            if (lmb) ms = ms.WithButton(MouseButton.Left);
+            if (rmb) ms = ms.WithButton(MouseButton.Right);
+            InputSystem.QueueStateEvent(mouse, ms);
+        }
+
+        private static void Keys(params Key[] k) => keys = k;
+
+        private static void Drive()
+        {
+            if (!EditorApplication.isPlaying || steps == null) return;
+            Sample();
+            if (stepIndex >= steps.Count) return;
+            if (Time.time - stepTime < steps[stepIndex].wait) return;
+            var step = steps[stepIndex];
+            stepIndex++;
+            stepTime = Time.time;
+            try { step.action(); }
+            catch (Exception e)
+            {
+                log.AppendLine("EXCEPTION in " + step.name + ": " + e);
+                Finish();
+            }
+        }
+
+        private static void Sample()
+        {
+            if (motor == null) return;
+            bool pending = (bool)hitPendingField.GetValue(weapons);
+            string resolved = "";
+            if (pending && !lastHitPending) hitScheduledAt = (float)hitAtField.GetValue(weapons);
+            if (!pending && lastHitPending)
+            {
+                ArmState(arm, out float frame);
+                resolved = $"hit@{Arm()}";
+                Log($"hit test resolved (scheduled t={F(hitScheduledAt)}), arm {Arm()}");
+            }
+            lastHitPending = pending;
+            if (leftArm != null && leftArm.IsThrowing && leftArm.Dagger.gameObject.activeInHierarchy)
+            {
+                prevHandPos = leftArm.Dagger.position;
+                prevHandRot = leftArm.Dagger.rotation;
+            }
+            var p = motor.transform.position;
+            maxY = Mathf.Max(maxY, p.y);
+            if (motor.IsDashing && dashStart < 0f) { dashStart = T; markPos = prevPos; }
+            if (!motor.IsDashing && dashStart >= 0f && dashEnd < 0f)
+            {
+                dashEnd = T;
+                // The last frame already moved at sprint speed after the dash ended.
+                float d = Vector3.Distance(new Vector3(p.x, 0, p.z), new Vector3(markPos.x, 0, markPos.z)) - HSpeed() * Time.deltaTime;
+                Log($"dash: {F(dashEnd - dashStart)} s (frame-sampled), {F(d)} m");
+            }
+            prevPos = p;
+            if (motor.IsWallRunning && wallRunStart < 0f) { wallRunStart = T; Log($"wall run start, hspeed {F(HSpeed())}, vy {F(motor.Velocity.y)}"); }
+            if (!motor.IsWallRunning && wallRunStart >= 0f && wallRunEnd < 0f) { wallRunEnd = T; Log($"wall run end after {F(wallRunEnd - wallRunStart)} s"); }
+            string st = ArmState(arm, out float f);
+            var v = motor.Velocity;
+            csv.AppendLine(string.Join(",", F(T), section, st, F(f, "F2"), arm.IsInTransition(0) ? 1 : 0, weapons.ComboStep, weapons.IsGuarding ? 1 : 0,
+                weapons.LastGuardReaction ?? "", health.Current, weapons.Knives, leftArm.gameObject.activeSelf ? 1 : 0,
+                F(p.x), F(p.y), F(p.z), F(HSpeed()), F(v.y), motor.IsGrounded ? 1 : 0, motor.IsDashing ? 1 : 0, motor.IsWallRunning ? 1 : 0, resolved));
+        }
+
+        private static void Finish()
+        {
+            File.WriteAllText(Path.Combine(output, "smoke_log.txt"), log.ToString());
+            File.WriteAllText(Path.Combine(output, "smoke_frames.csv"), csv.ToString());
+            EditorApplication.isPlaying = false;
+        }
+
+        private static void Stop()
+        {
+            if (steps == null) return;
+            EditorApplication.update -= Drive;
+            InputSystem.onBeforeUpdate -= Feed;
+            steps = null;
+            keys = Array.Empty<Key>();
+            lmb = rmb = false;
+            if (keyboard != null) InputSystem.RemoveDevice(keyboard);
+            if (mouse != null) InputSystem.RemoveDevice(mouse);
+            keyboard = null;
+            mouse = null;
+            foreach (var d in disabled) if (d.added) InputSystem.EnableDevice(d);
+            disabled.Clear();
+            Application.runInBackground = runInBackground;
+            ShaderUtil.allowAsyncCompilation = asyncShaders;
+            InputSystem.settings.backgroundBehavior = backgroundBehavior;
+            InputSystem.settings.editorInputBehaviorInPlayMode = editorBehavior;
+        }
+
+        private static void S(float wait, string name, Action a) => steps.Add((wait, name, a));
+
+        /// <summary>Step that waits (re-checking every frame) until <paramref name="cond"/> holds, then runs <paramref name="a"/>.</summary>
+        private static void Until(string name, Func<bool> cond, Action a) => S(0f, name, () => { if (cond()) a(); else stepIndex--; });
+
+        private static bool AtFrame(string state, float frame) => ArmState(arm, out float f) == state && f >= frame && !arm.IsInTransition(0);
+
+        /// <summary>Click Attack (left button) for one input frame.</summary>
+        private static void Click(float wait, string name)
+        {
+            S(wait, name, () => { lmb = true; Log("LMB down"); });
+            S(0.05f, name + " up", () => lmb = false);
+        }
+
+        private static void BuildSteps()
+        {
+            steps = new List<(float, string, Action)>();
+            Vector3 dock = new Vector3(0f, 0.05f, 3.9f);
+
+            // 1. Rest pose
+            S(2.5f, "rest", () =>
+            {
+                Sec("rest");
+                Check("rest pose = Katana_Attack3 last frame", ArmState(arm, out float f) == "Katana_Attack3" && f >= 44.5f, Arm());
+                Capture("01_rest");
+            });
+
+            // 2. Full combo 1 -> 2 -> 3
+            Click(0.3f, "combo1");
+            S(0f, "combo sec", () => Sec("combo_full"));
+            // Gated on the arm frame: captures stall a frame, so fixed waits drift.
+            Until("combo2", () => AtFrame("Katana_Attack3", 3f), () => { lmb = true; Log("LMB down (queue hit 2) at " + Arm()); });
+            S(0.05f, "combo2 up", () => lmb = false);
+            Until("cap1", () => AtFrame("Katana_Attack3", 6.5f), () =>
+            {
+                Check("hit 1 plays Attack3 segment", weapons.ComboStep == 1, Arm() + " combo " + weapons.ComboStep);
+                Capture("02_hit1");
+            });
+            Until("combo3", () => AtFrame("Katana_Attack3", 12f), () => { lmb = true; Log("LMB down (queue hit 3) at " + Arm()); });
+            S(0.05f, "combo3 up", () => lmb = false);
+            Until("c2 state", () => AtFrame("Katana_Attack3", 15f), () => Check("hit 2 continues the same take", weapons.ComboStep == 2, Arm() + " combo " + weapons.ComboStep));
+            Until("cap3", () => AtFrame("Katana_Attack3", 28.5f), () => { Check("hit 3 segment", weapons.ComboStep == 3, Arm()); Capture("03_hit3"); });
+            S(1.0f, "combo end", () => Check("after hit 3: rest pose, combo 0", weapons.ComboStep == 0 && ArmState(arm, out float f) == "Katana_Attack3" && f >= 44.5f, Arm()));
+
+            // 3. Stop after hit 1 -> Recover_After1
+            Click(0.4f, "stop1");
+            S(0f, "stop1 sec", () => Sec("stop_after_1"));
+            S(0.45f, "stop1 check", () => Check("stop after hit 1 -> Katana_Recover_After1", Arm().StartsWith("Katana_Recover_After1"), Arm()));
+            S(0.6f, "stop1 end", () => Check("back at rest", ArmState(arm, out float f) == "Katana_Attack3" && f >= 44.5f && weapons.ComboStep == 0, Arm()));
+
+            // 4. Stop after hit 2 -> Recover_After2
+            Click(0.4f, "stop2a");
+            S(0f, "stop2 sec", () => Sec("stop_after_2"));
+            Click(0.15f, "stop2b");
+            S(0.6f, "stop2 check", () => Check("stop after hit 2 -> Katana_Recover_After2", Arm().StartsWith("Katana_Recover_After2"), Arm()));
+            S(0.6f, "stop2 end", () => Check("back at rest", ArmState(arm, out float f) == "Katana_Attack3" && f >= 44.5f, Arm()));
+
+            // 5. Late continue from Recover_After1 hold (combo frame ~12)
+            Click(0.4f, "late a");
+            S(0f, "late sec", () => Sec("late_continue"));
+            Click(0.33f, "late b");
+            S(0.15f, "late check", () => Check("request during Recover_After1 hold continues to hit 2", weapons.ComboStep == 2 && Arm().StartsWith("Katana_Attack3"), Arm()));
+            S(1.6f, "late end", () => { });
+
+            // 5b. Early request (hit 1 frame ~2) is kept until the branch frame
+            Click(0.3f, "early a");
+            S(0f, "early sec", () => Sec("early_request"));
+            Click(0.02f, "early b");
+            S(0.45f, "early check", () => Check("press at hit-1 start still continues to hit 2", weapons.ComboStep == 2 && Arm().StartsWith("Katana_Attack3"), Arm()));
+            S(1.6f, "early end", () => { });
+
+            // 6. Guard enter / hold / three reactions / behind / exit
+            S(0.3f, "guard", () => { Sec("guard"); rmb = true; });
+            S(0.15f, "guard enter", () => Check("GuardEnter", Arm().StartsWith("Katana_GuardEnter") && weapons.IsGuarding, Arm()));
+            S(0.5f, "guard hold", () => { Check("GuardHold loop", Arm().StartsWith("Katana_GuardHold"), Arm()); Capture("04_guard"); });
+            S(0.1f, "hit A", () =>
+            {
+                int hp = health.Current;
+                health.TakeHit(new DamageInfo(1, motor.transform.position + motor.transform.forward * 6f + Vector3.up * 1.5f, "smoke front"));
+                Check("front hit blocked -> GuardHit", health.Current == hp && weapons.LastGuardReaction == "Katana_GuardHit", $"hp {health.Current}, {weapons.LastGuardReaction}");
+            });
+            S(0.15f, "hit A anim", () => Check("GuardHit plays", Arm().StartsWith("Katana_GuardHit"), Arm()));
+            S(0.6f, "hit B", () =>
+            {
+                int hp = health.Current;
+                health.TakeHit(new DamageInfo(2, motor.transform.position + motor.transform.forward * 6f, "smoke heavy"));
+                Check("heavy (damage 2) blocked -> GuardHitHeavy", health.Current == hp && weapons.LastGuardReaction == "Katana_GuardHitHeavy", $"hp {health.Current}, {weapons.LastGuardReaction}");
+            });
+            S(0.15f, "hit B anim", () => Check("GuardHitHeavy plays", Arm().StartsWith("Katana_GuardHitHeavy"), Arm()));
+            S(0.9f, "hit C", () =>
+            {
+                int hp = health.Current;
+                Vector3 left = Quaternion.Euler(0f, -40f, 0f) * motor.transform.forward;
+                health.TakeHit(new DamageInfo(1, motor.transform.position + left * 6f, "smoke left"));
+                Check("left 40 deg blocked -> GuardHitLeft", health.Current == hp && weapons.LastGuardReaction == "Katana_GuardHitLeft", $"hp {health.Current}, {weapons.LastGuardReaction}");
+            });
+            S(0.15f, "hit C anim", () => Check("GuardHitLeft plays", Arm().StartsWith("Katana_GuardHitLeft"), Arm()));
+            S(0.7f, "hit back", () =>
+            {
+                int hp = health.Current;
+                health.TakeHit(new DamageInfo(1, motor.transform.position - motor.transform.forward * 6f, "smoke back"));
+                Check("hit from behind not blocked (-1 hp)", health.Current == hp - 1, $"hp {hp} -> {health.Current}");
+                health.Restore();
+            });
+            S(0.8f, "guard back to hold", () => Check("back to GuardHold", Arm().StartsWith("Katana_GuardHold"), Arm()));
+            S(0.1f, "guard release", () => rmb = false);
+            S(0.15f, "guard exit", () => Check("GuardExit on release", Arm().StartsWith("Katana_GuardExit") && !weapons.IsGuarding, Arm()));
+            S(0.6f, "guard rest", () => Check("rest after GuardExit", ArmState(arm, out float f) == "Katana_Attack3" && f >= 44.5f, Arm()));
+
+            // 7. Guard slam (Attack while guarding)
+            S(0.3f, "slam", () => { Sec("guard_slam"); rmb = true; });
+            Click(0.6f, "slam click");
+            S(0.12f, "slam cap", () => { Check("GuardSlam from guard", Arm().StartsWith("Katana_GuardSlam") && !weapons.IsGuarding, Arm()); Capture("05_guard_slam"); });
+            S(0.2f, "slam release", () => rmb = false);
+            S(0.8f, "slam end", () => Check("rest after slam (guard released)", ArmState(arm, out float f) == "Katana_Attack3" && f >= 44.5f, Arm()));
+
+            // 8. Dash carry pose: plain dash, then dash while sprinting
+            S(0.3f, "dash", () => { Sec("dash"); dashStart = dashEnd = -1f; Place(dock, 0f); });
+            S(0.3f, "dash press", () => Keys(Key.LeftCtrl));
+            S(0.05f, "dash up", () => Keys());
+            S(0.1f, "dash in", () => Check("Katana_Dash_In / Loop on dash", Arm().StartsWith("Katana_Dash_"), Arm()));
+            S(0.9f, "dash out", () => Check("plain dash: In -> one Loop cycle -> Out -> rest", ArmState(arm, out float f) == "Katana_Attack3", Arm()));
+            S(0.3f, "dash sprint", () => { Place(dock, 0f); dashStart = dashEnd = -1f; Keys(Key.W, Key.LeftShift); });
+            S(0.5f, "dash sprint press", () => Keys(Key.W, Key.LeftShift, Key.LeftCtrl));
+            S(0.05f, "dash sprint up", () => Keys(Key.W, Key.LeftShift));
+            S(0.3f, "dash loop cap", () => { Check("sprinting after dash keeps Katana_Dash_Loop", Arm().StartsWith("Katana_Dash_Loop"), Arm()); Capture("06_dash"); });
+            S(0.4f, "dash stop", () => Keys());
+            S(0.25f, "dash out check", () => Check("Katana_Dash_Out after sprint stops", Arm().StartsWith("Katana_Dash_Out") || Arm().StartsWith("Katana_Attack3"), Arm()));
+            S(0.5f, "dash rest", () => Check("rest after dash", ArmState(arm, out float f) == "Katana_Attack3", Arm()));
+
+            // 9. Jump stages + double jump height
+            S(0.3f, "jump", () => { Sec("jump"); Place(dock, 0f); });
+            S(0.5f, "jump press", () => { sectionStartY = motor.transform.position.y; maxY = sectionStartY; Keys(Key.Space); });
+            S(0.05f, "jump up", () => { Keys(); Check("Katana_JumpStart", Arm().StartsWith("Katana_JumpStart"), Arm()); });
+            S(0.4f, "jump air", () => Check("Katana_JumpAir while airborne", Arm().StartsWith("Katana_JumpAir"), Arm()));
+            S(0.35f, "jump land", () => { Check("Katana_JumpLand on landing", Arm().StartsWith("Katana_JumpLand"), Arm()); Log($"single jump apex {F(maxY - sectionStartY)} m"); });
+            S(0.6f, "djump", () => { sectionStartY = motor.transform.position.y; maxY = sectionStartY; Keys(Key.Space); });
+            S(0.05f, "djump up", () => Keys());
+            S(0.3f, "djump 2", () => Keys(Key.Space));
+            S(0.05f, "djump 2 up", () => { Keys(); Check("double jump replays JumpStart", Arm().StartsWith("Katana_JumpStart"), Arm()); });
+            S(1.2f, "djump land", () => Log($"double jump apex {F(maxY - sectionStartY)} m (2nd press 0.35 s after the first)"));
+
+            // 10. Movement speeds
+            S(0.3f, "run", () => { Sec("speed_run"); Place(dock, 0f); Keys(Key.W); });
+            S(1.0f, "run m", () => { Log($"run speed {F(HSpeed())} m/s"); Keys(); });
+            S(0.4f, "sprint", () => { Sec("speed_sprint"); Place(dock, 0f); Keys(Key.W, Key.LeftShift); });
+            S(1.0f, "sprint m", () => { Log($"sprint speed {F(HSpeed())} m/s"); Keys(); });
+            S(0.4f, "walk", () => { Sec("speed_walk"); Place(dock, 0f); Keys(Key.G); });
+            S(0.05f, "walk up", () => Keys(Key.W));
+            S(1.0f, "walk m", () => { Log($"walk speed {F(HSpeed())} m/s (walking {motor.IsWalking})"); Keys(Key.G); });
+            S(0.05f, "walk off", () => Keys());
+            S(0.3f, "dash m", () => { Sec("dash_distance"); Place(dock, 0f); dashStart = dashEnd = -1f; });
+            S(0.3f, "dash m press", () => Keys(Key.LeftCtrl));
+            S(0.05f, "dash m up", () => Keys());
+            S(0.6f, "dash m done", () => { });
+
+            // 11. Wall run entry along Wall_E (x = 13, clear corridor z 10–31)
+            S(0.3f, "wall", () => { Sec("wall_run"); wallRunStart = wallRunEnd = -1f; Place(new Vector3(12.2f, 0.05f, 10f), 0f); });
+            S(0.3f, "wall run", () => Keys(Key.W, Key.LeftShift));
+            S(0.4f, "wall jump", () => { sectionStartY = motor.transform.position.y; maxY = sectionStartY; Keys(Key.W, Key.LeftShift, Key.Space); });
+            S(0.05f, "wall jump up", () => Keys(Key.W));
+            S(0.4f, "wall check", () => Check("wall run entered", wallRunStart >= 0f, $"start t={F(wallRunStart)} roll cam"));
+            S(1.8f, "wall end", () => { Keys(); Log($"wall run apex above floor {F(maxY - sectionStartY)} m"); });
+
+            // 12. Knife throw (left arm, current temporary method)
+            S(0.6f, "knife", () => { Sec("knife"); Place(dock, 0f); });
+            S(0.3f, "knife press", () => Keys(Key.Q));
+            S(0.05f, "knife up", () => { Keys(); Check("left arm shown for throw, knives 3->2", leftArm.gameObject.activeSelf && weapons.Knives == 2, $"left {leftArm.gameObject.activeSelf} knives {weapons.Knives}"); });
+            S(0.8f, "knife end", () => Check("left arm hidden after throw", !leftArm.gameObject.activeSelf, ""));
+
+            // 13. Android kills + guard against real shots
+            S(0.3f, "kill light", () => { Sec("kill_light"); health.Restore(); weapons.ResetLoadout(); PlaceBefore(Enemy("Enemy_Android_A1"), 2.2f); });
+            Click(0.4f, "kill light click");
+            S(0.6f, "kill light check", () => Check("A1 killed by light hit 1 at 2.2 m", Enemy("Enemy_Android_A1").IsDead, $"hp {EnemyHealth(Enemy("Enemy_Android_A1"))}"));
+            S(1.2f, "kill slam", () => { Sec("kill_slam"); PlaceBefore(Enemy("Enemy_Android_B1"), 3.0f); rmb = true; });
+            Click(0.5f, "kill slam click");
+            S(0.6f, "kill slam check", () => { rmb = false; Check("B1 killed by guard slam at 3.0 m", Enemy("Enemy_Android_B1").IsDead, $"hp {EnemyHealth(Enemy("Enemy_Android_B1"))}"); });
+            S(1.0f, "kill knife", () => { Sec("kill_knife"); PlaceBefore(Enemy("Enemy_Android_B2"), 9f); });
+            S(0.4f, "kill knife press", () => Keys(Key.Q));
+            S(0.05f, "kill knife up", () => Keys());
+            S(0.8f, "kill knife check", () => Check("B2 killed by knife at 9 m", Enemy("Enemy_Android_B2").IsDead, $"hp {EnemyHealth(Enemy("Enemy_Android_B2"))}"));
+            S(0.3f, "real guard", () =>
+            {
+                Sec("guard_real_shots");
+                health.Restore();
+                Enemy("Enemy_Android_A1").ResetState();
+                EnemiesActive("Enemy_Android_A1");
+                PlaceBefore(Enemy("Enemy_Android_A1"), 6f);
+                rmb = true;
+            });
+            S(5.5f, "real guard check", () => Check("guarding facing A1 for 5.5 s: no damage", health.Current == health.Max, $"hp {health.Current}, last reaction {weapons.LastGuardReaction}"));
+            S(0f, "real guard side", () => { PlaceBefore(Enemy("Enemy_Android_A1"), 6f, 90f); Log("turned 90 deg away while guarding"); });
+            S(3.5f, "real guard side check", () => { Check("shot from the side (90 deg) not blocked", health.Current < health.Max, $"hp {health.Current}"); rmb = false; EnemiesActive(); health.Restore(); });
+            S(0.5f, "done", Finish);
+        }
+
+        private static bool ThrowPending => leftArm.IsThrowing;
+        private static Animator leftArmAnimator;
+        private static float qPressedAt;
+        private static Vector3 prevHandPos;
+        private static Quaternion prevHandRot;
+        private static int releases;
+
+        private static float LeftTime => leftArm.gameObject.activeInHierarchy ? leftArmAnimator.GetCurrentAnimatorStateInfo(0).normalizedTime * 0.7f : -1f;
+
+        /// <summary>Called right after PlayerWeapons spawned the projectile on the release frame (same event, later subscriber).</summary>
+        private static void OnRelease(Vector3 handPos, Quaternion handRot)
+        {
+            releases++;
+            // The projectile spawned this frame sits at the hand; older knives are far away or stuck in walls.
+            var knife = UnityEngine.Object.FindObjectsByType<KnifeProjectile>(FindObjectsSortMode.None).OrderBy(k => (k.transform.position - handPos).sqrMagnitude).First();
+            var visual = (Transform)typeof(KnifeProjectile).GetField("visual", BindingFlags.NonPublic | BindingFlags.Instance).GetValue(knife);
+            float t = LeftTime;
+            Log($"release #{releases}: left take t={F(t)} s (f{F(t * 30f, "F2")}), {F(Time.time - qPressedAt)} s after Q; " +
+                $"projectile visual vs hand slot: pos {F((visual.position - handPos).magnitude * 1000f)} mm, rot {F(Quaternion.Angle(visual.rotation, handRot))} deg; " +
+                $"hand dagger hidden {!leftArm.Dagger.gameObject.activeSelf}; hand moved since previous frame {F((handPos - prevHandPos).magnitude * 1000f)} mm / {F(Quaternion.Angle(handRot, prevHandRot))} deg");
+            Check("release at events.json 0.23 s (within one frame)", Mathf.Abs(t - leftArm.ReleaseSeconds) <= Time.deltaTime + 0.001f, $"t={F(t)}");
+            Check("no pop: projectile starts on the hand dagger pose", (visual.position - handPos).magnitude < 0.0005f && Quaternion.Angle(visual.rotation, handRot) < 0.05f && !leftArm.Dagger.gameObject.activeSelf, "");
+        }
+        private static int knivesBefore;
+
+        /// <summary>Q pressed now must be refused: no knife spent, no left arm, no pending release — checked now and again later.</summary>
+        private static void QBlocked(string what, Func<bool> at, string expectState)
+        {
+            Until("q " + what, at, () =>
+            {
+                knivesBefore = weapons.Knives;
+                Log($"Q during {what}: arm {Arm()} blocks={weapons.GetComponent<PlayerViewmodel>().BlocksThrow}");
+                Keys(Key.Q);
+            });
+            S(0.05f, "q up " + what, () =>
+            {
+                Keys();
+                Check($"Q refused during {what}", weapons.Knives == knivesBefore && !leftArm.gameObject.activeSelf && !ThrowPending,
+                    $"knives {knivesBefore}->{weapons.Knives} left {leftArm.gameObject.activeSelf} pending {ThrowPending} arm {Arm()} (expect {expectState})");
+            });
+        }
+
+        private static void QAllowed(string what)
+        {
+            S(0.05f, "q " + what, () => { knivesBefore = weapons.Knives; qPressedAt = Time.time; Log($"Q during {what}: arm {Arm()}"); Keys(Key.Q); });
+            S(0.05f, "q up " + what, () =>
+            {
+                Keys();
+                Check($"Q throws during {what}", weapons.Knives == knivesBefore - 1 && leftArm.gameObject.activeSelf, $"knives {knivesBefore}->{weapons.Knives} left {leftArm.gameObject.activeSelf} arm {Arm()}");
+            });
+            S(0.8f, "q end " + what, () => { });
+        }
+
+        private static void Refill() => typeof(PlayerWeapons).GetProperty("Knives").SetValue(weapons, 3);
+
+        private static void BuildThrowSteps()
+        {
+            leftArmAnimator = leftArm.GetComponent<Animator>();
+            motor.GetComponent<PlayerViewmodel>().KnifeReleased += OnRelease;
+            steps = new List<(float, string, Action)>();
+            Vector3 dock = new Vector3(0f, 0.05f, 3.9f);
+            var vm = motor.GetComponent<PlayerViewmodel>();
+            S(2.0f, "start", () => { Sec("throw_block"); Place(dock, 0f); });
+
+            // Full combo: Q in hit 1, hit 2 and hit 3 segments.
+            Click(0.3f, "c1");
+            QBlocked("hit 1 (Attack3 f4)", () => AtFrame("Katana_Attack3", 4f), "Katana_Attack3");
+            Until("c2", () => AtFrame("Katana_Attack3", 6f), () => lmb = true);
+            S(0.05f, "c2 up", () => lmb = false);
+            QBlocked("hit 2 (Attack3 f15)", () => AtFrame("Katana_Attack3", 15f), "Katana_Attack3");
+            Until("c3", () => AtFrame("Katana_Attack3", 16f), () => lmb = true);
+            S(0.05f, "c3 up", () => lmb = false);
+            QBlocked("hit 3 (Attack3 f29)", () => AtFrame("Katana_Attack3", 29f), "Katana_Attack3");
+            QBlocked("hit 3 return (Attack3 f40)", () => AtFrame("Katana_Attack3", 40f), "Katana_Attack3");
+            S(0.6f, "combo done", () => Check("no delayed throw after combo", weapons.Knives == 3 && !leftArm.gameObject.activeSelf, $"knives {weapons.Knives}"));
+
+            // Recovers.
+            Click(0.2f, "r1");
+            QBlocked("Recover_After1", () => AtFrame("Katana_Recover_After1", 2f), "Katana_Recover_After1");
+            S(0.8f, "r1 done", () => { });
+            Click(0.2f, "r2a");
+            Until("r2b", () => AtFrame("Katana_Attack3", 5f), () => lmb = true);
+            S(0.05f, "r2b up", () => lmb = false);
+            QBlocked("Recover_After2", () => AtFrame("Katana_Recover_After2", 2f), "Katana_Recover_After2");
+            S(0.8f, "r2 done", () => Check("no delayed throw after recovers", weapons.Knives == 3, $"knives {weapons.Knives}"));
+
+            // Dash carry chain while sprinting: In, Loop, Out.
+            S(0.2f, "dash", () => { Place(dock, 0f); Keys(Key.W, Key.LeftShift); });
+            S(0.4f, "dash press", () => Keys(Key.W, Key.LeftShift, Key.LeftCtrl));
+            S(0.03f, "dash up", () => Keys(Key.W, Key.LeftShift));
+            Until("q dash_in", () => AtFrame("Katana_Dash_In", 2f), () => { knivesBefore = weapons.Knives; Log("Q during Dash_In " + Arm()); Keys(Key.W, Key.LeftShift, Key.Q); });
+            S(0.05f, "q dash_in up", () => { Keys(Key.W, Key.LeftShift); Check("Q refused during Dash_In", weapons.Knives == knivesBefore && !leftArm.gameObject.activeSelf && !ThrowPending, Arm()); });
+            Until("q dash_loop", () => AtFrame("Katana_Dash_Loop", 3f), () => { knivesBefore = weapons.Knives; Log("Q during Dash_Loop " + Arm()); Keys(Key.W, Key.LeftShift, Key.Q); });
+            S(0.05f, "q dash_loop up", () => { Keys(); Check("Q refused during Dash_Loop", weapons.Knives == knivesBefore && !leftArm.gameObject.activeSelf && !ThrowPending, Arm()); });
+            QBlocked("Dash_Out", () => AtFrame("Katana_Dash_Out", 1f), "Katana_Dash_Out");
+            S(0.6f, "dash done", () => Check("no delayed throw after dash", weapons.Knives == 3, $"knives {weapons.Knives}"));
+
+            // Guard slam.
+            S(0.2f, "slam", () => { Place(dock, 0f); rmb = true; });
+            Click(0.6f, "slam click");
+            S(0.02f, "slam rel", () => rmb = false);
+            QBlocked("GuardSlam", () => AtFrame("Katana_GuardSlam", 4f), "Katana_GuardSlam");
+            S(0.9f, "slam done", () => Check("no delayed throw after slam", weapons.Knives == 3, $"knives {weapons.Knives}"));
+
+            // Draw / Sheathe (not reachable from input; played directly on the arm through the same one-shot path).
+            S(0.2f, "sheathe", () => vm.PlayAttack("Katana_Sheathe", 0.05f, 1f, 0f));
+            QBlocked("Sheathe", () => AtFrame("Katana_Sheathe", 5f), "Katana_Sheathe");
+            S(0.8f, "draw", () => vm.PlayAttack("Katana_Draw", 0.05f, 1f, 0f));
+            QBlocked("Draw", () => AtFrame("Katana_Draw", 5f), "Katana_Draw");
+            S(0.9f, "draw done", () => Check("no delayed throw after draw/sheathe, katana back in hand", weapons.Knives == 3 && arm.GetComponent<CyberArm.CyberArmKatanaSockets>().InHand, $"knives {weapons.Knives}"));
+
+            // Allowed: idle, guard hold.
+            S(0.3f, "idle", () => Sec("throw_allowed"));
+            QAllowed("idle (rest pose)");
+
+            // Idle throw: right arm lowered (Katana_ThrowLower), attack and dash pressed mid-throw.
+            S(0.3f, "lower", () => { Sec("throw_policy"); Refill(); Place(dock, 0f); });
+            S(0.4f, "lower q", () => { qPressedAt = Time.time; Keys(Key.Q); });
+            S(0.03f, "lower q up", () => Keys());
+            Until("lower check", () => LeftTime >= 0.10f, () => Check("right arm plays Katana_ThrowLower during an idle throw", Arm().StartsWith("Katana_ThrowLower") && !Arm().StartsWith("Katana_ThrowLower_FromGuard"), Arm()));
+            S(0f, "lower lmb", () => { lmb = true; Log("LMB during throw " + Arm()); });
+            S(0.05f, "lower lmb up", () => lmb = false);
+            Until("lower cap", () => LeftTime >= 0.30f, () => { Check("right arm still lowered (attack ignored)", Arm().StartsWith("Katana_ThrowLower") && weapons.ComboStep == 0, Arm()); Capture("10_throw_right_arm_lowered"); });
+            S(0.7f, "lower after", () => Check("attack pressed during the throw not executed afterwards", weapons.ComboStep == 0 && ArmState(arm, out float f) == "Katana_Attack3" && f >= 44.5f, Arm()));
+            S(0.3f, "dash throw", () => { Refill(); Place(dock, 0f); dashStart = dashEnd = -1f; });
+            S(0.4f, "dash throw q", () => Keys(Key.Q));
+            S(0.03f, "dash throw q up", () => Keys());
+            Until("dash throw ctrl", () => LeftTime >= 0.10f, () => Keys(Key.LeftCtrl));
+            S(0.05f, "dash throw ctrl up", () =>
+            {
+                Keys();
+                Check("dash moves the player during the throw, right arm stays lowered", dashStart >= 0f || motor.IsDashing, $"dashing {motor.IsDashing} arm {Arm()}");
+                Check("right arm not replaced by the dash take", Arm().StartsWith("Katana_ThrowLower"), Arm());
+            });
+            S(0.9f, "dash throw end", () => { dashStart = dashEnd = -1f; });
+
+            // Guard throw: guard drops (no blocking), right arm Katana_ThrowLower_FromGuard, guard comes back while RMB is held.
+            S(0.3f, "guard", () => { Sec("throw_from_guard"); Refill(); health.Restore(); Place(dock, 0f); rmb = true; });
+            S(0.6f, "guard hold", () => Check("in GuardHold", Arm().StartsWith("Katana_GuardHold"), Arm()));
+            S(0.05f, "guard q", () => { knivesBefore = weapons.Knives; qPressedAt = Time.time; Keys(Key.Q); });
+            S(0.05f, "guard q up", () =>
+            {
+                Keys();
+                Check("Q from the guard throws and drops the guard", weapons.Knives == knivesBefore - 1 && !weapons.IsGuarding && leftArm.gameObject.activeSelf, $"knives {weapons.Knives} guarding {weapons.IsGuarding}");
+            });
+            Until("guard lower", () => LeftTime >= 0.15f, () =>
+            {
+                Check("right arm plays Katana_ThrowLower_FromGuard", Arm().StartsWith("Katana_ThrowLower_FromGuard"), Arm());
+                int hp = health.Current;
+                health.TakeHit(new DamageInfo(1, motor.transform.position + motor.transform.forward * 6f, "smoke front"));
+                Check("front hit during the throw is not blocked", health.Current == hp - 1, $"hp {hp} -> {health.Current}");
+                health.Restore();
+                Capture("11_throw_from_guard");
+            });
+            S(0.75f, "guard back", () => Check("guard re-entered after the throw (RMB held)", weapons.IsGuarding && (Arm().StartsWith("Katana_GuardEnter") || Arm().StartsWith("Katana_GuardHold")), Arm()));
+            S(0.5f, "guard back hold", () => Check("GuardHold again", Arm().StartsWith("Katana_GuardHold"), Arm()));
+            S(0.2f, "guard off", () => { rmb = false; Refill(); });
+
+            // Release timing and captures: grip, just before and just after the release (left take time gated).
+            S(0.5f, "rel", () => { Sec("release_captures"); Refill(); Place(dock, 0f); });
+            S(0.5f, "rel q", () => { qPressedAt = Time.time; Keys(Key.Q); });
+            S(0.03f, "rel q up", () => Keys());
+            Until("cap grip", () => LeftTime >= 0.10f, () =>
+            {
+                Check("dagger in the hand slot after the grab", leftArm.Dagger.parent.name == "Dagger_HandSlot" && leftArm.Dagger.gameObject.activeInHierarchy, $"t={F(LeftTime)} parent {leftArm.Dagger.parent.name}");
+                Capture("07_dagger_grip");
+            });
+            S(0.5f, "rel2", () => { Refill(); Place(dock, 0f); });
+            S(0.5f, "rel2 q", () => { qPressedAt = Time.time; Keys(Key.Q); });
+            S(0.03f, "rel2 q up", () => Keys());
+            Until("cap before", () => LeftTime >= 0.20f, () => { Log($"before release t={F(LeftTime)}"); Capture("08_dagger_before_release"); });
+            S(0.6f, "rel3", () => { Refill(); Place(dock, 0f); });
+            S(0.5f, "rel3 q", () => { qPressedAt = Time.time; Keys(Key.Q); });
+            S(0.03f, "rel3 q up", () => Keys());
+            Until("cap after", () => LeftTime >= 0.245f, () =>
+            {
+                var k = UnityEngine.Object.FindObjectsByType<KnifeProjectile>(FindObjectsSortMode.None).Length;
+                Log($"after release t={F(LeftTime)}, projectiles in flight {k}, hand dagger visible {leftArm.Dagger.gameObject.activeInHierarchy}");
+                Capture("09_dagger_after_release");
+            });
+            S(0.8f, "rel end", () => Check("left arm hidden after the take", !leftArm.gameObject.activeSelf, ""));
+
+            // Kill once with the knife.
+            S(0.6f, "kill", () => { Sec("kill_knife"); PlaceBefore(Enemy("Enemy_Android_B2"), 9f); });
+            S(0.4f, "kill q", () => Keys(Key.Q));
+            S(0.05f, "kill q up", () => Keys());
+            S(0.8f, "kill check", () => Check("B2 killed by knife at 9 m", Enemy("Enemy_Android_B2").IsDead, $"hp {EnemyHealth(Enemy("Enemy_Android_B2"))}"));
+            S(0.5f, "done", Finish);
+        }
+    }
+}

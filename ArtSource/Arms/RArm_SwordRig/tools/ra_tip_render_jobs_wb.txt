@@ -1,0 +1,15 @@
+view=fp,dials=1:0:0:0,name=RA_TipTrans_pose_0
+view=fp,dials=1:0.0625:0:0,name=RA_TipTrans_pose_0.0625
+view=fp,dials=1:0.125:0:0,name=RA_TipTrans_pose_0.125
+view=fp,dials=1:0.1875:0:0,name=RA_TipTrans_pose_0.1875
+view=fp,dials=1:0.25:0:0,name=RA_TipTrans_pose_0.25
+view=fp,dials=1:1:0:0,name=RA_TipTrans_pose_1
+view=fp,dials=1:0:0.3125:0,name=RA_TipTrans_check_0.3125
+view=fp,dials=1:0:0.375:0,name=RA_TipTrans_check_0.375
+view=fp,dials=1:0:0.5:0,name=RA_TipTrans_check_0.5
+view=wrist_dorsal,pose=normal,name=RA_TipJoint_wrist_dorsal
+view=wrist_palm,pose=normal,name=RA_TipJoint_wrist_palm
+view=wrist_ulnar,pose=normal,name=RA_TipJoint_wrist_ulnar
+view=side,pose=normal,name=RA_TipWorld_side
+view=top,pose=normal,name=RA_TipWorld_top
+view=front,pose=normal,name=RA_TipWorld_front

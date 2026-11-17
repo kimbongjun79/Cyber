@@ -1,0 +1,234 @@
+{
+ "note": "URP Lit: Base Map colour = base_color_linear (linear; Unity colour pickers are sRGB - convert, or set via script in linear), Metallic / Smoothness = values below (smoothness = 1 - roughness; source alpha of the metallic map if a texture is given), Normal Map = normal_texture (OpenGL +Y, import as Normal map), Emission = HDR colour x strength.  v08b arm glow M_CA8_GlowBlue: colour linear (0.028, 0.198, 1.0) = sRGB #2F7BFF, strength = CF_GlowBase*2.5 + CF_Glow*6 (driver 'b*2.5 + g*6.0'; rest 2.5) = fx/<action>_CyberFX.csv emission_strength.  Katana glow keeps the v06 driver CF_GlowBase*1.5 + CF_Glow*6 (rest 1.5) = fx/<action>_CyberFX.csv katana_emission_strength.  Blender strength 1 ~ Unity intensity 0 EV (tune by eye, not checked in Unity).  Chrome (M_CA8_BrightMetal) needs a reflection probe.  Left arm: same materials as the v08b right arm (mirrored meshes, same UVs). Dagger: textured PBR, see M_Dagger_v01.",
+ "materials": {
+  "M_CA8_BrightMetal": {
+   "used_by": [
+    "LA8_Elbow",
+    "LA8_Fingers",
+    "LA8_Forearm",
+    "LA8_Hand",
+    "LA8_UpperArm",
+    "LA8_Wrist"
+   ],
+   "base_color_linear": [
+    0.8,
+    0.8,
+    0.81
+   ],
+   "base_color_texture": null,
+   "metallic": 1.0,
+   "metallic_roughness_texture": null,
+   "roughness": 0.18,
+   "smoothness": 0.82,
+   "normal_texture": "CA8_Normal_4096",
+   "emission_color_linear": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emission_strength_blender": 0.0,
+   "emission_texture": null,
+   "emission_driver": []
+  },
+  "M_CA8_Cavity": {
+   "used_by": [
+    "LA8_Elbow",
+    "LA8_Fingers",
+    "LA8_Forearm",
+    "LA8_Hand",
+    "LA8_UpperArm",
+    "LA8_Wrist"
+   ],
+   "base_color_linear": [
+    0.012,
+    0.012,
+    0.013
+   ],
+   "base_color_texture": null,
+   "metallic": 1.0,
+   "metallic_roughness_texture": null,
+   "roughness": 0.62,
+   "smoothness": 0.38,
+   "normal_texture": "CA8_Normal_4096",
+   "emission_color_linear": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emission_strength_blender": 0.0,
+   "emission_texture": null,
+   "emission_driver": []
+  },
+  "M_CA8_CoreBlack": {
+   "used_by": [
+    "LA8_Elbow",
+    "LA8_Fingers",
+    "LA8_Forearm",
+    "LA8_Hand",
+    "LA8_UpperArm",
+    "LA8_Wrist"
+   ],
+   "base_color_linear": [
+    0.03,
+    0.03,
+    0.033
+   ],
+   "base_color_texture": null,
+   "metallic": 1.0,
+   "metallic_roughness_texture": null,
+   "roughness": 0.5,
+   "smoothness": 0.5,
+   "normal_texture": "CA8_Normal_4096",
+   "emission_color_linear": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emission_strength_blender": 0.0,
+   "emission_texture": null,
+   "emission_driver": []
+  },
+  "M_CA8_EdgeLight": {
+   "used_by": [
+    "LA8_Elbow",
+    "LA8_Fingers",
+    "LA8_Forearm",
+    "LA8_Hand",
+    "LA8_UpperArm",
+    "LA8_Wrist"
+   ],
+   "base_color_linear": [
+    0.5,
+    0.5,
+    0.51
+   ],
+   "base_color_texture": null,
+   "metallic": 1.0,
+   "metallic_roughness_texture": null,
+   "roughness": 0.28,
+   "smoothness": 0.72,
+   "normal_texture": "CA8_Normal_4096",
+   "emission_color_linear": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emission_strength_blender": 0.0,
+   "emission_texture": null,
+   "emission_driver": []
+  },
+  "M_CA8_GlowBlue": {
+   "used_by": [
+    "LA8_Elbow",
+    "LA8_Fingers",
+    "LA8_Forearm",
+    "LA8_Hand",
+    "LA8_UpperArm",
+    "LA8_Wrist"
+   ],
+   "base_color_linear": [
+    0.012,
+    0.045,
+    0.22
+   ],
+   "base_color_texture": null,
+   "metallic": 0.0,
+   "metallic_roughness_texture": null,
+   "roughness": 0.25,
+   "smoothness": 0.75,
+   "normal_texture": "CA8_Normal_4096",
+   "emission_color_linear": [
+    0.028,
+    0.198,
+    1.0
+   ],
+   "emission_strength_blender": 2.5,
+   "emission_texture": null,
+   "emission_driver": [
+    "b*2.5 + g*6.0"
+   ],
+   "emission_rest_strength": 2.5,
+   "emission_color_srgb_hex": "#2F7BFF",
+   "emission_hdr_rest_linear": [
+    0.07,
+    0.495,
+    2.5
+   ]
+  },
+  "M_CA8_Gunmetal": {
+   "used_by": [
+    "LA8_Elbow",
+    "LA8_Fingers",
+    "LA8_Forearm",
+    "LA8_Hand",
+    "LA8_UpperArm",
+    "LA8_Wrist"
+   ],
+   "base_color_linear": [
+    0.11,
+    0.113,
+    0.12
+   ],
+   "base_color_texture": null,
+   "metallic": 1.0,
+   "metallic_roughness_texture": null,
+   "roughness": 0.3,
+   "smoothness": 0.7,
+   "normal_texture": "CA8_Normal_4096",
+   "emission_color_linear": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emission_strength_blender": 0.0,
+   "emission_texture": null,
+   "emission_driver": []
+  },
+  "M_CA8_SatinLight": {
+   "used_by": [
+    "LA8_Elbow",
+    "LA8_Fingers",
+    "LA8_Forearm",
+    "LA8_Hand",
+    "LA8_UpperArm",
+    "LA8_Wrist"
+   ],
+   "base_color_linear": [
+    0.3,
+    0.3,
+    0.31
+   ],
+   "base_color_texture": null,
+   "metallic": 1.0,
+   "metallic_roughness_texture": null,
+   "roughness": 0.36,
+   "smoothness": 0.64,
+   "normal_texture": "CA8_Normal_4096",
+   "emission_color_linear": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emission_strength_blender": 0.0,
+   "emission_texture": null,
+   "emission_driver": []
+  },
+  "M_Dagger_v01": {
+   "used_by": [
+    "Dagger_v01"
+   ],
+   "base_color_texture": "textures/T_Dagger_v01_BaseColor.png (sRGB)",
+   "metallic_smoothness_texture": "textures/T_Dagger_v01_MetallicSmoothness.png (linear; R metallic, A smoothness = 1 - roughness)",
+   "occlusion_texture": "textures/T_Dagger_v01_Occlusion.png (linear)",
+   "normal_texture": "textures/T_Dagger_v01_Normal.png (OpenGL +Y, Normal map)",
+   "emission_texture": "textures/T_Dagger_v01_Emission.png (sRGB, already #2F7BFF where it glows, black elsewhere)",
+   "emission_strength_rest": 2.5,
+   "emission_color_linear": [
+    0.028,
+    0.198,
+    1.0
+   ],
+   "note": "Blender: Principled, emission colour = emission texture, strength 2.5 (= arm glow rest value)"
+  }
+ }
+}

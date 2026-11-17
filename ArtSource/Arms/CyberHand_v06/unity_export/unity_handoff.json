@@ -1,0 +1,407 @@
+{
+ "actions": {
+  "Combo3_Attack3": {
+   "frames": [
+    0,
+    45
+   ],
+   "fbx": "CyberArm_v06_Attack3.fbx",
+   "size_bytes": 6059852
+  },
+  "Combo3_Recover_After1": {
+   "frames": [
+    0,
+    12
+   ],
+   "fbx": "CyberArm_v06_Recover_After1.fbx",
+   "size_bytes": 5956892
+  },
+  "Combo3_Recover_After2": {
+   "frames": [
+    0,
+    12
+   ],
+   "fbx": "CyberArm_v06_Recover_After2.fbx",
+   "size_bytes": 5956892
+  }
+ },
+ "files": [
+  "Combo3_Attack3_CyberFX.csv",
+  "Combo3_Attack3_CyberFX_q.csv",
+  "CyberArm_v06_Attack3.fbx",
+  "Combo3_Recover_After1_CyberFX.csv",
+  "Combo3_Recover_After1_CyberFX_q.csv",
+  "CyberArm_v06_Recover_After1.fbx",
+  "Combo3_Recover_After2_CyberFX.csv",
+  "Combo3_Recover_After2_CyberFX_q.csv",
+  "CyberArm_v06_Recover_After2.fbx"
+ ],
+ "bones": {
+  "original": [
+   "Shoulder_Root.R",
+   "UpperArm.R",
+   "Forearm.R",
+   "ForearmTwist_Mid.R",
+   "ForearmTwist_Wrist.R",
+   "Hand.R",
+   "Index_1_MCP.R",
+   "Index_2_PIP.R",
+   "Index_3_DIP.R",
+   "Middle_1_MCP.R",
+   "Middle_2_PIP.R",
+   "Middle_3_DIP.R",
+   "Ring_1_MCP.R",
+   "Ring_2_PIP.R",
+   "Ring_3_DIP.R",
+   "Pinky_1_MCP.R",
+   "Pinky_2_PIP.R",
+   "Pinky_3_DIP.R",
+   "Thumb_1_CMC.R",
+   "Thumb_2_MCP.R",
+   "Thumb_3_IP.R",
+   "Katana_Socket.R",
+   "MCH_WristAim.R",
+   "PRESET_Hand.R",
+   "IK_Hand.R",
+   "PRESET_ElbowPole.R",
+   "IK_ElbowPole.R"
+  ],
+  "added_Mech": [
+   {
+    "name": "Mech_SleeveB",
+    "parent": "ForearmTwist_Mid.R",
+    "inherit_scale": "NONE",
+    "deform": true,
+    "driven_by": []
+   },
+   {
+    "name": "Mech_VentB",
+    "parent": "Mech_SleeveB",
+    "inherit_scale": "NONE",
+    "deform": true,
+    "driven_by": []
+   },
+   {
+    "name": "Mech_Knuckle_I",
+    "parent": "Hand.R",
+    "inherit_scale": "FULL",
+    "deform": true,
+    "driven_by": [
+     "COPY_ROTATION:CA knuckle cap = 0.5 x MCP"
+    ]
+   },
+   {
+    "name": "Mech_Knuckle_M",
+    "parent": "Hand.R",
+    "inherit_scale": "FULL",
+    "deform": true,
+    "driven_by": [
+     "COPY_ROTATION:CA knuckle cap = 0.5 x MCP"
+    ]
+   },
+   {
+    "name": "Mech_Knuckle_R",
+    "parent": "Hand.R",
+    "inherit_scale": "FULL",
+    "deform": true,
+    "driven_by": [
+     "COPY_ROTATION:CA knuckle cap = 0.5 x MCP"
+    ]
+   },
+   {
+    "name": "Mech_Knuckle_P",
+    "parent": "Hand.R",
+    "inherit_scale": "FULL",
+    "deform": true,
+    "driven_by": [
+     "COPY_ROTATION:CA knuckle cap = 0.5 x MCP"
+    ]
+   },
+   {
+    "name": "Mech_Tendon_I",
+    "parent": "Hand.R",
+    "inherit_scale": "FULL",
+    "deform": true,
+    "driven_by": [
+     "TRANSFORM:CA tendon slide = MCP flexion"
+    ]
+   },
+   {
+    "name": "Mech_Tendon_M",
+    "parent": "Hand.R",
+    "inherit_scale": "FULL",
+    "deform": true,
+    "driven_by": [
+     "TRANSFORM:CA tendon slide = MCP flexion"
+    ]
+   },
+   {
+    "name": "Mech_Tendon_R",
+    "parent": "Hand.R",
+    "inherit_scale": "FULL",
+    "deform": true,
+    "driven_by": [
+     "TRANSFORM:CA tendon slide = MCP flexion"
+    ]
+   },
+   {
+    "name": "Mech_Tendon_P",
+    "parent": "Hand.R",
+    "inherit_scale": "FULL",
+    "deform": true,
+    "driven_by": [
+     "TRANSFORM:CA tendon slide = MCP flexion"
+    ]
+   },
+   {
+    "name": "Mech_SleeveC",
+    "parent": "ForearmTwist_Wrist.R",
+    "inherit_scale": "NONE",
+    "deform": true,
+    "driven_by": []
+   },
+   {
+    "name": "Mech_VentC",
+    "parent": "Mech_SleeveC",
+    "inherit_scale": "NONE",
+    "deform": true,
+    "driven_by": []
+   },
+   {
+    "name": "Mech_SleeveA",
+    "parent": "Forearm.R",
+    "inherit_scale": "NONE",
+    "deform": true,
+    "driven_by": []
+   },
+   {
+    "name": "Mech_ElbowHubF",
+    "parent": "Forearm.R",
+    "inherit_scale": "NONE",
+    "deform": true,
+    "driven_by": []
+   },
+   {
+    "name": "Mech_PistonAnchorF",
+    "parent": "Mech_ElbowHubF",
+    "inherit_scale": "FULL",
+    "deform": false,
+    "driven_by": []
+   },
+   {
+    "name": "Mech_PistonRod",
+    "parent": "Mech_ElbowHubF",
+    "inherit_scale": "FULL",
+    "deform": true,
+    "driven_by": [
+     "DAMPED_TRACK:CA piston aim"
+    ]
+   },
+   {
+    "name": "Mech_ElbowHubU",
+    "parent": "UpperArm.R",
+    "inherit_scale": "NONE",
+    "deform": true,
+    "driven_by": []
+   },
+   {
+    "name": "Mech_PistonAnchorU",
+    "parent": "Mech_ElbowHubU",
+    "inherit_scale": "FULL",
+    "deform": false,
+    "driven_by": []
+   },
+   {
+    "name": "Mech_PistonBarrel",
+    "parent": "Mech_ElbowHubU",
+    "inherit_scale": "FULL",
+    "deform": true,
+    "driven_by": [
+     "DAMPED_TRACK:CA piston aim"
+    ]
+   }
+  ]
+ },
+ "materials": {
+  "M_CA6_SatinLight": {
+   "textures": [
+    "//textures\\CA6_Normal_4096.png"
+   ],
+   "base_color_linear": [
+    0.13,
+    0.13,
+    0.135
+   ],
+   "metallic": 1.0,
+   "roughness": 0.35,
+   "emission_color_linear": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "M_CA6_Gunmetal": {
+   "textures": [
+    "//textures\\CA6_Normal_4096.png"
+   ],
+   "base_color_linear": [
+    0.05,
+    0.052,
+    0.056
+   ],
+   "metallic": 1.0,
+   "roughness": 0.28,
+   "emission_color_linear": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "M_CA6_CoreBlack": {
+   "textures": [
+    "//textures\\CA6_Normal_4096.png"
+   ],
+   "base_color_linear": [
+    0.018,
+    0.018,
+    0.02
+   ],
+   "metallic": 1.0,
+   "roughness": 0.52,
+   "emission_color_linear": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "M_CA6_Teal": {
+   "textures": [
+    "//textures\\CA6_Normal_4096.png"
+   ],
+   "base_color_linear": [
+    0.02,
+    0.35,
+    0.33
+   ],
+   "metallic": 0.0,
+   "roughness": 0.25,
+   "emission_color_linear": [
+    0.05,
+    0.95,
+    0.85
+   ]
+  },
+  "M_CA6_Cavity": {
+   "textures": [
+    "//textures\\CA6_Normal_4096.png"
+   ],
+   "base_color_linear": [
+    0.008,
+    0.008,
+    0.009
+   ],
+   "metallic": 1.0,
+   "roughness": 0.62,
+   "emission_color_linear": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "M_CA6_EdgeLight": {
+   "textures": [
+    "//textures\\CA6_Normal_4096.png"
+   ],
+   "base_color_linear": [
+    0.3,
+    0.3,
+    0.31
+   ],
+   "metallic": 1.0,
+   "roughness": 0.3,
+   "emission_color_linear": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "M_CA6_BrightMetal": {
+   "textures": [
+    "//textures\\CA6_Normal_4096.png"
+   ],
+   "base_color_linear": [
+    0.55,
+    0.55,
+    0.56
+   ],
+   "metallic": 1.0,
+   "roughness": 0.22,
+   "emission_color_linear": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  }
+ },
+ "mesh_material_slots": {
+  "CA6_Forearm": [
+   "M_CA6_SatinLight",
+   "M_CA6_Gunmetal",
+   "M_CA6_CoreBlack",
+   "M_CA6_Teal",
+   "M_CA6_Cavity",
+   "M_CA6_EdgeLight",
+   "M_CA6_BrightMetal"
+  ],
+  "CA6_UpperArm": [
+   "M_CA6_SatinLight",
+   "M_CA6_Gunmetal",
+   "M_CA6_CoreBlack",
+   "M_CA6_Teal",
+   "M_CA6_Cavity",
+   "M_CA6_EdgeLight",
+   "M_CA6_BrightMetal"
+  ],
+  "CA6_Hand": [
+   "M_CA6_SatinLight",
+   "M_CA6_Gunmetal",
+   "M_CA6_CoreBlack",
+   "M_CA6_Teal",
+   "M_CA6_Cavity",
+   "M_CA6_EdgeLight",
+   "M_CA6_BrightMetal"
+  ],
+  "CA6_Fingers": [
+   "M_CA6_SatinLight",
+   "M_CA6_Gunmetal",
+   "M_CA6_CoreBlack",
+   "M_CA6_Teal",
+   "M_CA6_Cavity",
+   "M_CA6_EdgeLight",
+   "M_CA6_BrightMetal"
+  ],
+  "CA6_Elbow": [
+   "M_CA6_SatinLight",
+   "M_CA6_Gunmetal",
+   "M_CA6_CoreBlack",
+   "M_CA6_Teal",
+   "M_CA6_Cavity",
+   "M_CA6_EdgeLight",
+   "M_CA6_BrightMetal"
+  ],
+  "CA6_Wrist": [
+   "M_CA6_SatinLight",
+   "M_CA6_Gunmetal",
+   "M_CA6_CoreBlack",
+   "M_CA6_Teal",
+   "M_CA6_Cavity",
+   "M_CA6_EdgeLight",
+   "M_CA6_BrightMetal"
+  ]
+ },
+ "katana_material_copy": {
+  "name": "M_Katana_Cyber_v01_CA",
+  "emission_texture": []
+ },
+ "notes": "Units metres, FBX axis forward -Z up Y (Unity default import).  Rigid parts: every vertex has one bone at weight 1.0.  Materials are untextured URP Lit constants (metallic 1, smoothness = 1 - roughness, base colour above) sharing one tangent-space normal map (OpenGL +Y, mark as Normal map, UV0).  Chrome needs a reflection probe / skybox to read as chrome.  Teal: HDR emission colour x emission_strength from the CSV (Blender strength 1 ~ Unity intensity 0 EV - tune by eye).  Mech_* bones carry baked keys only."
+}

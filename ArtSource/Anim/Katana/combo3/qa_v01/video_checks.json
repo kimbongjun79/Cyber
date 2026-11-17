@@ -1,0 +1,262 @@
+{
+ "video_probe": {
+  "after1_FP_vs_ref_1x.mp4": {
+   "codec": "h264",
+   "res": "2560x784",
+   "fps": "30",
+   "duration": "00:00:00.77",
+   "decoded_frames": 23
+  },
+  "after1_FP_vs_ref_quarter.mp4": {
+   "codec": "h264",
+   "res": "2560x784",
+   "fps": "30",
+   "duration": "00:00:03.07",
+   "decoded_frames": 92
+  },
+  "after1_side_1x.mp4": {
+   "codec": "h264",
+   "res": "960x784",
+   "fps": "30",
+   "duration": "00:00:00.77",
+   "decoded_frames": 23
+  },
+  "after2_FP_vs_ref_1x.mp4": {
+   "codec": "h264",
+   "res": "2560x784",
+   "fps": "30",
+   "duration": "00:00:01.10",
+   "decoded_frames": 33
+  },
+  "after2_FP_vs_ref_quarter.mp4": {
+   "codec": "h264",
+   "res": "2560x784",
+   "fps": "30",
+   "duration": "00:00:04.40",
+   "decoded_frames": 132
+  },
+  "after2_side_1x.mp4": {
+   "codec": "h264",
+   "res": "960x784",
+   "fps": "30",
+   "duration": "00:00:01.10",
+   "decoded_frames": 33
+  },
+  "attack3_FP_vs_ref_1x.mp4": {
+   "codec": "h264",
+   "res": "2560x784",
+   "fps": "30",
+   "duration": "00:00:01.53",
+   "decoded_frames": 46
+  },
+  "attack3_FP_vs_ref_quarter.mp4": {
+   "codec": "h264",
+   "res": "2560x784",
+   "fps": "30",
+   "duration": "00:00:06.13",
+   "decoded_frames": 184
+  },
+  "attack3_side_1x.mp4": {
+   "codec": "h264",
+   "res": "960x784",
+   "fps": "30",
+   "duration": "00:00:01.53",
+   "decoded_frames": 46
+  }
+ },
+ "extracted_frames": {
+  "after1_FP_vs_ref_1x": 23,
+  "after1_FP_vs_ref_quarter": 92,
+  "after1_side_1x": 23,
+  "after2_FP_vs_ref_1x": 33,
+  "after2_FP_vs_ref_quarter": 132,
+  "after2_side_1x": 33,
+  "attack3_FP_vs_ref_1x": 46,
+  "attack3_FP_vs_ref_quarter": 184,
+  "attack3_side_1x": 46
+ },
+ "quarter_vs_1x": {
+  "method": "quarter frame i vs 1x frame i//4, mean abs diff over full frame (0-255)",
+  "result": {
+   "attack3": {
+    "max_mad": 1.1811516794217687,
+    "argmax": 24
+   },
+   "after1": {
+    "max_mad": 1.1553209369685373,
+    "argmax": 88
+   },
+   "after2": {
+    "max_mad": 1.1902958253613947,
+    "argmax": 128
+   }
+  },
+  "note": "max MAD ~1.2 = '1/4 속도' label + codec; quarter frame folders deleted after check"
+ },
+ "fp_half_after_vs_attack3": {
+  "method": "after1/after2 FP half (and side) frames 0..10 / 0..21 vs attack3 same frames, MAD",
+  "after1_max": 0.369,
+  "after2_max": 0.363
+ },
+ "video_vs_render_order": {
+  "attack3_FP_vs_ref_1x": {
+   "renders": 46,
+   "checked": 46,
+   "mismatch": [
+    [
+     45,
+     0,
+     45,
+     1.32,
+     1.32
+    ]
+   ]
+  },
+  "attack3_side_1x": {
+   "renders": 46,
+   "checked": 46,
+   "mismatch": [
+    [
+     45,
+     0,
+     45,
+     1.37,
+     1.37
+    ]
+   ]
+  },
+  "after1_FP_vs_ref_1x": {
+   "renders": 13,
+   "checked": 12,
+   "mismatch": []
+  },
+  "after2_FP_vs_ref_1x": {
+   "renders": 12,
+   "checked": 11,
+   "mismatch": []
+  },
+  "after1_side_1x": {
+   "renders": 13,
+   "checked": 12,
+   "mismatch": []
+  },
+  "after2_side_1x": {
+   "renders": 12,
+   "checked": 11,
+   "mismatch": []
+  }
+ },
+ "reference_frame_index_check": {
+  "method": "left half vs decoded attack_katana frames n (0-based) +-3 window, argmin MAD",
+  "offsets": {
+   "attack3_FP_vs_ref_1x": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "after1_FP_vs_ref_1x": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "after2_FP_vs_ref_1x": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ }
+}

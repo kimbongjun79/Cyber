@@ -1,0 +1,7 @@
+{
+ "throw_FP_fromIdle_1x": 78,
+ "throw_FP_fromIdle_quarter": 85,
+ "throw_FP_fromGuard_1x": 78,
+ "throw_FP_fromGuard_quarter": 85,
+ "throw_side_fromIdle_1x": 78
+}

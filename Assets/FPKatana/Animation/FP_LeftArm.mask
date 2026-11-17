@@ -1,0 +1,129 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!319 &31900000
+AvatarMask:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: FP_LeftArm
+  m_Mask: 00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+  m_Elements:
+  - m_Path: 
+    m_Weight: 0
+  - m_Path: VM_Arm_L
+    m_Weight: 0
+  - m_Path: VM_Arm_R
+    m_Weight: 0
+  - m_Path: VM_Hand_L
+    m_Weight: 0
+  - m_Path: VM_Hand_R
+    m_Weight: 0
+  - m_Path: VM_Rig
+    m_Weight: 0
+  - m_Path: VM_Rig/VM_Root
+    m_Weight: 0
+  - m_Path: VM_Rig/VM_Root/UPPER_L
+    m_Weight: 1
+  - m_Path: VM_Rig/VM_Root/UPPER_L/FORE_L
+    m_Weight: 1
+  - m_Path: VM_Rig/VM_Root/UPPER_L/FORE_L/TW1_L
+    m_Weight: 1
+  - m_Path: VM_Rig/VM_Root/UPPER_L/FORE_L/TW2_L
+    m_Weight: 1
+  - m_Path: VM_Rig/VM_Root/UPPER_L/FORE_L/TW3_L
+    m_Weight: 1
+  - m_Path: VM_Rig/VM_Root/UPPER_L/FORE_L/WRIST_TW_L
+    m_Weight: 1
+  - m_Path: VM_Rig/VM_Root/UPPER_L/FORE_L/WRIST_TW_L/HAND_L
+    m_Weight: 1
+  - m_Path: VM_Rig/VM_Root/UPPER_L/FORE_L/WRIST_TW_L/HAND_L/L_palm
+    m_Weight: 1
+  - m_Path: VM_Rig/VM_Root/UPPER_L/FORE_L/WRIST_TW_L/HAND_L/L_palm/L_index_mcp
+    m_Weight: 1
+  - m_Path: VM_Rig/VM_Root/UPPER_L/FORE_L/WRIST_TW_L/HAND_L/L_palm/L_index_mcp/L_index_pip
+    m_Weight: 1
+  - m_Path: VM_Rig/VM_Root/UPPER_L/FORE_L/WRIST_TW_L/HAND_L/L_palm/L_index_mcp/L_index_pip/L_index_dip
+    m_Weight: 1
+  - m_Path: VM_Rig/VM_Root/UPPER_L/FORE_L/WRIST_TW_L/HAND_L/L_palm/L_mc4
+    m_Weight: 1
+  - m_Path: VM_Rig/VM_Root/UPPER_L/FORE_L/WRIST_TW_L/HAND_L/L_palm/L_mc4/L_ring_mcp
+    m_Weight: 1
+  - m_Path: VM_Rig/VM_Root/UPPER_L/FORE_L/WRIST_TW_L/HAND_L/L_palm/L_mc4/L_ring_mcp/L_ring_pip
+    m_Weight: 1
+  - m_Path: VM_Rig/VM_Root/UPPER_L/FORE_L/WRIST_TW_L/HAND_L/L_palm/L_mc4/L_ring_mcp/L_ring_pip/L_ring_dip
+    m_Weight: 1
+  - m_Path: VM_Rig/VM_Root/UPPER_L/FORE_L/WRIST_TW_L/HAND_L/L_palm/L_mc5
+    m_Weight: 1
+  - m_Path: VM_Rig/VM_Root/UPPER_L/FORE_L/WRIST_TW_L/HAND_L/L_palm/L_mc5/L_pinky_mcp
+    m_Weight: 1
+  - m_Path: VM_Rig/VM_Root/UPPER_L/FORE_L/WRIST_TW_L/HAND_L/L_palm/L_mc5/L_pinky_mcp/L_pinky_pip
+    m_Weight: 1
+  - m_Path: VM_Rig/VM_Root/UPPER_L/FORE_L/WRIST_TW_L/HAND_L/L_palm/L_mc5/L_pinky_mcp/L_pinky_pip/L_pinky_dip
+    m_Weight: 1
+  - m_Path: VM_Rig/VM_Root/UPPER_L/FORE_L/WRIST_TW_L/HAND_L/L_palm/L_middle_mcp
+    m_Weight: 1
+  - m_Path: VM_Rig/VM_Root/UPPER_L/FORE_L/WRIST_TW_L/HAND_L/L_palm/L_middle_mcp/L_middle_pip
+    m_Weight: 1
+  - m_Path: VM_Rig/VM_Root/UPPER_L/FORE_L/WRIST_TW_L/HAND_L/L_palm/L_middle_mcp/L_middle_pip/L_middle_dip
+    m_Weight: 1
+  - m_Path: VM_Rig/VM_Root/UPPER_L/FORE_L/WRIST_TW_L/HAND_L/L_palm/L_th_cmc
+    m_Weight: 1
+  - m_Path: VM_Rig/VM_Root/UPPER_L/FORE_L/WRIST_TW_L/HAND_L/L_palm/L_th_cmc/L_th_ip
+    m_Weight: 1
+  - m_Path: VM_Rig/VM_Root/UPPER_R
+    m_Weight: 0
+  - m_Path: VM_Rig/VM_Root/UPPER_R/FORE_R
+    m_Weight: 0
+  - m_Path: VM_Rig/VM_Root/UPPER_R/FORE_R/TW1_R
+    m_Weight: 0
+  - m_Path: VM_Rig/VM_Root/UPPER_R/FORE_R/TW2_R
+    m_Weight: 0
+  - m_Path: VM_Rig/VM_Root/UPPER_R/FORE_R/TW3_R
+    m_Weight: 0
+  - m_Path: VM_Rig/VM_Root/UPPER_R/FORE_R/WRIST_TW_R
+    m_Weight: 0
+  - m_Path: VM_Rig/VM_Root/UPPER_R/FORE_R/WRIST_TW_R/HAND_R
+    m_Weight: 0
+  - m_Path: VM_Rig/VM_Root/UPPER_R/FORE_R/WRIST_TW_R/HAND_R/R_palm
+    m_Weight: 0
+  - m_Path: VM_Rig/VM_Root/UPPER_R/FORE_R/WRIST_TW_R/HAND_R/R_palm/R_index_mcp
+    m_Weight: 0
+  - m_Path: VM_Rig/VM_Root/UPPER_R/FORE_R/WRIST_TW_R/HAND_R/R_palm/R_index_mcp/R_index_pip
+    m_Weight: 0
+  - m_Path: VM_Rig/VM_Root/UPPER_R/FORE_R/WRIST_TW_R/HAND_R/R_palm/R_index_mcp/R_index_pip/R_index_dip
+    m_Weight: 0
+  - m_Path: VM_Rig/VM_Root/UPPER_R/FORE_R/WRIST_TW_R/HAND_R/R_palm/R_mc4
+    m_Weight: 0
+  - m_Path: VM_Rig/VM_Root/UPPER_R/FORE_R/WRIST_TW_R/HAND_R/R_palm/R_mc4/R_ring_mcp
+    m_Weight: 0
+  - m_Path: VM_Rig/VM_Root/UPPER_R/FORE_R/WRIST_TW_R/HAND_R/R_palm/R_mc4/R_ring_mcp/R_ring_pip
+    m_Weight: 0
+  - m_Path: VM_Rig/VM_Root/UPPER_R/FORE_R/WRIST_TW_R/HAND_R/R_palm/R_mc4/R_ring_mcp/R_ring_pip/R_ring_dip
+    m_Weight: 0
+  - m_Path: VM_Rig/VM_Root/UPPER_R/FORE_R/WRIST_TW_R/HAND_R/R_palm/R_mc5
+    m_Weight: 0
+  - m_Path: VM_Rig/VM_Root/UPPER_R/FORE_R/WRIST_TW_R/HAND_R/R_palm/R_mc5/R_pinky_mcp
+    m_Weight: 0
+  - m_Path: VM_Rig/VM_Root/UPPER_R/FORE_R/WRIST_TW_R/HAND_R/R_palm/R_mc5/R_pinky_mcp/R_pinky_pip
+    m_Weight: 0
+  - m_Path: VM_Rig/VM_Root/UPPER_R/FORE_R/WRIST_TW_R/HAND_R/R_palm/R_mc5/R_pinky_mcp/R_pinky_pip/R_pinky_dip
+    m_Weight: 0
+  - m_Path: VM_Rig/VM_Root/UPPER_R/FORE_R/WRIST_TW_R/HAND_R/R_palm/R_middle_mcp
+    m_Weight: 0
+  - m_Path: VM_Rig/VM_Root/UPPER_R/FORE_R/WRIST_TW_R/HAND_R/R_palm/R_middle_mcp/R_middle_pip
+    m_Weight: 0
+  - m_Path: VM_Rig/VM_Root/UPPER_R/FORE_R/WRIST_TW_R/HAND_R/R_palm/R_middle_mcp/R_middle_pip/R_middle_dip
+    m_Weight: 0
+  - m_Path: VM_Rig/VM_Root/UPPER_R/FORE_R/WRIST_TW_R/HAND_R/R_palm/R_th_cmc
+    m_Weight: 0
+  - m_Path: VM_Rig/VM_Root/UPPER_R/FORE_R/WRIST_TW_R/HAND_R/R_palm/R_th_cmc/R_th_ip
+    m_Weight: 0
+  - m_Path: VM_Rig/VM_Root/WEAPON
+    m_Weight: 0
+  - m_Path: VM_Rig/VM_Root/WEAPON/VM_Katana
+    m_Weight: 0
+  - m_Path: VM_WristCuff_L
+    m_Weight: 0
+  - m_Path: VM_WristCuff_R
+    m_Weight: 0

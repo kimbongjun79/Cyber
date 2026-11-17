@@ -1,0 +1,378 @@
+{
+ "fps": 30,
+ "take": "Dagger_Throw_L",
+ "take_file": "fbx/LArm_v08b@Dagger_Throw_L.fbx",
+ "source_action": "Dagger_Throw_L (Dagger_Throw_v02.blend)",
+ "length_frames": 21,
+ "length_s": 0.7,
+ "overlay": "left arm only; play on the left-arm rig while the right arm keeps its own clip; no camera / body FX",
+ "dagger_parent": [
+  {
+   "frame": 0,
+   "time_s": 0.0,
+   "parent": "Dagger_SheathSlot",
+   "note": "dagger waits in the (unmodelled) hip sheath"
+  },
+  {
+   "frame": 1.643,
+   "time_s": 0.054766666666666665,
+   "parent": "Dagger_HandSlot",
+   "from": "Dagger_SheathSlot",
+   "note": "grab (fingers closed)"
+  },
+  {
+   "frame": 6.9,
+   "time_s": 0.23,
+   "parent": null,
+   "from": "Dagger_HandSlot",
+   "note": "release: hide the hand dagger, spawn the projectile at the hand slot"
+  }
+ ],
+ "reparent_rule": "parent = slot with localPosition 0, localRotation identity, localScale 1 (both slots sit at the dagger origin = grip point)",
+ "release": {
+  "frame": 6.9,
+  "time_s": 0.23,
+  "game_value_before": 0.14,
+  "note": "user-confirmed release 0.23 s (v02); update the game's 0.14 s",
+  "hand_slot_world_blender": [
+   [
+    0.8075719,
+    -0.0205564,
+    -0.5894109,
+    -0.1029907
+   ],
+   [
+    -0.5671843,
+    0.2468493,
+    -0.7857274,
+    0.4459234
+   ],
+   [
+    0.1616474,
+    0.9688363,
+    0.1876893,
+    1.4859875
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "hand_slot_in_camera_blender": [
+   [
+    0.8075719,
+    -0.0205564,
+    -0.5894109,
+    -0.1029907
+   ],
+   [
+    0.1616474,
+    0.9688363,
+    0.1876893,
+    -0.1140124
+   ],
+   [
+    0.5671843,
+    -0.2468492,
+    0.7857274,
+    -0.4459234
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "hand_slot_in_camera_unity": {
+   "position": [
+    -0.102991,
+    -0.445923,
+    -0.114012
+   ],
+   "rotation_xyzw": [
+    0.115118,
+    -0.048269,
+    0.306405,
+    0.943681
+   ]
+  },
+  "hand_slot_world_unity": {
+   "position": [
+    -0.102991,
+    1.485988,
+    0.445923
+   ],
+   "rotation_xyzw": [
+    -0.585883,
+    0.18253,
+    0.250793,
+    0.748684
+   ]
+  },
+  "flight_initial_rotation": "= hand slot rotation at the release (no pop)",
+  "speed_mps": 35.0000003499112,
+  "velocity": "towards the aim point (game), Blender preview aimed 20 m ahead of the camera",
+  "velocity_dir_blender_preview": [
+   0.005263968370854855,
+   0.9999691843986511,
+   0.00583039503544569
+  ],
+  "spin_rev_s": 2.5,
+  "spin_axis": "held dagger tip (local +Y) x velocity, normalised; preview value (world, Blender) [-0.9997, 0.0054, -0.0225]",
+  "held_tip_dir_blender": [
+   -0.02044614590704441,
+   0.2472161054611206,
+   0.9687446355819702
+  ],
+  "held_vs_flight_dir_deg": 75.35975156574429
+ },
+ "grab": {
+  "frame": 1.643,
+  "time_s": 0.054766666666666665,
+  "socket_world_blender": [
+   [
+    0.7147825,
+    0.0334963,
+    -0.6985443,
+    -0.1861854
+   ],
+   [
+    -0.1794125,
+    0.9742067,
+    -0.1368684,
+    0.0990156
+   ],
+   [
+    0.6759419,
+    0.2231589,
+    0.7023556,
+    1.0486645
+   ],
+   [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  ]
+ },
+ "blocked_right_takes_during_throw": [
+  "Katana_Attack3",
+  "Katana_Recover_After1",
+  "Katana_Recover_After2",
+  "Katana_Dash",
+  "Katana_Draw",
+  "Katana_GuardSlam",
+  "Katana_Sheathe"
+ ],
+ "coordinates": "Blender values: world with FX at rest (= rig space; camera at (0,0,1.6) looking +Y). Unity values computed by (x,y,z)->(x,z,y), not checked in Unity.",
+ "right_arm_companion": {
+  "rule": "투척(Q) 시 Dagger_Throw_L(왼팔)과 같은 0초에 오른팔 테이크를 함께 시작. 둘 다 21프레임(0.70 s), 30 fps.",
+  "takes": {
+   "Katana_ThrowLower": {
+    "fbx": "fbx/CyberArm_v08b@Katana_ThrowLower.fbx",
+    "start_pose": "idle = Katana_Attack3 f0",
+    "end_pose": "idle = Katana_Attack3 f0 (key diff 0.0)"
+   },
+   "Katana_ThrowLower_FromGuard": {
+    "fbx": "fbx/CyberArm_v08b@Katana_ThrowLower_FromGuard.fbx",
+    "start_pose": "Katana_GuardHold f0 (key diff 0.0)",
+    "end_pose": "idle = Katana_Attack3 f0 (key diff 0.0)"
+   }
+  },
+  "keys_frames": {
+   "hold_idle_until": 1.643,
+   "guard_to_idle_by": 1.643,
+   "lowered_from": 4.6,
+   "lowered_until": 10.7,
+   "back_to_idle": 21.0
+  },
+  "katana_on_screen_fraction_by_frame": {
+   "Katana_ThrowLower": [
+    {
+     "f": 0.0,
+     "katana_on_screen": 0.911
+    },
+    {
+     "f": 1.0,
+     "katana_on_screen": 0.911
+    },
+    {
+     "f": 2.0,
+     "katana_on_screen": 0.903
+    },
+    {
+     "f": 3.0,
+     "katana_on_screen": 0.624
+    },
+    {
+     "f": 4.0,
+     "katana_on_screen": 0.223
+    },
+    {
+     "f": 5.0,
+     "katana_on_screen": 0.0
+    },
+    {
+     "f": 6.0,
+     "katana_on_screen": 0.0
+    },
+    {
+     "f": 7.0,
+     "katana_on_screen": 0.0
+    },
+    {
+     "f": 8.0,
+     "katana_on_screen": 0.0
+    },
+    {
+     "f": 9.0,
+     "katana_on_screen": 0.0
+    },
+    {
+     "f": 10.0,
+     "katana_on_screen": 0.0
+    },
+    {
+     "f": 11.0,
+     "katana_on_screen": 0.0
+    },
+    {
+     "f": 12.0,
+     "katana_on_screen": 0.0
+    },
+    {
+     "f": 13.0,
+     "katana_on_screen": 0.293
+    },
+    {
+     "f": 14.0,
+     "katana_on_screen": 0.446
+    },
+    {
+     "f": 15.0,
+     "katana_on_screen": 0.526
+    },
+    {
+     "f": 16.0,
+     "katana_on_screen": 0.602
+    },
+    {
+     "f": 17.0,
+     "katana_on_screen": 0.679
+    },
+    {
+     "f": 18.0,
+     "katana_on_screen": 0.851
+    },
+    {
+     "f": 19.0,
+     "katana_on_screen": 0.892
+    },
+    {
+     "f": 20.0,
+     "katana_on_screen": 0.906
+    },
+    {
+     "f": 21.0,
+     "katana_on_screen": 0.911
+    }
+   ],
+   "Katana_ThrowLower_FromGuard": [
+    {
+     "f": 0.0,
+     "katana_on_screen": 0.539
+    },
+    {
+     "f": 1.0,
+     "katana_on_screen": 0.768
+    },
+    {
+     "f": 2.0,
+     "katana_on_screen": 0.883
+    },
+    {
+     "f": 3.0,
+     "katana_on_screen": 0.541
+    },
+    {
+     "f": 4.0,
+     "katana_on_screen": 0.0
+    },
+    {
+     "f": 5.0,
+     "katana_on_screen": 0.0
+    },
+    {
+     "f": 6.0,
+     "katana_on_screen": 0.0
+    },
+    {
+     "f": 7.0,
+     "katana_on_screen": 0.0
+    },
+    {
+     "f": 8.0,
+     "katana_on_screen": 0.0
+    },
+    {
+     "f": 9.0,
+     "katana_on_screen": 0.0
+    },
+    {
+     "f": 10.0,
+     "katana_on_screen": 0.0
+    },
+    {
+     "f": 11.0,
+     "katana_on_screen": 0.0
+    },
+    {
+     "f": 12.0,
+     "katana_on_screen": 0.0
+    },
+    {
+     "f": 13.0,
+     "katana_on_screen": 0.293
+    },
+    {
+     "f": 14.0,
+     "katana_on_screen": 0.446
+    },
+    {
+     "f": 15.0,
+     "katana_on_screen": 0.526
+    },
+    {
+     "f": 16.0,
+     "katana_on_screen": 0.602
+    },
+    {
+     "f": 17.0,
+     "katana_on_screen": 0.679
+    },
+    {
+     "f": 18.0,
+     "katana_on_screen": 0.851
+    },
+    {
+     "f": 19.0,
+     "katana_on_screen": 0.892
+    },
+    {
+     "f": 20.0,
+     "katana_on_screen": 0.906
+    },
+    {
+     "f": 21.0,
+     "katana_on_screen": 0.911
+    }
+   ]
+  },
+  "fx": "no CamFX / BodyFX / CyberFX tables: keep FX at rest (glow 2.5, vents closed)",
+  "rig": "same RArm_Rig node / bone paths as ArtSource/Arms/CyberHand_v08b/unity_export_all (66 bones, stretch children under Shoulder_Root.R, static values = rest)"
+ }
+}

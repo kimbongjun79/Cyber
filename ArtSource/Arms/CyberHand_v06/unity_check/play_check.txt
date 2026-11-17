@@ -1,0 +1,21 @@
+CyberArm play check 2026-11-17 02:20:50
+start: state Katana_GuardHold (default), katana Katana_HandSlot
+capture C:/dev/Cyber/ArtSource/Arms/CyberHand_v06/unity_check/01_default_GuardHold.png (state Katana_GuardHold, katana Katana_HandSlot, screen 1920x1080)
+Draw (real time): katana before Play Katana_ScabbardSlot, 0.1 s after start Katana_HandSlot -> PASS
+Draw end: state Katana_Draw, katana Katana_HandSlot
+Sheathe f~13 (real time): katana Katana_HandSlot -> PASS (expect hand)
+Sheathe end: katana Katana_ScabbardSlot -> PASS (expect scabbard)
+capture C:/dev/Cyber/ArtSource/Arms/CyberHand_v06/unity_check/05_Sheathe_end_scabbard.png (state Katana_Sheathe, katana Katana_ScabbardSlot, screen 1920x1080)
+key 1 -> Katana_Attack3 katana Katana_HandSlot PASS
+key Right -> Katana_Recover_After1 PASS
+key Left x2 -> Katana_Sheathe PASS
+key 8 -> Katana_GuardHitHeavy PASS
+key T -> Katana_Draw katana Katana_HandSlot PASS
+key Y -> Katana_Sheathe end katana Katana_ScabbardSlot PASS
+hold G 0.6 s -> Katana_Dash_Loop PASS
+hold G 1.6 s -> Katana_Dash_Loop PASS
+G released 0.6 s -> Katana_Dash_Out PASS
+capture C:/dev/Cyber/ArtSource/Arms/CyberHand_v06/unity_check/02_Attack3_f22_mid.png (state Katana_Attack3, katana Katana_HandSlot, screen 1920x1080)
+capture C:/dev/Cyber/ArtSource/Arms/CyberHand_v06/unity_check/03_GuardHitHeavy_f4.png (state Katana_GuardHitHeavy, katana Katana_HandSlot, screen 1920x1080)
+Draw paused f10: katana Katana_HandSlot PASS
+capture C:/dev/Cyber/ArtSource/Arms/CyberHand_v06/unity_check/04_Draw_f10_mid.png (state Katana_Draw, katana Katana_HandSlot, screen 1920x1080)

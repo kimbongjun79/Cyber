@@ -1,0 +1,1229 @@
+{
+"floor_z": 0.0,
+"floor_xy_bounds": [
+-20.0,
+20.0,
+0.0,
+40.0
+],
+"cam_loc": [
+0.0,
+0.0,
+1.600000023841858
+],
+"actions": {
+"Combo3_Attack3": [
+{
+"f": 0,
+"Katana_Cyber_v01": {
+"min_z": 1.2335251569747925,
+"in_frustum": 466,
+"visible": 466,
+"hidden_by_floor": 0,
+"below_floor": 0
+},
+"RArm_Mesh": {
+"min_z": 1.3417004346847534,
+"in_frustum": 404,
+"visible": 404,
+"hidden_by_floor": 0,
+"below_floor": 0
+}
+},
+{
+"f": 1,
+"Katana_Cyber_v01": {
+"min_z": 1.2301034927368164,
+"in_frustum": 465,
+"visible": 465,
+"hidden_by_floor": 0,
+"below_floor": 0
+},
+"RArm_Mesh": {
+"min_z": 1.3303203582763672,
+"in_frustum": 405,
+"visible": 405,
+"hidden_by_floor": 0,
+"below_floor": 0
+}
+},
+{
+"f": 2,
+"Katana_Cyber_v01": {
+"min_z": 1.2264219522476196,
+"in_frustum": 465,
+"visible": 465,
+"hidden_by_floor": 0,
+"below_floor": 0
+},
+"RArm_Mesh": {
+"min_z": 1.3098273277282715,
+"in_frustum": 409,
+"visible": 409,
+"hidden_by_floor": 0,
+"below_floor": 0
+}
+},
+{
+"f": 3,
+"Katana_Cyber_v01": {
+"min_z": 1.225964069366455,
+"in_frustum": 464,
+"visible": 464,
+"hidden_by_floor": 0,
+"below_floor": 0
+},
+"RArm_Mesh": {
+"min_z": 1.3007906675338745,
+"in_frustum": 409,
+"visible": 409,
+"hidden_by_floor": 0,
+"below_floor": 0
+}
+},
+{
+"f": 4,
+"Katana_Cyber_v01": {
+"min_z": 1.3352160453796387,
+"in_frustum": 289,
+"visible": 289,
+"hidden_by_floor": 0,
+"below_floor": 0
+},
+"RArm_Mesh": {
+"min_z": 1.3529961109161377,
+"in_frustum": 406,
+"visible": 406,
+"hidden_by_floor": 0,
+"below_floor": 0
+}
+},
+{
+"f": 5,
+"Katana_Cyber_v01": {
+"min_z": 1.5378061532974243,
+"in_frustum": 117,
+"visible": 117,
+"hidden_by_floor": 0,
+"below_floor": 0
+},
+"RArm_Mesh": {
+"min_z": 1.352461814880371,
+"in_frustum": 404,
+"visible": 404,
+"hidden_by_floor": 0,
+"below_floor": 0
+}
+},
+{
+"f": 6,
+"Katana_Cyber_v01": {
+"min_z": 1.5725778341293335,
+"in_frustum": 155,
+"visible": 155,
+"hidden_by_floor": 0,
+"below_floor": 0
+},
+"RArm_Mesh": {
+"min_z": 1.352548360824585,
+"in_frustum": 448,
+"visible": 448,
+"hidden_by_floor": 0,
+"below_floor": 0
+}
+},
+{
+"f": 7,
+"Katana_Cyber_v01": {
+"min_z": 1.4400614500045776,
+"in_frustum": 502,
+"visible": 502,
+"hidden_by_floor": 0,
+"below_floor": 0
+},
+"RArm_Mesh": {
+"min_z": 1.3524893522262573,
+"in_frustum": 441,
+"visible": 441,
+"hidden_by_floor": 0,
+"below_floor": 0
+}
+},
+{
+"f": 8,
+"Katana_Cyber_v01": {
+"min_z": 1.4120479822158813,
+"in_frustum": 503,
+"visible": 503,
+"hidden_by_floor": 0,
+"below_floor": 0
+},
+"RArm_Mesh": {
+"min_z": 1.3522201776504517,
+"in_frustum": 418,
+"visible": 418,
+"hidden_by_floor": 0,
+"below_floor": 0
+}
+},
+{
+"f": 9,
+"Katana_Cyber_v01": {
+"min_z": 1.4224298000335693,
+"in_frustum": 481,
+"visible": 481,
+"hidden_by_floor": 0,
+"below_floor": 0
+},
+"RArm_Mesh": {
+"min_z": 1.3523012399673462,
+"in_frustum": 391,
+"visible": 391,
+"hidden_by_floor": 0,
+"below_floor": 0
+}
+},
+{
+"f": 10,
+"Katana_Cyber_v01": {
+"min_z": 1.173553466796875,
+"in_frustum": 185,
+"visible": 185,
+"hidden_by_floor": 0,
+"below_floor": 0
+},
+"RArm_Mesh": {
+"min_z": 1.170737862586975,
+"in_frustum": 0,
+"visible": 0,
+"hidden_by_floor": 0,
+"below_floor": 0
+}
+},
+{
+"f": 11,
+"Katana_Cyber_v01": {
+"min_z": 1.3576775789260864,
+"in_frustum": 467,
+"visible": 467,
+"hidden_by_floor": 0,
+"below_floor": 0
+},
+"RArm_Mesh": {
+"min_z": 1.3529419898986816,
+"in_frustum": 274,
+"visible": 274,
+"hidden_by_floor": 0,
+"below_floor": 0
+}
+},
+{
+"f": 12,
+"Katana_Cyber_v01": {
+"min_z": 1.3752634525299072,
+"in_frustum": 122,
+"visible": 122,
+"hidden_by_floor": 0,
+"below_floor": 0
+},
+"RArm_Mesh": {
+"min_z": 1.3534473180770874,
+"in_frustum": 361,
+"visible": 361,
+"hidden_by_floor": 0,
+"below_floor": 0
+}
+},
+{
+"f": 13,
+"Katana_Cyber_v01": {
+"min_z": 1.4552406072616577,
+"in_frustum": 77,
+"visible": 77,
+"hidden_by_floor": 0,
+"below_floor": 0
+},
+"RArm_Mesh": {
+"min_z": 1.3527427911758423,
+"in_frustum": 430,
+"visible": 430,
+"hidden_by_floor": 0,
+"below_floor": 0
+}
+},
+{
+"f": 14,
+"Katana_Cyber_v01": {
+"min_z": 1.3110852241516113,
+"in_frustum": 239,
+"visible": 239,
+"hidden_by_floor": 0,
+"below_floor": 0
+},
+"RArm_Mesh": {
+"min_z": 1.352909803390503,
+"in_frustum": 454,
+"visible": 454,
+"hidden_by_floor": 0,
+"below_floor": 0
+}
+},
+{
+"f": 15,
+"Katana_Cyber_v01": {
+"min_z": 1.2092326879501343,
+"in_frustum": 512,
+"visible": 512,
+"hidden_by_floor": 0,
+"below_floor": 0
+},
+"RArm_Mesh": {
+"min_z": 1.351594090461731,
+"in_frustum": 475,
+"visible": 475,
+"hidden_by_floor": 0,
+"below_floor": 0
+}
+},
+{
+"f": 16,
+"Katana_Cyber_v01": {
+"min_z": 1.3877462148666382,
+"in_frustum": 512,
+"visible": 512,
+"hidden_by_floor": 0,
+"below_floor": 0
+},
+"RArm_Mesh": {
+"min_z": 1.3528354167938232,
+"in_frustum": 461,
+"visible": 461,
+"hidden_by_floor": 0,
+"below_floor": 0
+}
+},
+{
+"f": 17,
+"Katana_Cyber_v01": {
+"min_z": 1.4910073280334473,
+"in_frustum": 512,
+"visible": 512,
+"hidden_by_floor": 0,
+"below_floor": 0
+},
+"RArm_Mesh": {
+"min_z": 1.3531484603881836,
+"in_frustum": 452,
+"visible": 452,
+"hidden_by_floor": 0,
+"below_floor": 0
+}
+},
+{
+"f": 18,
+"Katana_Cyber_v01": {
+"min_z": 1.4797414541244507,
+"in_frustum": 494,
+"visible": 494,
+"hidden_by_floor": 0,
+"below_floor": 0
+},
+"RArm_Mesh": {
+"min_z": 1.3532792329788208,
+"in_frustum": 428,
+"visible": 428,
+"hidden_by_floor": 0,
+"below_floor": 0
+}
+},
+{
+"f": 19,
+"Katana_Cyber_v01": {
+"min_z": 1.4583240747451782,
+"in_frustum": 478,
+"visible": 478,
+"hidden_by_floor": 0,
+"below_floor": 0
+},
+"RArm_Mesh": {
+"min_z": 1.3533093929290771,
+"in_frustum": 406,
+"visible": 406,
+"hidden_by_floor": 0,
+"below_floor": 0
+}
+},
+{
+"f": 20,
+"Katana_Cyber_v01": {
+"min_z": 1.4402729272842407,
+"in_frustum": 471,
+"visible": 471,
+"hidden_by_floor": 0,
+"below_floor": 0
+},
+"RArm_Mesh": {
+"min_z": 1.3527789115905762,
+"in_frustum": 343,
+"visible": 343,
+"hidden_by_floor": 0,
+"below_floor": 0
+}
+},
+{
+"f": 21,
+"Katana_Cyber_v01": {
+"min_z": 1.4490262269973755,
+"in_frustum": 472,
+"visible": 472,
+"hidden_by_floor": 0,
+"below_floor": 0
+},
+"RArm_Mesh": {
+"min_z": 1.3518894910812378,
+"in_frustum": 366,
+"visible": 366,
+"hidden_by_floor": 0,
+"below_floor": 0
+}
+},
+{
+"f": 22,
+"Katana_Cyber_v01": {
+"min_z": 1.4433406591415405,
+"in_frustum": 471,
+"visible": 471,
+"hidden_by_floor": 0,
+"below_floor": 0
+},
+"RArm_Mesh": {
+"min_z": 1.3517757654190063,
+"in_frustum": 361,
+"visible": 361,
+"hidden_by_floor": 0,
+"below_floor": 0
+}
+},
+{
+"f": 23,
+"Katana_Cyber_v01": {
+"min_z": 1.3787258863449097,
+"in_frustum": 469,
+"visible": 469,
+"hidden_by_floor": 0,
+"below_floor": 0
+},
+"RArm_Mesh": {
+"min_z": 1.3527823686599731,
+"in_frustum": 386,
+"visible": 386,
+"hidden_by_floor": 0,
+"below_floor": 0
+}
+},
+{
+"f": 24,
+"Katana_Cyber_v01": {
+"min_z": 1.2950984239578247,
+"in_frustum": 470,
+"visible": 470,
+"hidden_by_floor": 0,
+"below_floor": 0
+},
+"RArm_Mesh": {
+"min_z": 1.3528411388397217,
+"in_frustum": 394,
+"visible": 394,
+"hidden_by_floor": 0,
+"below_floor": 0
+}
+},
+{
+"f": 25,
+"Katana_Cyber_v01": {
+"min_z": 1.2379329204559326,
+"in_frustum": 474,
+"visible": 474,
+"hidden_by_floor": 0,
+"below_floor": 0
+},
+"RArm_Mesh": {
+"min_z": 1.3399405479431152,
+"in_frustum": 401,
+"visible": 401,
+"hidden_by_floor": 0,
+"below_floor": 0
+}
+},
+{
+"f": 26,
+"Katana_Cyber_v01": {
+"min_z": 1.2828738689422607,
+"in_frustum": 375,
+"visible": 375,
+"hidden_by_floor": 0,
+"below_floor": 0
+},
+"RArm_Mesh": {
+"min_z": 1.2170602083206177,
+"in_frustum": 365,
+"visible": 365,
+"hidden_by_floor": 0,
+"below_floor": 0
+}
+},
+{
+"f": 27,
+"Katana_Cyber_v01": {
+"min_z": 1.1588133573532104,
+"in_frustum": 238,
+"visible": 238,
+"hidden_by_floor": 0,
+"below_floor": 0
+},
+"RArm_Mesh": {
+"min_z": 1.2064040899276733,
+"in_frustum": 362,
+"visible": 362,
+"hidden_by_floor": 0,
+"below_floor": 0
+}
+},
+{
+"f": 28,
+"Katana_Cyber_v01": {
+"min_z": 1.4672328233718872,
+"in_frustum": 512,
+"visible": 512,
+"hidden_by_floor": 0,
+"below_floor": 0
+},
+"RArm_Mesh": {
+"min_z": 1.2900563478469849,
+"in_frustum": 401,
+"visible": 401,
+"hidden_by_floor": 0,
+"below_floor": 0
+}
+},
+{
+"f": 29,
+"Katana_Cyber_v01": {
+"min_z": 1.4813753366470337,
+"in_frustum": 512,
+"visible": 512,
+"hidden_by_floor": 0,
+"below_floor": 0
+},
+"RArm_Mesh": {
+"min_z": 1.3474700450897217,
+"in_frustum": 420,
+"visible": 420,
+"hidden_by_floor": 0,
+"below_floor": 0
+}
+},
+{
+"f": 30,
+"Katana_Cyber_v01": {
+"min_z": 1.3976308107376099,
+"in_frustum": 494,
+"visible": 494,
+"hidden_by_floor": 0,
+"below_floor": 0
+},
+"RArm_Mesh": {
+"min_z": 1.2974672317504883,
+"in_frustum": 397,
+"visible": 397,
+"hidden_by_floor": 0,
+"below_floor": 0
+}
+},
+{
+"f": 31,
+"Katana_Cyber_v01": {
+"min_z": 1.4323800802230835,
+"in_frustum": 512,
+"visible": 512,
+"hidden_by_floor": 0,
+"below_floor": 0
+},
+"RArm_Mesh": {
+"min_z": 1.3209521770477295,
+"in_frustum": 418,
+"visible": 418,
+"hidden_by_floor": 0,
+"below_floor": 0
+}
+},
+{
+"f": 32,
+"Katana_Cyber_v01": {
+"min_z": 1.466842770576477,
+"in_frustum": 512,
+"visible": 512,
+"hidden_by_floor": 0,
+"below_floor": 0
+},
+"RArm_Mesh": {
+"min_z": 1.3522887229919434,
+"in_frustum": 441,
+"visible": 441,
+"hidden_by_floor": 0,
+"below_floor": 0
+}
+},
+{
+"f": 33,
+"Katana_Cyber_v01": {
+"min_z": 1.5130013227462769,
+"in_frustum": 483,
+"visible": 483,
+"hidden_by_floor": 0,
+"below_floor": 0
+},
+"RArm_Mesh": {
+"min_z": 1.3527042865753174,
+"in_frustum": 377,
+"visible": 377,
+"hidden_by_floor": 0,
+"below_floor": 0
+}
+},
+{
+"f": 34,
+"Katana_Cyber_v01": {
+"min_z": 1.5394926071166992,
+"in_frustum": 363,
+"visible": 363,
+"hidden_by_floor": 0,
+"below_floor": 0
+},
+"RArm_Mesh": {
+"min_z": 1.3523304462432861,
+"in_frustum": 29,
+"visible": 29,
+"hidden_by_floor": 0,
+"below_floor": 0
+}
+},
+{
+"f": 35,
+"Katana_Cyber_v01": {
+"min_z": 1.5477294921875,
+"in_frustum": 291,
+"visible": 291,
+"hidden_by_floor": 0,
+"below_floor": 0
+},
+"RArm_Mesh": {
+"min_z": 1.351586103439331,
+"in_frustum": 4,
+"visible": 4,
+"hidden_by_floor": 0,
+"below_floor": 0
+}
+},
+{
+"f": 36,
+"Katana_Cyber_v01": {
+"min_z": 1.513538122177124,
+"in_frustum": 439,
+"visible": 439,
+"hidden_by_floor": 0,
+"below_floor": 0
+},
+"RArm_Mesh": {
+"min_z": 1.3524327278137207,
+"in_frustum": 146,
+"visible": 146,
+"hidden_by_floor": 0,
+"below_floor": 0
+}
+},
+{
+"f": 37,
+"Katana_Cyber_v01": {
+"min_z": 1.3849636316299438,
+"in_frustum": 483,
+"visible": 483,
+"hidden_by_floor": 0,
+"below_floor": 0
+},
+"RArm_Mesh": {
+"min_z": 1.2468360662460327,
+"in_frustum": 395,
+"visible": 395,
+"hidden_by_floor": 0,
+"below_floor": 0
+}
+},
+{
+"f": 38,
+"Katana_Cyber_v01": {
+"min_z": 1.2273973226547241,
+"in_frustum": 457,
+"visible": 457,
+"hidden_by_floor": 0,
+"below_floor": 0
+},
+"RArm_Mesh": {
+"min_z": 1.1624326705932617,
+"in_frustum": 175,
+"visible": 175,
+"hidden_by_floor": 0,
+"below_floor": 0
+}
+},
+{
+"f": 39,
+"Katana_Cyber_v01": {
+"min_z": 1.1506441831588745,
+"in_frustum": 412,
+"visible": 412,
+"hidden_by_floor": 0,
+"below_floor": 0
+},
+"RArm_Mesh": {
+"min_z": 1.1465983390808105,
+"in_frustum": 0,
+"visible": 0,
+"hidden_by_floor": 0,
+"below_floor": 0
+}
+},
+{
+"f": 40,
+"Katana_Cyber_v01": {
+"min_z": 1.0892765522003174,
+"in_frustum": 313,
+"visible": 313,
+"hidden_by_floor": 0,
+"below_floor": 0
+},
+"RArm_Mesh": {
+"min_z": 1.1563310623168945,
+"in_frustum": 0,
+"visible": 0,
+"hidden_by_floor": 0,
+"below_floor": 0
+}
+},
+{
+"f": 41,
+"Katana_Cyber_v01": {
+"min_z": 1.0397541522979736,
+"in_frustum": 232,
+"visible": 232,
+"hidden_by_floor": 0,
+"below_floor": 0
+},
+"RArm_Mesh": {
+"min_z": 1.089113473892212,
+"in_frustum": 0,
+"visible": 0,
+"hidden_by_floor": 0,
+"below_floor": 0
+}
+},
+{
+"f": 42,
+"Katana_Cyber_v01": {
+"min_z": 1.1218172311782837,
+"in_frustum": 346,
+"visible": 346,
+"hidden_by_floor": 0,
+"below_floor": 0
+},
+"RArm_Mesh": {
+"min_z": 1.1970285177230835,
+"in_frustum": 0,
+"visible": 0,
+"hidden_by_floor": 0,
+"below_floor": 0
+}
+},
+{
+"f": 43,
+"Katana_Cyber_v01": {
+"min_z": 1.1826077699661255,
+"in_frustum": 453,
+"visible": 453,
+"hidden_by_floor": 0,
+"below_floor": 0
+},
+"RArm_Mesh": {
+"min_z": 1.2768052816390991,
+"in_frustum": 133,
+"visible": 133,
+"hidden_by_floor": 0,
+"below_floor": 0
+}
+},
+{
+"f": 44,
+"Katana_Cyber_v01": {
+"min_z": 1.2205818891525269,
+"in_frustum": 463,
+"visible": 463,
+"hidden_by_floor": 0,
+"below_floor": 0
+},
+"RArm_Mesh": {
+"min_z": 1.3254188299179077,
+"in_frustum": 395,
+"visible": 395,
+"hidden_by_floor": 0,
+"below_floor": 0
+}
+},
+{
+"f": 45,
+"Katana_Cyber_v01": {
+"min_z": 1.2335251569747925,
+"in_frustum": 466,
+"visible": 466,
+"hidden_by_floor": 0,
+"below_floor": 0
+},
+"RArm_Mesh": {
+"min_z": 1.3417004346847534,
+"in_frustum": 404,
+"visible": 404,
+"hidden_by_floor": 0,
+"below_floor": 0
+}
+}
+],
+"Combo3_Recover_After1": [
+{
+"f": 0,
+"Katana_Cyber_v01": {
+"min_z": 1.173553466796875,
+"in_frustum": 185,
+"visible": 185,
+"hidden_by_floor": 0,
+"below_floor": 0
+},
+"RArm_Mesh": {
+"min_z": 1.170737862586975,
+"in_frustum": 0,
+"visible": 0,
+"hidden_by_floor": 0,
+"below_floor": 0
+}
+},
+{
+"f": 1,
+"Katana_Cyber_v01": {
+"min_z": 1.1758719682693481,
+"in_frustum": 182,
+"visible": 182,
+"hidden_by_floor": 0,
+"below_floor": 0
+},
+"RArm_Mesh": {
+"min_z": 1.168075680732727,
+"in_frustum": 0,
+"visible": 0,
+"hidden_by_floor": 0,
+"below_floor": 0
+}
+},
+{
+"f": 2,
+"Katana_Cyber_v01": {
+"min_z": 1.177904725074768,
+"in_frustum": 181,
+"visible": 181,
+"hidden_by_floor": 0,
+"below_floor": 0
+},
+"RArm_Mesh": {
+"min_z": 1.1606810092926025,
+"in_frustum": 0,
+"visible": 0,
+"hidden_by_floor": 0,
+"below_floor": 0
+}
+},
+{
+"f": 3,
+"Katana_Cyber_v01": {
+"min_z": 1.1691964864730835,
+"in_frustum": 180,
+"visible": 180,
+"hidden_by_floor": 0,
+"below_floor": 0
+},
+"RArm_Mesh": {
+"min_z": 1.15017831325531,
+"in_frustum": 0,
+"visible": 0,
+"hidden_by_floor": 0,
+"below_floor": 0
+}
+},
+{
+"f": 4,
+"Katana_Cyber_v01": {
+"min_z": 1.1594812870025635,
+"in_frustum": 175,
+"visible": 175,
+"hidden_by_floor": 0,
+"below_floor": 0
+},
+"RArm_Mesh": {
+"min_z": 1.138802170753479,
+"in_frustum": 0,
+"visible": 0,
+"hidden_by_floor": 0,
+"below_floor": 0
+}
+},
+{
+"f": 5,
+"Katana_Cyber_v01": {
+"min_z": 1.1506445407867432,
+"in_frustum": 173,
+"visible": 173,
+"hidden_by_floor": 0,
+"below_floor": 0
+},
+"RArm_Mesh": {
+"min_z": 1.1287083625793457,
+"in_frustum": 0,
+"visible": 0,
+"hidden_by_floor": 0,
+"below_floor": 0
+}
+},
+{
+"f": 6,
+"Katana_Cyber_v01": {
+"min_z": 1.1444112062454224,
+"in_frustum": 168,
+"visible": 168,
+"hidden_by_floor": 0,
+"below_floor": 0
+},
+"RArm_Mesh": {
+"min_z": 1.121703863143921,
+"in_frustum": 0,
+"visible": 0,
+"hidden_by_floor": 0,
+"below_floor": 0
+}
+},
+{
+"f": 7,
+"Katana_Cyber_v01": {
+"min_z": 1.1421926021575928,
+"in_frustum": 168,
+"visible": 168,
+"hidden_by_floor": 0,
+"below_floor": 0
+},
+"RArm_Mesh": {
+"min_z": 1.1192368268966675,
+"in_frustum": 0,
+"visible": 0,
+"hidden_by_floor": 0,
+"below_floor": 0
+}
+},
+{
+"f": 8,
+"Katana_Cyber_v01": {
+"min_z": 1.1451361179351807,
+"in_frustum": 237,
+"visible": 237,
+"hidden_by_floor": 0,
+"below_floor": 0
+},
+"RArm_Mesh": {
+"min_z": 1.1324995756149292,
+"in_frustum": 0,
+"visible": 0,
+"hidden_by_floor": 0,
+"below_floor": 0
+}
+},
+{
+"f": 9,
+"Katana_Cyber_v01": {
+"min_z": 1.1315256357192993,
+"in_frustum": 340,
+"visible": 340,
+"hidden_by_floor": 0,
+"below_floor": 0
+},
+"RArm_Mesh": {
+"min_z": 1.1749002933502197,
+"in_frustum": 0,
+"visible": 0,
+"hidden_by_floor": 0,
+"below_floor": 0
+}
+},
+{
+"f": 10,
+"Katana_Cyber_v01": {
+"min_z": 1.1972471475601196,
+"in_frustum": 457,
+"visible": 457,
+"hidden_by_floor": 0,
+"below_floor": 0
+},
+"RArm_Mesh": {
+"min_z": 1.2869322299957275,
+"in_frustum": 224,
+"visible": 224,
+"hidden_by_floor": 0,
+"below_floor": 0
+}
+},
+{
+"f": 11,
+"Katana_Cyber_v01": {
+"min_z": 1.223219633102417,
+"in_frustum": 464,
+"visible": 464,
+"hidden_by_floor": 0,
+"below_floor": 0
+},
+"RArm_Mesh": {
+"min_z": 1.3279459476470947,
+"in_frustum": 398,
+"visible": 398,
+"hidden_by_floor": 0,
+"below_floor": 0
+}
+},
+{
+"f": 12,
+"Katana_Cyber_v01": {
+"min_z": 1.2335251569747925,
+"in_frustum": 466,
+"visible": 466,
+"hidden_by_floor": 0,
+"below_floor": 0
+},
+"RArm_Mesh": {
+"min_z": 1.3417004346847534,
+"in_frustum": 404,
+"visible": 404,
+"hidden_by_floor": 0,
+"below_floor": 0
+}
+}
+],
+"Combo3_Recover_After2": [
+{
+"f": 0,
+"Katana_Cyber_v01": {
+"min_z": 1.4490262269973755,
+"in_frustum": 472,
+"visible": 472,
+"hidden_by_floor": 0,
+"below_floor": 0
+},
+"RArm_Mesh": {
+"min_z": 1.3518894910812378,
+"in_frustum": 366,
+"visible": 366,
+"hidden_by_floor": 0,
+"below_floor": 0
+}
+},
+{
+"f": 1,
+"Katana_Cyber_v01": {
+"min_z": 1.4481115341186523,
+"in_frustum": 471,
+"visible": 471,
+"hidden_by_floor": 0,
+"below_floor": 0
+},
+"RArm_Mesh": {
+"min_z": 1.3518604040145874,
+"in_frustum": 356,
+"visible": 356,
+"hidden_by_floor": 0,
+"below_floor": 0
+}
+},
+{
+"f": 2,
+"Katana_Cyber_v01": {
+"min_z": 1.4454785585403442,
+"in_frustum": 469,
+"visible": 469,
+"hidden_by_floor": 0,
+"below_floor": 0
+},
+"RArm_Mesh": {
+"min_z": 1.3518540859222412,
+"in_frustum": 297,
+"visible": 297,
+"hidden_by_floor": 0,
+"below_floor": 0
+}
+},
+{
+"f": 3,
+"Katana_Cyber_v01": {
+"min_z": 1.441321849822998,
+"in_frustum": 465,
+"visible": 465,
+"hidden_by_floor": 0,
+"below_floor": 0
+},
+"RArm_Mesh": {
+"min_z": 1.3520328998565674,
+"in_frustum": 238,
+"visible": 238,
+"hidden_by_floor": 0,
+"below_floor": 0
+}
+},
+{
+"f": 4,
+"Katana_Cyber_v01": {
+"min_z": 1.4363288879394531,
+"in_frustum": 461,
+"visible": 461,
+"hidden_by_floor": 0,
+"below_floor": 0
+},
+"RArm_Mesh": {
+"min_z": 1.3522425889968872,
+"in_frustum": 176,
+"visible": 176,
+"hidden_by_floor": 0,
+"below_floor": 0
+}
+},
+{
+"f": 5,
+"Katana_Cyber_v01": {
+"min_z": 1.4315491914749146,
+"in_frustum": 459,
+"visible": 459,
+"hidden_by_floor": 0,
+"below_floor": 0
+},
+"RArm_Mesh": {
+"min_z": 1.3521848917007446,
+"in_frustum": 146,
+"visible": 146,
+"hidden_by_floor": 0,
+"below_floor": 0
+}
+},
+{
+"f": 6,
+"Katana_Cyber_v01": {
+"min_z": 1.4281443357467651,
+"in_frustum": 456,
+"visible": 456,
+"hidden_by_floor": 0,
+"below_floor": 0
+},
+"RArm_Mesh": {
+"min_z": 1.3522613048553467,
+"in_frustum": 110,
+"visible": 110,
+"hidden_by_floor": 0,
+"below_floor": 0
+}
+},
+{
+"f": 7,
+"Katana_Cyber_v01": {
+"min_z": 1.4268898963928223,
+"in_frustum": 455,
+"visible": 455,
+"hidden_by_floor": 0,
+"below_floor": 0
+},
+"RArm_Mesh": {
+"min_z": 1.3523105382919312,
+"in_frustum": 106,
+"visible": 106,
+"hidden_by_floor": 0,
+"below_floor": 0
+}
+},
+{
+"f": 8,
+"Katana_Cyber_v01": {
+"min_z": 1.3452019691467285,
+"in_frustum": 481,
+"visible": 481,
+"hidden_by_floor": 0,
+"below_floor": 0
+},
+"RArm_Mesh": {
+"min_z": 1.3531434535980225,
+"in_frustum": 403,
+"visible": 403,
+"hidden_by_floor": 0,
+"below_floor": 0
+}
+},
+{
+"f": 9,
+"Katana_Cyber_v01": {
+"min_z": 1.2934144735336304,
+"in_frustum": 476,
+"visible": 476,
+"hidden_by_floor": 0,
+"below_floor": 0
+},
+"RArm_Mesh": {
+"min_z": 1.353337049484253,
+"in_frustum": 409,
+"visible": 409,
+"hidden_by_floor": 0,
+"below_floor": 0
+}
+},
+{
+"f": 10,
+"Katana_Cyber_v01": {
+"min_z": 1.248185157775879,
+"in_frustum": 468,
+"visible": 468,
+"hidden_by_floor": 0,
+"below_floor": 0
+},
+"RArm_Mesh": {
+"min_z": 1.347461462020874,
+"in_frustum": 409,
+"visible": 409,
+"hidden_by_floor": 0,
+"below_floor": 0
+}
+},
+{
+"f": 11,
+"Katana_Cyber_v01": {
+"min_z": 1.2335251569747925,
+"in_frustum": 466,
+"visible": 466,
+"hidden_by_floor": 0,
+"below_floor": 0
+},
+"RArm_Mesh": {
+"min_z": 1.3417004346847534,
+"in_frustum": 404,
+"visible": 404,
+"hidden_by_floor": 0,
+"below_floor": 0
+}
+}
+]
+}
+}

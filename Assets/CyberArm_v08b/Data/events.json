@@ -1,0 +1,591 @@
+{
+ "fps": 30,
+ "take_names": {
+  "Katana_Attack3": "Combo3_Attack3",
+  "Katana_Recover_After1": "Combo3_Recover_After1",
+  "Katana_Recover_After2": "Combo3_Recover_After2",
+  "Katana_Dash": "Katana_Dash",
+  "Katana_GuardEnter": "Katana_GuardEnter",
+  "Katana_GuardHold": "Katana_GuardHold",
+  "Katana_GuardHit": "Katana_GuardHit",
+  "Katana_GuardHitHeavy": "Katana_GuardHitHeavy",
+  "Katana_GuardHitLeft": "Katana_GuardHitLeft",
+  "Katana_GuardExit": "Katana_GuardExit",
+  "Katana_GuardSlam": "Katana_GuardSlam",
+  "Katana_JumpStart": "Katana_JumpStart",
+  "Katana_JumpAir": "Katana_JumpAir",
+  "Katana_JumpLand": "Katana_JumpLand",
+  "Katana_Draw": "Katana_Draw",
+  "Katana_Sheathe": "Katana_Sheathe"
+ },
+ "sword_parent": [
+  {
+   "take": "Katana_Draw",
+   "frame": 0,
+   "katana_parent": "Katana_HandSlot",
+   "from": "Katana_ScabbardSlot",
+   "note": "the take starts with the katana already in the hand (moves6: hand influence 1 from f0; scabbard only before f0)"
+  },
+  {
+   "take": "Katana_Sheathe",
+   "frame": 19,
+   "katana_parent": "Katana_ScabbardSlot",
+   "from": "Katana_HandSlot",
+   "note": "moves6: Child Of hand 1 -> 0 between f18 and f19; from f19 the katana stays in the scabbard"
+  }
+ ],
+ "reparent_rule": "Set Katana_Cyber_v01.parent = <slot> with localPosition = 0, localRotation = identity, localScale = 1 (both slots are placed at the katana origin; worldPositionStays = false)",
+ "loops": {
+  "Katana_Dash": [
+   10,
+   22
+  ],
+  "Katana_GuardHold": [
+   0,
+   30
+  ],
+  "Katana_JumpAir": [
+   0,
+   20
+  ]
+ },
+ "loop_note": "inclusive frame ranges of the take to loop (moves6 v05 events.json)",
+ "attack3_split": {
+  "take": "Katana_Attack3",
+  "frames": [
+   0,
+   45
+  ],
+  "note": "One clip, three cuts in order.  Frames are take frames (30 fps; the FBX key at frame f is the Blender frame f).  segment = the part of Attack3 to play for that hit; a hit with no further input ends at segment_end_frame and continues with its recover_take from frame 0 (the poses are equal there, see recover_joins); with input the clip simply plays on into the next segment.  impact_frame = key time of the approved contact key pose (marker name carries the sub-frame time), impact_event_frame = nearest whole frame for an AnimationEvent.  execution_frames = cut start -> cut end keys (Combo3 ANIM_REPORT_v04 table 1-1).  Idle = Attack3 f0 (P00) = Recover end f12 = Attack3 f43-45 (P19 / H19).",
+  "hits": [
+   {
+    "hit": 1,
+    "segment_start_frame": 0.0,
+    "segment_end_frame": 9.0,
+    "segment_markers": [
+     "P00",
+     "P05"
+    ],
+    "execution_frames": [
+     5.0,
+     9.0
+    ],
+    "execution_markers": [
+     "P02",
+     "P05"
+    ],
+    "impact_frame": 7.272,
+    "impact_marker": "P03_f7.272",
+    "impact_event_frame": 7,
+    "impact_time_s": 0.2424,
+    "contact_window_frames": [
+     7.272,
+     8.191
+    ],
+    "tip_speed_peak_in_execution": {
+     "frame": 7.875,
+     "mm_per_frame": 1517.1
+    },
+    "tip_speed_at_impact_mm_per_frame": 1110.6,
+    "impact_basis": "P03 = '1타 베기 (접촉 무렵)' (KEYPOSES_REPORT_v10 §3); P03->P03b->P04 '접촉 통과 등속' (ANIM_REPORT_v01 §2.1); contact window P03 (접촉) -> P04 (1타 베기 통과)",
+    "branch_marker": [
+     "BRANCH_1hit_to_Recover_After1",
+     9
+    ],
+    "recover_take": "Katana_Recover_After1"
+   },
+   {
+    "hit": 2,
+    "segment_start_frame": 9.0,
+    "segment_end_frame": 19.0,
+    "segment_markers": [
+     "P05",
+     "P10"
+    ],
+    "execution_frames": [
+     14.0,
+     19.0
+    ],
+    "execution_markers": [
+     "H05",
+     "P10"
+    ],
+    "impact_frame": 18.294,
+    "impact_marker": "P09_f18.294",
+    "impact_event_frame": 18,
+    "impact_time_s": 0.6098,
+    "contact_window_frames": [
+     17.559,
+     18.294
+    ],
+    "tip_speed_peak_in_execution": {
+     "frame": 16.625,
+     "mm_per_frame": 1751.6
+    },
+    "tip_speed_at_impact_mm_per_frame": 639.6,
+    "impact_basis": "P09 = '2타 베기 (접촉 무렵)' (KEYPOSES_REPORT_v10 §3; KEYPOSES_REPORT_v06 'P09 (접촉)'); contact window P08 ('2타 베기 시작') -> P09. The measured tip-speed peak of the hit-2 execution (f16.6) lies between P06b (1->2 연결 중간, f16.506) and P07 (2타 준비, f16.832), i.e. before the cut start P08 (f17.559)",
+    "hold_before_execution": [
+     14.0,
+     "H05"
+    ],
+    "branch_marker": [
+     "BRANCH_2hit_to_Recover_After2",
+     19
+    ],
+    "recover_take": "Katana_Recover_After2"
+   },
+   {
+    "hit": 3,
+    "segment_start_frame": 19.0,
+    "segment_end_frame": 45.0,
+    "segment_markers": [
+     "P10",
+     "H19"
+    ],
+    "execution_frames": [
+     28.0,
+     31.0
+    ],
+    "execution_markers": [
+     "P12",
+     "P15"
+    ],
+    "impact_frame": 29.897,
+    "impact_marker": "P13_f29.897",
+    "impact_event_frame": 30,
+    "impact_time_s": 0.9966,
+    "contact_window_frames": [
+     29.897,
+     30.026
+    ],
+    "tip_speed_peak_in_execution": {
+     "frame": 29.875,
+     "mm_per_frame": 1595.1
+    },
+    "tip_speed_at_impact_mm_per_frame": 1595.1,
+    "impact_basis": "contact poses of hit 3 = P13 (f29) and P14 (f30) (KEYPOSES_REPORT_v07: '접촉 포즈 P03·P09·P13·P14'); P13 = '3타 베기 (칼날 전방 통과)' (v10 §3) is the first contact pose and coincides with the measured tip-speed peak; contact window P13 -> P14",
+    "hold_before_execution": [
+     23.0,
+     "H10"
+    ],
+    "idle_reached": [
+     43.0,
+     "P19"
+    ],
+    "clip_end": [
+     45.0,
+     "H19"
+    ],
+    "recovery_keys": [
+     [
+      38.0,
+      "H15"
+     ],
+     [
+      40.162,
+      "P16_f40.162"
+     ],
+     [
+      40.521,
+      "P17_f40.521"
+     ],
+     [
+      40.925,
+      "P18_f40.925"
+     ],
+     [
+      43.0,
+      "P19"
+     ]
+    ]
+   }
+  ]
+ },
+ "recover_joins": {
+  "Katana_Recover_After1": {
+   "joins_attack3_at_frame": 9.0,
+   "recover_frame": 0,
+   "marker": "BRANCH_1hit_to_Recover_After1",
+   "pose": "P05 (1타 끝)",
+   "diff_at_join": {
+    "t": 0.0,
+    "hand_socket_mm": 0.0,
+    "hand_rot_deg": 0.0,
+    "tip_mm": 0.0,
+    "all_bones_matrix_maxdiff": 0.0
+   },
+   "diff_first_1p5_frames": [
+    {
+     "t": 0.0,
+     "hand_socket_mm": 0.0,
+     "hand_rot_deg": 0.0,
+     "tip_mm": 0.0,
+     "all_bones_matrix_maxdiff": 0.0
+    },
+    {
+     "t": 0.25,
+     "hand_socket_mm": 0.032,
+     "hand_rot_deg": 0.0,
+     "tip_mm": 0.4811,
+     "all_bones_matrix_maxdiff": 0.0018509626388549805
+    },
+    {
+     "t": 0.5,
+     "hand_socket_mm": 0.0892,
+     "hand_rot_deg": 0.0885,
+     "tip_mm": 1.3216,
+     "all_bones_matrix_maxdiff": 0.005101501941680908
+    },
+    {
+     "t": 0.75,
+     "hand_socket_mm": 0.1725,
+     "hand_rot_deg": 0.1813,
+     "tip_mm": 2.4467,
+     "all_bones_matrix_maxdiff": 0.009764045476913452
+    },
+    {
+     "t": 1.0,
+     "hand_socket_mm": 0.4499,
+     "hand_rot_deg": 0.2907,
+     "tip_mm": 4.2445,
+     "all_bones_matrix_maxdiff": 0.01580744981765747
+    },
+    {
+     "t": 1.25,
+     "hand_socket_mm": 0.7222,
+     "hand_rot_deg": 0.4352,
+     "tip_mm": 6.4252,
+     "all_bones_matrix_maxdiff": 0.021377533674240112
+    },
+    {
+     "t": 1.5,
+     "hand_socket_mm": 0.5557,
+     "hand_rot_deg": 0.5974,
+     "tip_mm": 7.8457,
+     "all_bones_matrix_maxdiff": 0.03126496076583862
+    }
+   ]
+  },
+  "Katana_Recover_After2": {
+   "joins_attack3_at_frame": 19.0,
+   "recover_frame": 0,
+   "marker": "BRANCH_2hit_to_Recover_After2",
+   "pose": "P10 (2타 끝)",
+   "diff_at_join": {
+    "t": 0.0,
+    "hand_socket_mm": 0.0,
+    "hand_rot_deg": 0.0,
+    "tip_mm": 0.0,
+    "all_bones_matrix_maxdiff": 0.0
+   },
+   "diff_first_1p5_frames": [
+    {
+     "t": 0.0,
+     "hand_socket_mm": 0.0,
+     "hand_rot_deg": 0.0,
+     "tip_mm": 0.0,
+     "all_bones_matrix_maxdiff": 0.0
+    },
+    {
+     "t": 0.25,
+     "hand_socket_mm": 0.0204,
+     "hand_rot_deg": 0.0,
+     "tip_mm": 0.3017,
+     "all_bones_matrix_maxdiff": 0.010201692581176758
+    },
+    {
+     "t": 0.5,
+     "hand_socket_mm": 0.1317,
+     "hand_rot_deg": 0.1047,
+     "tip_mm": 0.8892,
+     "all_bones_matrix_maxdiff": 0.02152538299560547
+    },
+    {
+     "t": 0.75,
+     "hand_socket_mm": 0.4386,
+     "hand_rot_deg": 0.309,
+     "tip_mm": 2.0199,
+     "all_bones_matrix_maxdiff": 0.03417569398880005
+    },
+    {
+     "t": 1.0,
+     "hand_socket_mm": 1.0863,
+     "hand_rot_deg": 0.331,
+     "tip_mm": 5.3174,
+     "all_bones_matrix_maxdiff": 0.0489925891160965
+    },
+    {
+     "t": 1.25,
+     "hand_socket_mm": 1.1243,
+     "hand_rot_deg": 1.1295,
+     "tip_mm": 10.2868,
+     "all_bones_matrix_maxdiff": 0.06301295757293701
+    },
+    {
+     "t": 1.5,
+     "hand_socket_mm": 3.3235,
+     "hand_rot_deg": 2.3155,
+     "tip_mm": 13.7409,
+     "all_bones_matrix_maxdiff": 0.07690909504890442
+    }
+   ]
+  }
+ },
+ "idle_pose_checks": {
+  "Attack3_f0_vs_Attack3_f45": {
+   "hand_socket_mm": 0.0,
+   "hand_rot_deg": 0.0,
+   "tip_mm": 0.0,
+   "all_bones_matrix_maxdiff": 0.0
+  },
+  "Attack3_f0_vs_Recover_After1_f12": {
+   "hand_socket_mm": 0.0,
+   "hand_rot_deg": 0.0,
+   "tip_mm": 0.0,
+   "all_bones_matrix_maxdiff": 0.0
+  },
+  "Attack3_f0_vs_Recover_After2_f12": {
+   "hand_socket_mm": 0.0,
+   "hand_rot_deg": 0.0,
+   "tip_mm": 0.0,
+   "all_bones_matrix_maxdiff": 0.0
+  }
+ },
+ "guard_slam": {
+  "take": "Katana_GuardSlam",
+  "frames": [
+   0,
+   21
+  ],
+  "impact_frame": 8,
+  "impact_pose": "S4",
+  "impact_time_s": 0.2667,
+  "pose_markers": [
+   [
+    0,
+    "GHOLD"
+   ],
+   [
+    2,
+    "S0b"
+   ],
+   [
+    4,
+    "S1"
+   ],
+   [
+    5,
+    "SA"
+   ],
+   [
+    6,
+    "S2"
+   ],
+   [
+    8,
+    "S4"
+   ],
+   [
+    10,
+    "S5"
+   ],
+   [
+    15,
+    "S6"
+   ],
+   [
+    17,
+    "S7"
+   ],
+   [
+    18,
+    "S8"
+   ],
+   [
+    21,
+    "IDLE"
+   ]
+  ],
+  "anticipation": [
+   "SA",
+   5
+  ],
+  "end_pose": [
+   "S5",
+   10
+  ],
+  "back_to_idle": [
+   "IDLE",
+   21
+  ],
+  "tip_speed_peak_S2_to_S4": {
+   "frame": 7.375,
+   "mm_per_frame": 817.3
+  },
+  "tip_speed_peak_SA_to_S2": {
+   "frame": 5.625,
+   "mm_per_frame": 1781.1
+  },
+  "impact_basis": "moves6 ANIM_REPORT_v01 §3: '임팩트 S4 f8 -> 제동 -> 오버슈트·반동 f10.4–12.2'; m6a_design.json SL overshoot key pose Kp = S4; S4 stays at f8 in v02–v05 (v02 moved only S3 f7 -> f6.5)",
+  "starts_from": "GuardHold pose (GHOLD f0)"
+ },
+ "guard_hits": {
+  "note": "guard hits A / B (heavy) / C (from the left): start and end in the GuardHold pose; return to Katana_GuardHold after the take",
+  "Katana_GuardHit": {
+   "frames": [
+    0,
+    12
+   ],
+   "keys": 13,
+   "seconds": 0.4,
+   "pose_markers": [
+    [
+     0,
+     "GHOLD"
+    ],
+    [
+     2,
+     "Hh1"
+    ],
+    [
+     5,
+     "Hh2"
+    ],
+    [
+     9,
+     "Hh3"
+    ],
+    [
+     12,
+     "GHOLD"
+    ]
+   ],
+   "start_vs_GuardHold_f0": {
+    "hand_socket_mm": 0.0,
+    "hand_rot_deg": 0.0,
+    "tip_mm": 0.0,
+    "all_bones_matrix_maxdiff": 0.0
+   },
+   "end_vs_GuardHold_f0": {
+    "hand_socket_mm": 0.0,
+    "hand_rot_deg": 0.0,
+    "tip_mm": 0.0,
+    "all_bones_matrix_maxdiff": 0.0
+   }
+  },
+  "Katana_GuardHitHeavy": {
+   "frames": [
+    0,
+    20
+   ],
+   "keys": 21,
+   "seconds": 0.6667,
+   "pose_markers": [
+    [
+     0,
+     "GHOLD"
+    ],
+    [
+     2,
+     "B1"
+    ],
+    [
+     4,
+     "B2"
+    ],
+    [
+     8,
+     "B3"
+    ],
+    [
+     12,
+     "B4"
+    ],
+    [
+     16,
+     "B5"
+    ],
+    [
+     20,
+     "GHOLD"
+    ]
+   ],
+   "start_vs_GuardHold_f0": {
+    "hand_socket_mm": 0.0,
+    "hand_rot_deg": 0.0,
+    "tip_mm": 0.0,
+    "all_bones_matrix_maxdiff": 0.0
+   },
+   "end_vs_GuardHold_f0": {
+    "hand_socket_mm": 0.0,
+    "hand_rot_deg": 0.0,
+    "tip_mm": 0.0,
+    "all_bones_matrix_maxdiff": 0.0
+   }
+  },
+  "Katana_GuardHitLeft": {
+   "frames": [
+    0,
+    14
+   ],
+   "keys": 15,
+   "seconds": 0.4667,
+   "pose_markers": [
+    [
+     0,
+     "GHOLD"
+    ],
+    [
+     2,
+     "C1"
+    ],
+    [
+     5,
+     "C2"
+    ],
+    [
+     9,
+     "C3"
+    ],
+    [
+     14,
+     "GHOLD"
+    ]
+   ],
+   "start_vs_GuardHold_f0": {
+    "hand_socket_mm": 0.0,
+    "hand_rot_deg": 0.0,
+    "tip_mm": 0.0,
+    "all_bones_matrix_maxdiff": 0.0
+   },
+   "end_vs_GuardHold_f0": {
+    "hand_socket_mm": 0.0,
+    "hand_rot_deg": 0.0,
+    "tip_mm": 0.0,
+    "all_bones_matrix_maxdiff": 0.0
+   }
+  },
+  "links": {
+   "GuardEnter_end_vs_GuardHold_f0": {
+    "hand_socket_mm": 0.0,
+    "hand_rot_deg": 0.0,
+    "tip_mm": 0.0,
+    "all_bones_matrix_maxdiff": 0.0
+   },
+   "GuardExit_f0_vs_GuardHold_f0": {
+    "hand_socket_mm": 0.0,
+    "hand_rot_deg": 0.0,
+    "tip_mm": 0.0,
+    "all_bones_matrix_maxdiff": 0.0
+   },
+   "GuardSlam_f0_vs_GuardHold_f0": {
+    "hand_socket_mm": 0.0,
+    "hand_rot_deg": 0.0,
+    "tip_mm": 0.0,
+    "all_bones_matrix_maxdiff": 0.0
+   }
+  }
+ },
+ "measure_note": "tip = katana vertex farthest from its origin, rig space, 0.25 f samples, FX layers at rest; diffs: hand socket position / rotation, katana tip, max abs difference of every bone's armature-space matrix",
+ "source_events": "Anim/Katana/moves6/anim_v05/unity_export/events.json; combo3 key-pose markers of CyberArm_v08b.blend (= Combo3_anim_v04.blend)"
+}
