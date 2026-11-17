@@ -291,7 +291,8 @@ add_varco("Hand_Palm", SEL["H2"], "Hand.R", TH, ((min(xs) - 0.35 * wP, max(xs) +
           TGT["H2"], grip=True)
 # wrist: gimbal ring on Mech_SleeveC around the wrist pivot (Hand head), ring axis = Hand Y
 add_varco("Wrist_Ring", SEL["W1"], "Mech_SleeveC", TH, ((-28.0, 28.0), (-19.0, -3.0), (-21.0, 21.0)), ORI[SEL["W1"]], "CA8_Wrist", TGT["W1"])
-# forearm: v08b builds a structural frame around one exposed hydraulic press cylinder in tools/c9_forearm.py (via c9_anatomy_parts.py)
+# forearm: v09 builds the tapered plated wrist section, piston / link, motor pod and three-ring wrist module in tools/c9_i9_parts.py (via
+# c9_anatomy_parts.py); that file removes the Wrist_Ring above (replaced by the ring module + ball socket)
 TFA = BMx("Forearm.R")
 R_CORE = 14.0
 
@@ -315,7 +316,7 @@ def seg_cut(U, T, y_lo, y_hi, rc=None):
     return V2, T2
 
 
-LOG["forearm"] = {"note": "v08b: muscle plate lames, truss side beam, ribs, D collar, octagonal cuff, exposed 3-stage cylinder (c9_forearm.py)"}
+LOG["forearm"] = {"note": "v09: elbow block / rotation band / tapered plated wrist section, top piston + link to the hand, motor pod, three-ring wrist module (c9_i9_parts.py)"}
 # upper arm sleeve on Mech_ElbowHubU (does not stretch); its shoulder end opens a gap on ARM_STRETCH (core visible)
 TUA = BMx("UpperArm.R")
 add_varco("UpperArm", SEL["U1"], "Mech_ElbowHubU", TUA, ((-40.0, 40.0), (100.0, 283.0), (-40.0, 40.0)), ORI[SEL["U1"]], "CA8_UpperArm", TGT["U1"])

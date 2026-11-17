@@ -1,5 +1,5 @@
-# v08b parts: the forearm of tools/c9_forearm.py (structural frame around one exposed hydraulic press cylinder) + the v07 elbow (biceps /
-# triceps) and hand extensor tendons, and the joint allowances of the attachment points
+# v09 parts: the forearm / wrist of tools/c9_i9_parts.py (shared helpers tools/c9_common.py) + the v07 elbow (biceps / triceps) and hand
+# extensor tendons, and the joint allowances of the attachment points
 # (exec'd inside c9_build.py; uses its helpers and ANA / PT / HT / RS / SAT_AZ / HOSE_AZ / RH from c9_anatomy_rig.py).
 # Every part is real geometry with one bone (weight 1.0).  Value layers: 1 satin plates, 2 gunmetal frame, 3 dark (core, hoses), 4 blue glow,
 # 5 cavity, 6 edge light (lips, ridges, rails, pins, bolts), 7 bright metal (rods).

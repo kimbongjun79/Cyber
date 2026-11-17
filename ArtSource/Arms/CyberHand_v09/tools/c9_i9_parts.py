@@ -2,16 +2,18 @@
 # a tapered, flattened, angular shell (wide at the elbow, narrow at the wrist; flat top / bottom faces) of long dark armour plates in two to
 # three layers with diagonal zig-zag borders and thin blue light lines in the borders, one hydraulic piston sunk in a channel on the top face
 # with a link rod to a hinge on the index-side face of the hand, an angular motor pod with a six-slat blue vent on the side face under the
-# piston, and a three-ring wrist module (blue groove ring / plain ring / gear-tooth ring, solid - no ball bearings); octagonal elbow block.
+# piston, and a three-ring wrist module (blue groove ring / plain ring / gear-tooth ring, solid - no ball bearings) with a neck cap and a ball
+# socket round the hand's wrist ball; octagonal elbow block.
 # Sections (forearm frame, mm; octagon facets centred on az 185 + k*45: 185 top / piston, 140 pod, 95 + 275 wide sides, 5 bottom):
-#   A  elbow block, y 26 - 58, twist 0          : octagonal block with blue side slits, round end collar
+#   A  elbow block, y 26 - 58, twist 0          : octagonal block with blue side slits, round end collar, inner tube (y 48 - 100)
 #   B  rotation band / telescoping sleeve        : blue band in the seam (y 58 - 62), turns by half the twist; covers the stretch gap
-#   C  wrist section, y 62 - 236, full twist    : start collar, hull, plates, piston, pod, three rings
-# Radial layering (B turns against A and C): B sleeve r <= 26.4 (y 30 - 112), tail r <= 19.3 (y 110 - 199); A / C hull inner >= 27.5 where
-# B passes, C hull inner >= 21.5 near the wrist; C / A cores inside B.
-# Katana (work/kmap2.py, all 16 actions): it passes the wrist section at C az 340 - 70 (Attack3 f30 - 33) -> the bottom facets there
-# (320, 5, 50) fall toward the wrist (apothem 23 - 27 at y 190 - 204) and the rings are open over az 352 - 75 (inner hub r <= 21.5 only),
-# their ends closed by clamp blocks.
+#   C  wrist section, y 62 - 246, full twist    : start collar, hull (to y 197), plates, piston, pod, three rings (y 198 - 228.5), neck,
+#                                                  ball socket
+# Radial layering (B turns against A and C): A inner tube r <= 23.4; B sleeve r 24 - 26.4 (y 48 - 112), tail r <= 19.3 (y 110 - 192);
+# A / C hull inner >= 27.5 where B passes, C hull inner >= 21.5 near the wrist; C / A cores inside.
+# Katana (tools/c9_kmap.py -> evidence/kmap_v09.json, all 16 actions): it passes the wrist section at C az 340 - 70 (Attack3 f30 - 33) -> the
+# bottom facets there (320, 5, 50) fall toward the wrist (apothem 23 - 27 at y 190 - 197) and the rings are open over az 352 - 75 (inner hub
+# r <= 21.5 only), their ends closed by clamp blocks.
 OCT0 = 185.0
 OCT = [OCT0 + 45.0 * k for k in range(8)]
 C45 = math.cos(math.radians(22.5))
@@ -299,7 +301,8 @@ allow("HydLink~Hand", "Mech_Ana_Hyd_L", "Hand.R", f2arm(H0) * MM, 9.0)          
 
 # three-ring wrist module (on C, turns with the hand): inner hub (closed), blue groove ring, plain ring, gear-tooth ring; the three rings are
 # open over the katana side (az 352 .. 75), the open ends closed by two clamp blocks.  The stack ends at y 228.5: the hand (dorsal plate,
-# little-finger tendon) reaches y 232 at r 28 - 32 in the deepest wrist bends (work/hand_pts.json over all 16 actions).
+# little-finger tendon) reaches y 232 at r 28 - 32 in the deepest wrist bends (tools/c9_handdump.py -> evidence/hand_pts_v09.json, swept over
+# the 16 actions' hand-to-wrist-section transforms).
 RZ0, RZ1 = 75.0, 352.0
 
 
@@ -307,13 +310,36 @@ def band_c(y0, y1, r_out, n=72):
     return sector(y0 - 7.0, y1 - 7.0, RZ0, RZ1, 21.2, r_out - 21.2, naz=n, ny=1)
 
 
+def revolve(prof, seg=32):
+    """closed solid of revolution about the forearm axis from a closed profile [(rho, y), ...]."""
+    n = len(prof); V = []
+    for k in range(seg):
+        a = 2.0 * math.pi * k / seg
+        for rho, y in prof:
+            V.append((-math.sin(a) * rho, y, -math.cos(a) * rho))
+    F = [((k * n + i), (k * n + (i + 1) % n), (((k + 1) % seg) * n + (i + 1) % n), (((k + 1) % seg) * n + i)) for k in range(seg) for i in range(n)]
+    return solid(np.array(V, float), F)
+
+
+def socket_profile(ro=13.0, ri=9.4, th_max=64.0, rho_in=4.0, y_base=233.5, rho_base=10.0):
+    """ball socket concentric with the wrist pivot (y 250): outer sphere ro, inner sphere ri (> the hand's wrist ball r 8.5), open above
+    th_max (polar angle from -y), on a stem down to the neck cap at y_base."""
+    th0 = math.degrees(math.asin(rho_base / ro)); th1 = math.degrees(math.asin(rho_in / ri))
+    out = [(rho_in, y_base), (rho_base, y_base)]
+    out += [(ro * math.sin(math.radians(t)), 250.0 - ro * math.cos(math.radians(t))) for t in np.linspace(th0, th_max, 6)]
+    out += [(ri * math.sin(math.radians(t)), 250.0 - ri * math.cos(math.radians(t))) for t in np.linspace(th_max, th1, 6)]
+    return out
+
+
 pcs = [(*sector(194.0, 229.5, 0.0, 360.0, 16.0, 5.5, naz=48, ny=2), L_CORE),
        (*band_c(205.0, 208.0, 30.5), L_FRAME), (*band_c(208.0, 211.6, 28.6), L_FRAME), (*band_c(211.6, 213.2, 30.5), L_FRAME),
        (*band_c(213.2, 214.5, 29.4), L_FRAME), (*sector(201.3, 204.3, RZ0 + 1.0, RZ1 - 1.0, 28.55, 0.6, naz=72, ny=1), L_GLOW),
        (*sector(229.5, 233.5, 0.0, 360.0, 10.0, 13.0, naz=48, ny=1), L_FRAME),                 # neck cap toward the hand (r <= 23: the hand
        (*sector(230.2, 231.4, 0.0, 360.0, 22.9, 0.5, naz=48, ny=1), L_EDGE),                  # reaches y 236 at r 20 - 24)
-       (*sector(233.4, 234.0, 0.0, 360.0, 10.0, 1.6, naz=48, ny=1), L_BRIGHT)]
-part("Ring1_C", "Mech_SleeveC", pcs, GC_, "wrist", "wrist module: inner hub + blue groove ring + neck cap toward the hand", y=[194, 234])
+       (*sector(233.4, 234.0, 0.0, 360.0, 10.0, 1.6, naz=48, ny=1), L_BRIGHT),
+       (*revolve(socket_profile()), L_FRAME)]
+part("Ring1_C", "Mech_SleeveC", pcs, GC_, "wrist", "wrist module: inner hub + blue groove ring + neck cap + ball socket round the hand's wrist ball",
+     y=[194, 246])
 pcs = [(*band_c(215.3, 216.3, 29.6), L_EDGE), (*band_c(216.3, 223.7, 30.6), L_EDGE), (*band_c(223.7, 224.7, 29.6), L_EDGE)]
 part("Ring2_C", "Mech_SleeveC", pcs, GC_, "wrist", "wrist module: plain ring", y=[208.3, 217.7])
 s_t = 360.0 / 48.0
